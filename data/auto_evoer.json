@@ -1,6 +1,6 @@
 {
   "_info": "Evoer lagt inn av den daglige sjekken (Claude). Hver evo er sjekket mot minst to kilder, se sources. Din egen data/mine_evoer.json overstyrer evoer med samme key. Sjekk med: py -m fcrating evo-sjekk",
-  "_sjekket": "2026-11-29T18:15:00Z",
+  "_sjekket": "2026-11-30T18:13:00Z",
   "evos": [
     {
       "key": "quick_step_ps",
@@ -5301,6 +5301,154 @@
         "https://fcdata.io/fc27/evolutions/2917-semiconductor/",
         "https://futmind.com/articles/23513/ea-sports-fc-27-semiconductor-evolution-guide-best-players-and-upgrades"
       ]
+    },
+    {
+      "key": "shock_and_awe",
+      "name": "Shock & Awe",
+      "cost": "gratis",
+      "until": "2026-12-09T18:00Z",
+      "note": "Thunderstruck-evo for spisser, fem nivåer. Krav (maks 82 OVR, ST, ikke LW/RW, maks Dribbling 85, maks 7 PlayStyles, ingen PlayStyle+) og alle tall med tak er like hos fcdata, FUT.GG og futmind. fcdata utelukker også GK. PlayStyle+ Enforcer (tak 1, nivå 1) og PlayStyles Rapid (nivå 2), Power Shot (nivå 3) og Press Proven (nivå 4), alle med tak 3, er bare navngitt hos futmind; fcdata og FUT.GG viser bare takene (1 og 3). Frist 9.12 kl. 18:00 UTC (futmind; fcdata «9 Dec 2026, 19:00» uten tidssone). 8 kamper. Repeterbar ikke oppgitt.",
+      "req": {
+        "max_ovr": 82,
+        "max_ps": 7,
+        "max_psp": 0,
+        "max_face": {
+          "dribbling": 85
+        },
+        "positions": [
+          "ST"
+        ],
+        "not_positions": [
+          "LW",
+          "RW",
+          "GK"
+        ]
+      },
+      "up": {
+        "ovr": [
+          25,
+          86
+        ],
+        "psp": [
+          [
+            "Enforcer",
+            1
+          ]
+        ],
+        "ps": [
+          [
+            "Rapid",
+            3
+          ],
+          [
+            "Power Shot",
+            3
+          ],
+          [
+            "Press Proven",
+            3
+          ]
+        ],
+        "stats": {
+          "long_shots": [
+            30,
+            84
+          ],
+          "short_passing": [
+            30,
+            80
+          ],
+          "reactions": [
+            20,
+            87
+          ],
+          "stamina": [
+            30,
+            87
+          ],
+          "sprint_speed": [
+            25,
+            86
+          ],
+          "volleys": [
+            30,
+            85
+          ],
+          "long_passing": [
+            30,
+            80
+          ],
+          "ball_control": [
+            20,
+            84
+          ],
+          "strength": [
+            30,
+            87
+          ],
+          "positioning": [
+            30,
+            84
+          ],
+          "penalties": [
+            30,
+            78
+          ],
+          "curve": [
+            30,
+            86
+          ],
+          "dribbling": [
+            20,
+            84
+          ],
+          "aggression": [
+            30,
+            87
+          ],
+          "finishing": [
+            30,
+            85
+          ],
+          "vision": [
+            15,
+            75
+          ],
+          "agility": [
+            20,
+            82
+          ],
+          "composure": [
+            20,
+            85
+          ],
+          "acceleration": [
+            25,
+            83
+          ],
+          "shot_power": [
+            30,
+            84
+          ],
+          "fk_accuracy": [
+            15,
+            80
+          ],
+          "balance": [
+            20,
+            82
+          ],
+          "jumping": [
+            30,
+            86
+          ]
+        }
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2916-shock-and-awe/",
+        "https://www.fut.gg/evolutions/2707-shock-awe/",
+        "https://futmind.com/articles/23696/ea-sports-fc-27-ultimate-team-shock-awe-evolution-guide-best-players-and-upgrades"
+      ]
     }
   ],
   "_hoppet_over": [
@@ -5390,9 +5538,14 @@
       "dato": "2026-11-26"
     },
     {
-      "navn": "Shock & Awe",
-      "grunn": "Bare fcdata har den (gratis, ST, maks 82, maks 7 PS og 0 PS+, Face Dribbling maks 85, frist 9.12). fcdata viser ikke navnene på PlayStyle+/PlayStyles som gis, og FUT.GG, FUTBIN, futnext og futevolution hadde den ikke ennå (kom trolig 29.11 kl. 18). Sjekkes mot en andre kilde neste kjøring.",
-      "dato": "2026-11-29"
+      "navn": "Lightning in a Bottle",
+      "grunn": "Bare fcdata har den ennå (gratis, CAM/CM, ikke CDM/LM/RM/GK, maks 83 OVR, maks Pace 85, maks 7 PS og 0 PS+, frist 10.12; +25 OVR til 86, svakfot +2 maks 3, skill moves +2 maks 4, PlayStyles Long Ball Pass/Finesse Shot/Tiki Taka tak 3). FUT.GG, futmind, Destructoid og futevolution hadde den ikke. Oppgaven krever to kilder; sjekkes neste kjøring.",
+      "dato": "2026-11-30"
+    },
+    {
+      "navn": "Claim and Contain",
+      "grunn": "Bare FUT.GG (gratis, CB, maks 81 OVR, maks 2 PS, 0 PS+, låses opp via målet «Fast as Lightning!»), men siden viser ingen tall for nivåene («Stats Boost +0»). FUTWIZ kunne ikke hentes.",
+      "dato": "2026-11-30"
     }
   ]
 }
