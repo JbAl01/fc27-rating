@@ -1,6 +1,6 @@
 {
   "_info": "Evoer lagt inn av den daglige sjekken (Claude). Hver evo er sjekket mot minst to kilder, se sources. Din egen data/mine_evoer.json overstyrer evoer med samme key. Sjekk med: py -m fcrating evo-sjekk",
-  "_sjekket": "2026-11-30T18:13:00Z",
+  "_sjekket": "2026-12-01T18:13:11Z",
   "evos": [
     {
       "key": "quick_step_ps",
@@ -1884,122 +1884,6 @@
       "sources": [
         "https://www.fut.gg/evolutions/2651-intercept/",
         "https://www.futevolution.com/evolutions"
-      ]
-    },
-    {
-      "key": "backline_bastion",
-      "name": "Backline Bastion",
-      "cost": "gratis",
-      "until": "2026-11-23T18:00Z",
-      "note": "Kom 13.11. Fire nivåer (4 kamper). Krav og tall for alle nivåer er like hos fcdata, FUT.GG (2660), futmind og Destructoid (sjekket 14.11). Fristen 23.11 kl. 19:00 (fullføres innen 30.11 kl. 19:00) står bare hos fcdata, uten tidssone; som for Streets Won't Forget er dette trolig CET, altså 18:00 UTC. PlayStyles med tak 3: Jockey (nivå 2), Anticipate (nivå 3) og Quick Step (nivå 4); navnet Quick Step står hos futmind og Destructoid, ikke i FUT.GGs nivåblokker. Rollene CB Wide Back++ og Stopper++ (nivå 3 og 4). Repeterbar, svakfot, skill moves og PS+-grense er ikke oppgitt. Tallene er summen etter alle nivåer.",
-      "req": {
-        "max_ovr": 82,
-        "max_ps": 7,
-        "positions": [
-          "CB"
-        ],
-        "max_stats": {
-          "acceleration": 80,
-          "sprint_speed": 80,
-          "strength": 90
-        }
-      },
-      "up": {
-        "ovr": [
-          5,
-          83
-        ],
-        "stats": {
-          "acceleration": [
-            10,
-            78
-          ],
-          "composure": [
-            10,
-            83
-          ],
-          "standing_tackle": [
-            10,
-            84
-          ],
-          "strength": [
-            10,
-            84
-          ],
-          "sprint_speed": [
-            10,
-            78
-          ],
-          "interceptions": [
-            10,
-            82
-          ],
-          "sliding_tackle": [
-            10,
-            84
-          ],
-          "aggression": [
-            10,
-            83
-          ],
-          "balance": [
-            10,
-            78
-          ],
-          "heading_accuracy": [
-            10,
-            83
-          ],
-          "jumping": [
-            10,
-            84
-          ],
-          "reactions": [
-            10,
-            80
-          ],
-          "def_awareness": [
-            10,
-            83
-          ],
-          "stamina": [
-            6,
-            83
-          ]
-        },
-        "ps": [
-          [
-            "Jockey",
-            3
-          ],
-          [
-            "Anticipate",
-            3
-          ],
-          [
-            "Quick Step",
-            3
-          ]
-        ],
-        "roles": [
-          [
-            "CB",
-            "Stopper",
-            2
-          ],
-          [
-            "CB",
-            "Wide Back",
-            2
-          ]
-        ]
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2867-backline-bastion/",
-        "https://www.fut.gg/evolutions/2660-backline-bastion/",
-        "https://futmind.com/articles/21976/backline-bastion-evolution-guide-best-players-requirements-and-upgrades-in-ea-sports-fc-27-ultimate",
-        "https://www.destructoid.com/best-players-for-fc-27-backline-bastion-evolution/",
-        "https://fcdata.io/evolutions/"
       ]
     },
     {
@@ -5449,6 +5333,152 @@
         "https://www.fut.gg/evolutions/2707-shock-awe/",
         "https://futmind.com/articles/23696/ea-sports-fc-27-ultimate-team-shock-awe-evolution-guide-best-players-and-upgrades"
       ]
+    },
+    {
+      "key": "lightning_in_a_bottle",
+      "name": "Lightning in a Bottle",
+      "cost": "gratis",
+      "until": "2026-12-10T18:00Z",
+      "note": "Thunderstruck-evo for CAM/CM, fem nivåer. Krav (maks 83 OVR, CAM/CM, ikke CDM/LM/RM, maks Pace 85, maks 7 PlayStyles, ingen PlayStyle+) og alle tall med tak er like hos fcdata, FUT.GG og futmind. fcdata utelukker også GK. PlayStyles Long Ball Pass (nivå 2), Finesse Shot (nivå 3) og Tiki Taka (nivå 4) er bare navngitt hos futmind; fcdata og FUT.GG viser bare taket 3. Frist 10.12 kl. 18:00 UTC, fullføres innen 17.12 (futmind; fcdata «10 Dec 2026, 19:00» uten tidssone). 7 kamper. Repeterbar ikke oppgitt. Tallene er summen etter alle nivåer.",
+      "req": {
+        "max_ovr": 83,
+        "max_pace": 85,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "CAM",
+          "CM"
+        ],
+        "not_positions": [
+          "CDM",
+          "LM",
+          "RM",
+          "GK"
+        ]
+      },
+      "up": {
+        "ovr": [
+          25,
+          86
+        ],
+        "wf": [
+          2,
+          3
+        ],
+        "sm": [
+          2,
+          4
+        ],
+        "ps": [
+          [
+            "Long Ball Pass",
+            3
+          ],
+          [
+            "Finesse Shot",
+            3
+          ],
+          [
+            "Tiki Taka",
+            3
+          ]
+        ],
+        "stats": {
+          "sprint_speed": [
+            25,
+            84
+          ],
+          "vision": [
+            30,
+            87
+          ],
+          "curve": [
+            30,
+            87
+          ],
+          "dribbling": [
+            30,
+            88
+          ],
+          "aggression": [
+            20,
+            77
+          ],
+          "positioning": [
+            20,
+            81
+          ],
+          "crossing": [
+            30,
+            84
+          ],
+          "agility": [
+            30,
+            86
+          ],
+          "composure": [
+            30,
+            83
+          ],
+          "finishing": [
+            20,
+            80
+          ],
+          "fk_accuracy": [
+            30,
+            87
+          ],
+          "balance": [
+            30,
+            87
+          ],
+          "jumping": [
+            20,
+            77
+          ],
+          "shot_power": [
+            20,
+            81
+          ],
+          "short_passing": [
+            30,
+            86
+          ],
+          "reactions": [
+            30,
+            84
+          ],
+          "stamina": [
+            20,
+            82
+          ],
+          "acceleration": [
+            30,
+            84
+          ],
+          "long_shots": [
+            20,
+            81
+          ],
+          "long_passing": [
+            30,
+            86
+          ],
+          "ball_control": [
+            30,
+            86
+          ],
+          "strength": [
+            20,
+            77
+          ]
+        }
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2918-lightning-in-a-bottle/",
+        "https://www.fut.gg/evolutions/2710-lightning-in-a-bottle/",
+        "https://futmind.com/articles/23785/lightning-in-a-bottle-evolution-guide-best-players-requirements-and-upgrades-in-ea-sports-fc-27-ulti"
+      ]
     }
   ],
   "_hoppet_over": [
@@ -5538,14 +5568,14 @@
       "dato": "2026-11-26"
     },
     {
-      "navn": "Lightning in a Bottle",
-      "grunn": "Bare fcdata har den ennå (gratis, CAM/CM, ikke CDM/LM/RM/GK, maks 83 OVR, maks Pace 85, maks 7 PS og 0 PS+, frist 10.12; +25 OVR til 86, svakfot +2 maks 3, skill moves +2 maks 4, PlayStyles Long Ball Pass/Finesse Shot/Tiki Taka tak 3). FUT.GG, futmind, Destructoid og futevolution hadde den ikke. Oppgaven krever to kilder; sjekkes neste kjøring.",
-      "dato": "2026-11-30"
+      "navn": "Ground Wire",
+      "grunn": "Ny (CDM, gratis, maks 83 OVR, maks Pace 85, maks 7 PS, frist 11.12). fcdata har alle tall (+20 OVR til 86, fire PlayStyles med tak 4), og FUT.GGs liste bekrefter kravene, men ingen kilde navngir PlayStylene, og FUT.GGs detaljside kunne ikke hentes. Sjekkes neste kjøring (futmind/FUT.GG).",
+      "dato": "2026-12-01"
     },
     {
       "navn": "Claim and Contain",
-      "grunn": "Bare FUT.GG (gratis, CB, maks 81 OVR, maks 2 PS, 0 PS+, låses opp via målet «Fast as Lightning!»), men siden viser ingen tall for nivåene («Stats Boost +0»). FUTWIZ kunne ikke hentes.",
-      "dato": "2026-11-30"
+      "grunn": "Bare FUT.GGs detaljside (CB, maks 81 OVR, maks 2 PS, 0 PS+, låses opp via «Fast as Lightning!»), uten tall for nivåene («Stats Boost +0»). Står ikke lenger i FUT.GGs liste; futwiz kunne ikke hentes.",
+      "dato": "2026-12-01"
     }
   ]
 }
