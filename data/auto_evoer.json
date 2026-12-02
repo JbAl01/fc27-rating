@@ -1,6 +1,6 @@
 {
   "_info": "Evoer lagt inn av den daglige sjekken (Claude). Hver evo er sjekket mot minst to kilder, se sources. Din egen data/mine_evoer.json overstyrer evoer med samme key. Sjekk med: py -m fcrating evo-sjekk",
-  "_sjekket": "2026-12-01T18:13:11Z",
+  "_sjekket": "2026-12-02T18:20:00Z",
   "evos": [
     {
       "key": "quick_step_ps",
@@ -2036,118 +2036,6 @@
       ]
     },
     {
-      "key": "right_hand_drive",
-      "name": "Right-Hand Drive",
-      "cost": "gratis",
-      "until": "2026-11-25T18:00Z",
-      "note": "Kom 15.11. Fire nivåer (4 kamper, Squad Battles Semi-Pro eller Rush/Rivals/Champions/Live Events). Bekreftet 16.11: krav (maks 82 OVR, maks Pace 90, maks 7 PlayStyles, ingen PlayStyle+, RM/RW, ikke CDM, bare utespillere) og tallene for alle nivåer er like hos fcdata og futmind. Fristen 25.11 kl. 18:00 UTC (fullføres innen 2.12 kl. 18:00 UTC) står hos futmind og stemmer med fcdata. PlayStyle på nivå 2 er Rapid med tak 3 (futmind: «Rapid ⤒3»; fcdata: én PlayStyle med tak 3). Repeterbar, roller, svakfot og skill moves er ikke oppgitt. Tallene er summen etter alle nivåer.",
-      "req": {
-        "max_ovr": 82,
-        "max_pace": 90,
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "RM",
-          "RW"
-        ],
-        "not_positions": [
-          "CDM",
-          "GK"
-        ]
-      },
-      "up": {
-        "ovr": [
-          6,
-          83
-        ],
-        "stats": {
-          "positioning": [
-            15,
-            82
-          ],
-          "volleys": [
-            10,
-            82
-          ],
-          "long_passing": [
-            10,
-            82
-          ],
-          "reactions": [
-            15,
-            85
-          ],
-          "finishing": [
-            15,
-            83
-          ],
-          "vision": [
-            10,
-            83
-          ],
-          "curve": [
-            10,
-            84
-          ],
-          "ball_control": [
-            15,
-            86
-          ],
-          "acceleration": [
-            12,
-            85
-          ],
-          "shot_power": [
-            15,
-            82
-          ],
-          "crossing": [
-            10,
-            85
-          ],
-          "agility": [
-            15,
-            87
-          ],
-          "dribbling": [
-            15,
-            86
-          ],
-          "sprint_speed": [
-            12,
-            85
-          ],
-          "long_shots": [
-            10,
-            80
-          ],
-          "short_passing": [
-            10,
-            83
-          ],
-          "balance": [
-            15,
-            85
-          ],
-          "composure": [
-            15,
-            84
-          ]
-        },
-        "ps": [
-          [
-            "Rapid",
-            3
-          ]
-        ]
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2865-right-hand-drive/",
-        "https://futmind.com/articles/22179/fc-27-right-hand-drive-evolution-guide-best-players-requirements-and-upgrades",
-        "https://fcdata.io/evolutions/"
-      ]
-    },
-    {
       "key": "flank_masterclass",
       "name": "Flank Masterclass [SP+ 22]",
       "cost": "sesongpass, premium (nivå 22)",
@@ -2560,384 +2448,6 @@
         "https://fcdata.io/fc27/evolutions/2871-top-tier-striker/",
         "https://fcdata.io/evolutions/",
         "https://www.fut.gg/evolutions/best/"
-      ]
-    },
-    {
-      "key": "high_voltage",
-      "name": "High Voltage",
-      "cost": "gratis",
-      "until": "2026-11-24T18:00Z",
-      "note": "Thunderstruck-evo, kom 20.11. Krav (maks 82 OVR, CM/CAM, maks Pace 86, maks Defending 76, maks 7 PlayStyles, ingen PlayStyle+) og tallene for alle tre nivåer er like hos fcdata og futmind. PlayStyle på nivå 2 er Incisive Pass med tak 3 (futmind: «Incisive Pass ⤒3»; fcdata: én PlayStyle med tak 3). Fristen 24.11 kl. 18:00 UTC står hos futmind («2026-11-24 18:00 UTC», samme frist for å fullføre) og stemmer med fcdata («Submit by 24 Nov 2026, 19:00» uten tidssone). Bare utespillere (futmind). Repeterbar og roller er ikke oppgitt. Tallene er summen etter alle nivåer.",
-      "req": {
-        "max_ovr": 82,
-        "max_pace": 86,
-        "max_face": {
-          "defending": 76
-        },
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "CM",
-          "CAM"
-        ]
-      },
-      "up": {
-        "ovr": [
-          8,
-          83
-        ],
-        "stats": {
-          "sprint_speed": [
-            9,
-            80
-          ],
-          "long_shots": [
-            8,
-            79
-          ],
-          "short_passing": [
-            6,
-            85
-          ],
-          "reactions": [
-            7,
-            82
-          ],
-          "composure": [
-            8,
-            82
-          ],
-          "standing_tackle": [
-            9,
-            73
-          ],
-          "positioning": [
-            7,
-            82
-          ],
-          "vision": [
-            8,
-            83
-          ],
-          "long_passing": [
-            8,
-            80
-          ],
-          "ball_control": [
-            6,
-            84
-          ],
-          "interceptions": [
-            9,
-            73
-          ],
-          "acceleration": [
-            9,
-            79
-          ],
-          "shot_power": [
-            6,
-            84
-          ],
-          "crossing": [
-            11,
-            78
-          ],
-          "curve": [
-            10,
-            78
-          ],
-          "dribbling": [
-            7,
-            84
-          ],
-          "def_awareness": [
-            11,
-            68
-          ]
-        },
-        "ps": [
-          [
-            "Incisive Pass",
-            3
-          ]
-        ]
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2884-high-voltage/",
-        "https://futmind.com/articles/22462/ea-sports-fc-27-ultimate-team-high-voltage-evolution-guide"
-      ]
-    },
-    {
-      "key": "static_charge",
-      "name": "Static Charge",
-      "cost": "gratis",
-      "until": "2026-11-24T18:00Z",
-      "note": "Thunderstruck-evo, kom 20.11. Krav (maks 81 OVR, CM/CAM, maks Pace 86, maks Defending 76, maks 7 PlayStyles, ingen PlayStyle+) og tallene for alle fire nivåer er like hos fcdata og futmind. PlayStyle på nivå 2 er Pinged Pass med tak 3 (futmind: «Pinged Pass ⤒3»; fcdata: én PlayStyle med tak 3). Svakfot +2 (maks 3) og skill moves +2 (maks 3) hos begge. Fristen 24.11 kl. 18:00 UTC står hos futmind («2026-11-24 18:00 UTC», samme frist for å fullføre) og stemmer med fcdata («Submit by 24 Nov 2026, 19:00» uten tidssone). Bare utespillere (futmind). Repeterbar og roller er ikke oppgitt. Tallene er summen etter alle nivåer.",
-      "req": {
-        "max_ovr": 81,
-        "max_pace": 86,
-        "max_face": {
-          "defending": 76
-        },
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "CM",
-          "CAM"
-        ]
-      },
-      "up": {
-        "ovr": [
-          18,
-          82
-        ],
-        "wf": [
-          2,
-          3
-        ],
-        "sm": [
-          2,
-          3
-        ],
-        "stats": {
-          "positioning": [
-            25,
-            79
-          ],
-          "vision": [
-            25,
-            80
-          ],
-          "balance": [
-            20,
-            78
-          ],
-          "composure": [
-            25,
-            80
-          ],
-          "strength": [
-            20,
-            74
-          ],
-          "finishing": [
-            25,
-            76
-          ],
-          "short_passing": [
-            25,
-            83
-          ],
-          "reactions": [
-            25,
-            80
-          ],
-          "interceptions": [
-            20,
-            72
-          ],
-          "aggression": [
-            20,
-            78
-          ],
-          "acceleration": [
-            20,
-            75
-          ],
-          "shot_power": [
-            25,
-            82
-          ],
-          "long_passing": [
-            25,
-            79
-          ],
-          "ball_control": [
-            25,
-            82
-          ],
-          "standing_tackle": [
-            20,
-            72
-          ],
-          "sprint_speed": [
-            20,
-            76
-          ],
-          "long_shots": [
-            25,
-            77
-          ],
-          "agility": [
-            25,
-            80
-          ],
-          "dribbling": [
-            25,
-            81
-          ],
-          "stamina": [
-            30,
-            82
-          ]
-        },
-        "ps": [
-          [
-            "Pinged Pass",
-            3
-          ]
-        ]
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2886-static-charge/",
-        "https://futmind.com/articles/22464/ea-sports-fc-27-ultimate-team-static-charge-evolution-guide"
-      ]
-    },
-    {
-      "key": "full_overload",
-      "name": "Full Overload",
-      "cost": "gratis",
-      "until": "2026-11-24T18:00Z",
-      "note": "Thunderstruck-evo, kom 20.11. Krav (maks 83 OVR, CM/CAM, maks Pace 86, maks Defending 76, maks 7 PlayStyles, ingen PlayStyle+) og tallene for alle fem nivåer er like hos fcdata og futmind. PlayStyle på nivå 2 er Low Driven Shot med tak 3 (futmind: «Low Driven Shot ⤒3»; fcdata: én PlayStyle med tak 3). Svakfot +1 (maks 4) og skill moves +1 (maks 4) hos begge. Fristen 24.11 kl. 18:00 UTC står hos futmind («2026-11-24 18:00 UTC», samme frist for å fullføre) og stemmer med fcdata («Submit by 24 Nov 2026, 19:00» uten tidssone). Bare utespillere (futmind). Repeterbar og roller er ikke oppgitt. Tallene er summen etter alle nivåer.",
-      "req": {
-        "max_ovr": 83,
-        "max_pace": 86,
-        "max_face": {
-          "defending": 76
-        },
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "CM",
-          "CAM"
-        ]
-      },
-      "up": {
-        "ovr": [
-          8,
-          85
-        ],
-        "wf": [
-          1,
-          4
-        ],
-        "sm": [
-          1,
-          4
-        ],
-        "stats": {
-          "finishing": [
-            10,
-            80
-          ],
-          "fk_accuracy": [
-            12,
-            78
-          ],
-          "balance": [
-            7,
-            82
-          ],
-          "interceptions": [
-            10,
-            75
-          ],
-          "strength": [
-            11,
-            82
-          ],
-          "shot_power": [
-            6,
-            86
-          ],
-          "short_passing": [
-            6,
-            87
-          ],
-          "reactions": [
-            8,
-            87
-          ],
-          "def_awareness": [
-            12,
-            75
-          ],
-          "aggression": [
-            9,
-            80
-          ],
-          "acceleration": [
-            9,
-            84
-          ],
-          "long_shots": [
-            7,
-            82
-          ],
-          "long_passing": [
-            9,
-            85
-          ],
-          "ball_control": [
-            9,
-            87
-          ],
-          "standing_tackle": [
-            9,
-            78
-          ],
-          "sprint_speed": [
-            9,
-            85
-          ],
-          "vision": [
-            8,
-            88
-          ],
-          "curve": [
-            8,
-            84
-          ],
-          "dribbling": [
-            7,
-            87
-          ],
-          "jumping": [
-            9,
-            78
-          ],
-          "positioning": [
-            7,
-            84
-          ],
-          "crossing": [
-            9,
-            82
-          ],
-          "agility": [
-            7,
-            84
-          ],
-          "composure": [
-            7,
-            85
-          ],
-          "stamina": [
-            8,
-            85
-          ]
-        },
-        "ps": [
-          [
-            "Low Driven Shot",
-            3
-          ]
-        ]
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2885-full-overload/",
-        "https://futmind.com/articles/22463/full-overload-evolution-guide-best-players-requirements-and-upgrades-in-ea-sports-fc-27-ultimate-tea"
       ]
     },
     {
@@ -5479,6 +4989,144 @@
         "https://www.fut.gg/evolutions/2710-lightning-in-a-bottle/",
         "https://futmind.com/articles/23785/lightning-in-a-bottle-evolution-guide-best-players-requirements-and-upgrades-in-ea-sports-fc-27-ulti"
       ]
+    },
+    {
+      "key": "ground_wire",
+      "name": "Ground Wire",
+      "cost": "gratis",
+      "until": "2026-12-11T18:00Z",
+      "note": "Thunderstruck-evo for CDM, fem nivåer. Krav (maks 83 OVR, CDM, maks Pace 85, maks 7 PlayStyles) og alle tall med tak er like hos fcdata, FUT.GG og futmind. PlayStyle-navnene Intercept (nivå 2), Tiki Taka (nivå 3), Block (nivå 4) og Relentless (nivå 5) står bare hos futmind; fcdata viser «1 PlayStyle (max 4)» per nivå, FUT.GG viser ingen navn. Ingen kilde krever 0 PlayStyle+. Frist for å starte 11.12 kl. 18:00 UTC, fullføres innen 18.12 (futmind; fcdata «11 Dec 2026, 19:00» uten tidssone). 9 kamper. Repeterbar ikke oppgitt. Tallene er summen etter alle nivåer.",
+      "req": {
+        "max_ovr": 83,
+        "max_pace": 85,
+        "max_ps": 7,
+        "positions": [
+          "CDM"
+        ]
+      },
+      "up": {
+        "ovr": [
+          20,
+          86
+        ],
+        "ps": [
+          [
+            "Intercept",
+            4
+          ],
+          [
+            "Tiki Taka",
+            4
+          ],
+          [
+            "Block",
+            4
+          ],
+          [
+            "Relentless",
+            4
+          ]
+        ],
+        "stats": {
+          "acceleration": [
+            20,
+            81
+          ],
+          "short_passing": [
+            25,
+            84
+          ],
+          "reactions": [
+            15,
+            84
+          ],
+          "heading_accuracy": [
+            20,
+            82
+          ],
+          "stamina": [
+            25,
+            86
+          ],
+          "sprint_speed": [
+            20,
+            81
+          ],
+          "long_passing": [
+            25,
+            84
+          ],
+          "ball_control": [
+            15,
+            80
+          ],
+          "def_awareness": [
+            20,
+            84
+          ],
+          "strength": [
+            25,
+            86
+          ],
+          "vision": [
+            25,
+            84
+          ],
+          "curve": [
+            15,
+            80
+          ],
+          "dribbling": [
+            15,
+            80
+          ],
+          "standing_tackle": [
+            25,
+            83
+          ],
+          "aggression": [
+            25,
+            86
+          ],
+          "crossing": [
+            15,
+            80
+          ],
+          "agility": [
+            15,
+            80
+          ],
+          "composure": [
+            20,
+            84
+          ],
+          "sliding_tackle": [
+            25,
+            85
+          ],
+          "fk_accuracy": [
+            15,
+            80
+          ],
+          "balance": [
+            20,
+            83
+          ],
+          "interceptions": [
+            25,
+            84
+          ],
+          "jumping": [
+            25,
+            84
+          ]
+        }
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2919-ground-wire/",
+        "https://www.fut.gg/evolutions/2711-ground-wire/",
+        "https://futmind.com/articles/23873/ea-sports-fc-27-ground-wire-evolution-guide-best-players-and-upgrades"
+      ]
     }
   ],
   "_hoppet_over": [
@@ -5566,11 +5214,6 @@
       "navn": "Positional Excellence",
       "grunn": "Bare rarity («full chemistry in position»), ingen tall (fcdata: «No decoded upgrades»).",
       "dato": "2026-11-26"
-    },
-    {
-      "navn": "Ground Wire",
-      "grunn": "Ny (CDM, gratis, maks 83 OVR, maks Pace 85, maks 7 PS, frist 11.12). fcdata har alle tall (+20 OVR til 86, fire PlayStyles med tak 4), og FUT.GGs liste bekrefter kravene, men ingen kilde navngir PlayStylene, og FUT.GGs detaljside kunne ikke hentes. Sjekkes neste kjøring (futmind/FUT.GG).",
-      "dato": "2026-12-01"
     },
     {
       "navn": "Claim and Contain",
