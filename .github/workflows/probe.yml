@@ -1,0 +1,33 @@
+name: probe
+on:
+  push:
+    branches: [claude/probe-card]
+permissions:
+  contents: write
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/cache/restore@v6
+        with:
+          path: |
+            data/ea_players.json
+            data/ea_players.meta.json
+            data/spesialkort.json
+            data/cache
+            data/evolab_cache.pkl
+          key: fcdata-probe-${{ github.run_id }}
+          restore-keys: fcdata-
+      - if: always()
+        run: |
+          cp data/cache/kalibrering.json /tmp/k.json || echo none > /tmp/k.json
+          git config user.name probe
+          git config user.email probe@example.com
+          git checkout --orphan probe-out-tmp
+          git rm -rf . -q || true
+          cp /tmp/k.json kalibrering.json
+          git add kalibrering.json
+          git commit -q -m "probe kalibrering"
+          git push -f origin HEAD:probe-out
