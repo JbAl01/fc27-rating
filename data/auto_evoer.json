@@ -1,6 +1,6 @@
 {
   "_info": "Evoer lagt inn av den daglige sjekken (Claude). Hver evo er sjekket mot minst to kilder, se sources. Din egen data/mine_evoer.json overstyrer evoer med samme key. Sjekk med: py -m fcrating evo-sjekk",
-  "_sjekket": "2026-12-02T18:20:00Z",
+  "_sjekket": "2026-12-03T18:15:00Z",
   "evos": [
     {
       "key": "quick_step_ps",
@@ -1129,144 +1129,6 @@
       ]
     },
     {
-      "key": "rise_from_the_grave",
-      "name": "Rise From the Grave",
-      "cost": "gratis (treningsleir)",
-      "until": "2026-11-26T18:00Z",
-      "note": "Treningsleir-evo, fem nivåer. Krav og tall for alle nivåer er like hos fcdata, FUTBIN, futmind og Destructoid. Fristen 26.11 kl. 18:00 står hos fcdata og futmind (futmind: 18:00 UTC; fullføres innen 3.12). PlayStyle-navnene (Quick Step nivå 2, Technical nivå 3) står hos FUTBIN, futmind og Destructoid; taket 3 hos FUTBIN, Destructoid og fcdata. futmind: bare utespillere; fcdata utelukker også GK. FUTBIN kaller den repeterbar uten tall, så repeat er ikke satt. Tallene er summen etter alle nivåer.",
-      "req": {
-        "max_ovr": 74,
-        "max_pace": 85,
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "RM",
-          "RW"
-        ],
-        "not_positions": [
-          "CM",
-          "GK"
-        ]
-      },
-      "up": {
-        "ovr": [
-          36,
-          80
-        ],
-        "sm": [
-          2,
-          3
-        ],
-        "wf": [
-          2,
-          3
-        ],
-        "ps": [
-          [
-            "Quick Step",
-            3
-          ],
-          [
-            "Technical",
-            3
-          ]
-        ],
-        "stats": {
-          "positioning": [
-            40,
-            79
-          ],
-          "vision": [
-            35,
-            76
-          ],
-          "agility": [
-            35,
-            83
-          ],
-          "composure": [
-            35,
-            78
-          ],
-          "finishing": [
-            40,
-            77
-          ],
-          "crossing": [
-            40,
-            78
-          ],
-          "balance": [
-            35,
-            82
-          ],
-          "jumping": [
-            20,
-            72
-          ],
-          "shot_power": [
-            35,
-            80
-          ],
-          "short_passing": [
-            40,
-            77
-          ],
-          "reactions": [
-            35,
-            77
-          ],
-          "stamina": [
-            30,
-            80
-          ],
-          "acceleration": [
-            40,
-            85
-          ],
-          "long_shots": [
-            35,
-            76
-          ],
-          "long_passing": [
-            30,
-            72
-          ],
-          "ball_control": [
-            40,
-            82
-          ],
-          "strength": [
-            20,
-            68
-          ],
-          "sprint_speed": [
-            40,
-            84
-          ],
-          "volleys": [
-            30,
-            70
-          ],
-          "curve": [
-            35,
-            78
-          ],
-          "dribbling": [
-            40,
-            82
-          ]
-        }
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2839-rise-from-the-grave/",
-        "https://www.futbin.com/27/evolutions/133/rise-from-the-grave",
-        "https://futmind.com/articles/20572/rise-from-the-grave-evolution-guide-best-players-requirements-and-upgrades-in-ea-sports-fc-27-ultima",
-        "https://www.destructoid.com/best-players-for-fc-27-rise-from-the-grave-evolution/",
-        "https://www.futnext.com/evolutions/rise-from-the-grave/2839"
-      ]
-    },
-    {
       "key": "channel_surfer",
       "name": "Channel Surfer",
       "cost": "sesongpass, standard (nivå 11)",
@@ -1754,116 +1616,6 @@
       "note": "Erstatter oppføringen i config (frist 17.10): evoen er lagt ut på nytt med ny ID (fcdata 2814, FUT.GG 2624) og frist 30.9.2027 kl. 00:00 (fcdata, uten tidssone, brukt som britisk tid; futevolution: «11 months»; FUT.GG har ingen dato). Krav og tall er like hos fcdata og FUT.GG og som i config. fcdata og FUT.GG sier gratis, men futmind sier at den følger med Twilight Screamer EVO Pack og dukker opp under Rewards etter kjøp, så den er satt som premium og kan skrus av der. Hvor pakken selges nå, og prisen, er ikke funnet. PlayStyle-navnene (Tiki Taka, Press Proven) står i FUTWIZ-guiden og config; tak 3 hos fcdata."
     },
     {
-      "key": "glow_guard",
-      "name": "Glow Guard",
-      "cost": "gratis (treningsleir)",
-      "until": "2026-11-26T18:00Z",
-      "note": "Treningsleir-evo, fire nivåer. Krav og tall for alle nivåer er like hos fcdata og futmind. Fristen 26.11 kl. 18:00 står hos begge (futmind: 18:00 UTC); fullføres innen 3.12. PlayStyle-navnene (Intercept nivå 2, Aerial Fortress nivå 3) står bare hos futmind; taket 3 står hos begge (fcdata: «1 PlayStyle↗3»). futmind: bare utespillere; fcdata utelukker også GK. Ingen av kildene oppgir krav til PlayStyle+ eller om den er repeterbar, så max_psp og repeat er ikke satt. Tallene er summen etter alle nivåer.",
-      "req": {
-        "max_ovr": 74,
-        "max_pace": 80,
-        "max_ps": 7,
-        "positions": [
-          "CB"
-        ],
-        "not_positions": [
-          "LB",
-          "RB",
-          "GK"
-        ]
-      },
-      "up": {
-        "ovr": [
-          40,
-          80
-        ],
-        "wf": [
-          2,
-          3
-        ],
-        "ps": [
-          [
-            "Intercept",
-            3
-          ],
-          [
-            "Aerial Fortress",
-            3
-          ]
-        ],
-        "stats": {
-          "sprint_speed": [
-            40,
-            76
-          ],
-          "reactions": [
-            40,
-            75
-          ],
-          "def_awareness": [
-            45,
-            81
-          ],
-          "stamina": [
-            45,
-            77
-          ],
-          "vision": [
-            40,
-            76
-          ],
-          "composure": [
-            40,
-            75
-          ],
-          "standing_tackle": [
-            45,
-            81
-          ],
-          "strength": [
-            45,
-            79
-          ],
-          "short_passing": [
-            40,
-            75
-          ],
-          "interceptions": [
-            45,
-            80
-          ],
-          "sliding_tackle": [
-            45,
-            80
-          ],
-          "aggression": [
-            45,
-            78
-          ],
-          "acceleration": [
-            40,
-            75
-          ],
-          "long_passing": [
-            40,
-            76
-          ],
-          "heading_accuracy": [
-            45,
-            81
-          ],
-          "jumping": [
-            45,
-            80
-          ]
-        }
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2852-glow-guard/",
-        "https://futmind.com/articles/21305/ea-sports-fc-27-ultimate-team-glow-guard-evolution-guide"
-      ]
-    },
-    {
       "key": "intercept_free",
       "name": "Intercept",
       "cost": "gratis",
@@ -1884,155 +1636,6 @@
       "sources": [
         "https://www.fut.gg/evolutions/2651-intercept/",
         "https://www.futevolution.com/evolutions"
-      ]
-    },
-    {
-      "key": "striker_school",
-      "name": "Striker School",
-      "cost": "gratis (treningsleir)",
-      "until": "2026-11-26T18:00Z",
-      "note": "Kom 14.11. Treningsleir-evo, fem nivåer (4 t 48 min hver), kortet må stå låst til alle nivåer er ferdige. Krav og tall for alle nivåer er like hos fcdata, FUT.GG (2665), futmind og Destructoid (sjekket 15.11). Fristen 26.11 kl. 18:00 UTC står hos futmind (fullføres innen 3.12 kl. 18:00 UTC); fcdata skriver 19:00 uten tidssone. PlayStyles med tak 3: Low Driven Shot (nivå 2), Quick Step (nivå 3) og First Touch (nivå 4), navnene står hos alle tre guidene. Svakfot +2 (maks 4) og skill moves +1 (maks 3). PS+-grense, repeterbar og roller er ikke oppgitt. Tallene er summen etter alle nivåer.",
-      "req": {
-        "max_ovr": 74,
-        "max_ps": 7,
-        "positions": [
-          "ST"
-        ],
-        "max_stats": {
-          "acceleration": 85,
-          "sprint_speed": 85
-        }
-      },
-      "up": {
-        "ovr": [
-          40,
-          81
-        ],
-        "wf": [
-          2,
-          4
-        ],
-        "sm": [
-          1,
-          3
-        ],
-        "face": {
-          "defending": [
-            20,
-            45
-          ]
-        },
-        "stats": {
-          "sprint_speed": [
-            40,
-            83
-          ],
-          "volleys": [
-            35,
-            80
-          ],
-          "curve": [
-            40,
-            80
-          ],
-          "dribbling": [
-            35,
-            80
-          ],
-          "strength": [
-            35,
-            75
-          ],
-          "positioning": [
-            40,
-            82
-          ],
-          "penalties": [
-            40,
-            80
-          ],
-          "agility": [
-            35,
-            80
-          ],
-          "composure": [
-            40,
-            80
-          ],
-          "aggression": [
-            20,
-            70
-          ],
-          "finishing": [
-            40,
-            83
-          ],
-          "vision": [
-            35,
-            75
-          ],
-          "balance": [
-            35,
-            78
-          ],
-          "shot_power": [
-            40,
-            83
-          ],
-          "short_passing": [
-            40,
-            78
-          ],
-          "reactions": [
-            35,
-            78
-          ],
-          "jumping": [
-            30,
-            78
-          ],
-          "acceleration": [
-            40,
-            83
-          ],
-          "long_shots": [
-            35,
-            75
-          ],
-          "long_passing": [
-            30,
-            70
-          ],
-          "ball_control": [
-            40,
-            80
-          ],
-          "stamina": [
-            30,
-            80
-          ]
-        },
-        "ps": [
-          [
-            "Low Driven Shot",
-            3
-          ],
-          [
-            "Quick Step",
-            3
-          ],
-          [
-            "First Touch",
-            3
-          ]
-        ]
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2866-striker-school/",
-        "https://www.fut.gg/evolutions/2665-striker-school/",
-        "https://futmind.com/articles/22116/ea-sports-fc-27-ultimate-team-striker-school-evolutions-guide",
-        "https://www.destructoid.com/best-players-for-fc-27-striker-school-evolution/",
-        "https://fcdata.io/evolutions/"
       ]
     },
     {
@@ -5127,6 +4730,371 @@
         "https://www.fut.gg/evolutions/2711-ground-wire/",
         "https://futmind.com/articles/23873/ea-sports-fc-27-ground-wire-evolution-guide-best-players-and-upgrades"
       ]
+    },
+    {
+      "key": "grafter",
+      "name": "Grafter",
+      "cost": "500 Barclaysmen-tokens (Token Store)",
+      "until": "2027-01-21T18:00Z",
+      "note": "Barclaysmen-evo (Token Store, 500 tokens hos fcdata, FUT.GG og moddingway), kom 3.12, fem nivåer, 5 kamper. Krav (maks 83 OVR, maks Pace 87, maks 7 PlayStyles, ingen PlayStyle+, ikke CB) og alle tall med tak er like hos fcdata og FUT.GG. fcdata utelukker også GK. PlayStyles: nivå 1 gir én PlayStyle+ (tak 1) og nivå 2–4 gir én PlayStyle hver (tak 4) ifølge fcdata og FUT.GG, men ingen kilde navngir dem, så de er utelatt (Evo Lab regner uten dem). Frist for å starte og fullføre 21.1.2027 kl. 18:00 UTC (fcdata «21 Jan 2027, 19:00», som er sentraleuropeisk tid slik futwithapero oppgir for Get It in the Mixer); FUT.GG viser ingen dato. fcdata har evoen to ganger (ID 2901 og 2928, med og uten krav om online), med like tall. Repeterbar er ikke oppgitt. Tallene er summen etter alle nivåer.",
+      "req": {
+        "max_ovr": 83,
+        "max_pace": 87,
+        "max_ps": 7,
+        "max_psp": 0,
+        "not_positions": [
+          "CB",
+          "GK"
+        ]
+      },
+      "up": {
+        "ovr": [
+          18,
+          87
+        ],
+        "wf": [
+          2,
+          4
+        ],
+        "sm": [
+          2,
+          4
+        ],
+        "stats": {
+          "long_shots": [
+            15,
+            85
+          ],
+          "curve": [
+            12,
+            84
+          ],
+          "dribbling": [
+            15,
+            86
+          ],
+          "stamina": [
+            18,
+            88
+          ],
+          "sprint_speed": [
+            18,
+            84
+          ],
+          "vision": [
+            18,
+            87
+          ],
+          "agility": [
+            12,
+            85
+          ],
+          "composure": [
+            18,
+            87
+          ],
+          "strength": [
+            18,
+            86
+          ],
+          "positioning": [
+            12,
+            85
+          ],
+          "crossing": [
+            12,
+            82
+          ],
+          "balance": [
+            12,
+            84
+          ],
+          "interceptions": [
+            12,
+            84
+          ],
+          "aggression": [
+            12,
+            82
+          ],
+          "finishing": [
+            12,
+            84
+          ],
+          "short_passing": [
+            18,
+            88
+          ],
+          "reactions": [
+            18,
+            87
+          ],
+          "def_awareness": [
+            12,
+            82
+          ],
+          "acceleration": [
+            18,
+            85
+          ],
+          "shot_power": [
+            15,
+            87
+          ],
+          "long_passing": [
+            18,
+            87
+          ],
+          "ball_control": [
+            18,
+            88
+          ],
+          "standing_tackle": [
+            12,
+            84
+          ]
+        }
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2928-grafter/",
+        "https://www.fut.gg/evolutions/2725-grafter/",
+        "https://www.moddingway.com/fut/news/10673/fc-27-barclaysmen-token-store"
+      ]
+    },
+    {
+      "key": "cold_tuesday_night",
+      "name": "Cold Tuesday Night",
+      "cost": "500 Barclaysmen-tokens (Token Store)",
+      "until": "2027-01-21T18:00Z",
+      "unchecked": "krever minst 65 i Defending (hovedtall), som Evo Lab ikke kan sjekke",
+      "note": "Barclaysmen-evo (Token Store, 500 tokens hos fcdata, FUT.GG og moddingway), kom 3.12, fem nivåer, 5 kamper. Krav (maks 83 OVR, maks Pace 89, minst 65 Defending, maks 7 PlayStyles, ingen PlayStyle+) og alle tall med tak er like hos fcdata og FUT.GG. Ingen posisjonskrav hos noen av dem (FUT.GG anbefaler CB). Kravet om minst 65 Defending kan ikke sjekkes av Evo Lab, så evoen står som «sjekk selv». PlayStyles: nivå 1 gir én PlayStyle+ (tak 1) og nivå 2–4 gir én PlayStyle hver (tak 4) ifølge fcdata og FUT.GG, men ingen kilde navngir dem, så de er utelatt (Evo Lab regner uten dem). Frist for å starte og fullføre 21.1.2027 kl. 18:00 UTC (fcdata «21 Jan 2027, 19:00», som er sentraleuropeisk tid slik futwithapero oppgir for Get It in the Mixer); FUT.GG viser ingen dato. fcdata har evoen to ganger (ID 2900 og 2930), med like tall. Repeterbar er ikke oppgitt. Tallene er summen etter alle nivåer.",
+      "req": {
+        "max_ovr": 83,
+        "max_pace": 89,
+        "max_ps": 7,
+        "max_psp": 0
+      },
+      "up": {
+        "ovr": [
+          18,
+          87
+        ],
+        "wf": [
+          2,
+          4
+        ],
+        "sm": [
+          2,
+          4
+        ],
+        "stats": {
+          "long_passing": [
+            12,
+            80
+          ],
+          "composure": [
+            12,
+            85
+          ],
+          "sliding_tackle": [
+            15,
+            86
+          ],
+          "sprint_speed": [
+            18,
+            84
+          ],
+          "agility": [
+            10,
+            84
+          ],
+          "interceptions": [
+            12,
+            84
+          ],
+          "jumping": [
+            12,
+            84
+          ],
+          "vision": [
+            10,
+            75
+          ],
+          "balance": [
+            10,
+            84
+          ],
+          "heading_accuracy": [
+            15,
+            85
+          ],
+          "stamina": [
+            12,
+            90
+          ],
+          "crossing": [
+            10,
+            80
+          ],
+          "reactions": [
+            12,
+            85
+          ],
+          "def_awareness": [
+            15,
+            87
+          ],
+          "strength": [
+            15,
+            84
+          ],
+          "acceleration": [
+            18,
+            85
+          ],
+          "short_passing": [
+            12,
+            84
+          ],
+          "ball_control": [
+            12,
+            82
+          ],
+          "standing_tackle": [
+            15,
+            87
+          ],
+          "aggression": [
+            12,
+            84
+          ]
+        }
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2930-cold-tuesday-night/",
+        "https://www.fut.gg/evolutions/2724-cold-tuesday-night/",
+        "https://www.moddingway.com/fut/news/10673/fc-27-barclaysmen-token-store"
+      ]
+    },
+    {
+      "key": "get_it_in_the_mixer",
+      "name": "Get It in the Mixer",
+      "cost": "500 Barclaysmen-tokens (Token Store)",
+      "until": "2027-01-21T18:00Z",
+      "unchecked": "krever minst 65 i Shooting (hovedtall), som Evo Lab ikke kan sjekke",
+      "note": "Barclaysmen-evo, kom 3.12, fem nivåer, 5 kamper. Kostnad 500 tokens i Token Store hos fcdata, FUT.GG og moddingway; futwithapero kaller den gratis. Krav (maks 83 OVR, maks Pace 89, minst 65 Shooting, maks 7 PlayStyles, ingen PlayStyle+, ikke CB/CDM) og alle tall med tak er like hos fcdata, FUT.GG og futwithapero. fcdata utelukker også GK. Kravet om minst 65 Shooting kan ikke sjekkes av Evo Lab, så evoen står som «sjekk selv». PlayStyles: nivå 1 gir én PlayStyle+ (tak 1) og nivå 2–4 gir én PlayStyle hver (tak 4) ifølge fcdata og FUT.GG, men ingen kilde navngir dem, så de er utelatt (Evo Lab regner uten dem). Frist for å starte og fullføre 21.1.2027 kl. 18:00 UTC (fcdata «21 Jan 2027, 19:00», som er sentraleuropeisk tid slik futwithapero oppgir for Get It in the Mixer); FUT.GG viser ingen dato. fcdata har evoen to ganger (ID 2899 og 2929), med like tall. Repeterbar er ikke oppgitt. Tallene er summen etter alle nivåer.",
+      "req": {
+        "max_ovr": 83,
+        "max_pace": 89,
+        "max_ps": 7,
+        "max_psp": 0,
+        "not_positions": [
+          "CB",
+          "CDM",
+          "GK"
+        ]
+      },
+      "up": {
+        "ovr": [
+          18,
+          87
+        ],
+        "wf": [
+          2,
+          4
+        ],
+        "sm": [
+          2,
+          4
+        ],
+        "stats": {
+          "long_shots": [
+            15,
+            85
+          ],
+          "curve": [
+            12,
+            82
+          ],
+          "dribbling": [
+            18,
+            86
+          ],
+          "sprint_speed": [
+            18,
+            84
+          ],
+          "volleys": [
+            15,
+            82
+          ],
+          "agility": [
+            18,
+            89
+          ],
+          "composure": [
+            18,
+            86
+          ],
+          "positioning": [
+            18,
+            87
+          ],
+          "vision": [
+            10,
+            80
+          ],
+          "balance": [
+            18,
+            88
+          ],
+          "jumping": [
+            10,
+            78
+          ],
+          "finishing": [
+            18,
+            86
+          ],
+          "crossing": [
+            10,
+            78
+          ],
+          "reactions": [
+            18,
+            86
+          ],
+          "stamina": [
+            10,
+            80
+          ],
+          "acceleration": [
+            18,
+            85
+          ],
+          "shot_power": [
+            18,
+            86
+          ],
+          "short_passing": [
+            12,
+            83
+          ],
+          "ball_control": [
+            18,
+            87
+          ],
+          "strength": [
+            12,
+            80
+          ]
+        }
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2929-get-it-in-the-mixer/",
+        "https://www.fut.gg/evolutions/2726-get-it-in-the-mixer/",
+        "https://futwithapero.com/get-it-in-the-mixer-fc-27/"
+      ]
     }
   ],
   "_hoppet_over": [
@@ -5219,6 +5187,11 @@
       "navn": "Claim and Contain",
       "grunn": "Bare FUT.GGs detaljside (CB, maks 81 OVR, maks 2 PS, 0 PS+, låses opp via «Fast as Lightning!»), uten tall for nivåene («Stats Boost +0»). Står ikke lenger i FUT.GGs liste; futwiz kunne ikke hentes.",
       "dato": "2026-12-01"
+    },
+    {
+      "navn": "HOF Talisman / HOF Maestro / HOF Shield",
+      "grunn": "Krever Hall of FUT-basekort (rarity, kan ikke sjekkes), bare fcdata har dem, og den viser bare økning i hovedtall per eksempelkort, ikke attributter med tak. 500 tokens (Gallery Token Store), frist 30.9.2027.",
+      "dato": "2026-12-03"
     }
   ]
 }
