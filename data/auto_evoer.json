@@ -1,6 +1,6 @@
 {
   "_info": "Evoer lagt inn av den daglige sjekken (Claude). Hver evo er sjekket mot minst to kilder, se sources. Din egen data/mine_evoer.json overstyrer evoer med samme key. Sjekk med: py -m fcrating evo-sjekk",
-  "_sjekket": "2026-12-04T18:30:00Z",
+  "_sjekket": "2026-12-05T17:30:00Z",
   "evos": [
     {
       "key": "quick_step_ps",
@@ -5024,6 +5024,135 @@
         "https://futmind.com/articles/24056/ea-sports-fc-27-kop-captain-evolution-guide-best-players-requirements-and-upgrades",
         "https://imiglioridififa.com/nuova-evoluzione-capitano-della-kop-su-ea-fc-27-come-trasformare-un-difensore-da-82-in-un-muro-da-84-ovr-ripetibile-2-volte/"
       ]
+    },
+    {
+      "key": "la_pausa",
+      "name": "La Pausa",
+      "cost": "gratis",
+      "until": "2027-09-29T23:00Z",
+      "note": "Gratis evo for CM, fem nivåer, 5 kamper. Krav (maks 83 OVR, CM, maks 7 PlayStyles, 0 PlayStyle+, ikke LW/RW/ST) og alle 22 attributter med tak, OVR +35 til 86, WF +3 til 4 og SM +3 til 4 er like hos fcdata (2931) og nokafut; FUT.GG (2730) hadde de samme tallene ved forrige kjøring. fcdata utelukker også GK. PlayStyles: fcdata viser én PlayStyle+ på nivå 1 (tak 1) og én PlayStyle på hvert av nivå 2–5 (tak 4), men navngir dem ikke. nokafut nevner Technical, Tiki Taka, Pinged Pass, Long Ball Pass og Incisive Pass uten å si hvilken som er PlayStyle+ eller taket, så de er utelatt (Evo Lab regner uten dem). Frist: fcdata «30 Sept 2027» (klokkeslettet varierer mellom henting, 00:00/02:00 uten tidssone); brukt tidligste tolkning, 29.9 kl. 23:00 UTC som for de andre gratis-evoene; nokafut sier «No end date». Repeterbar er ikke oppgitt. Tallene er summen etter alle nivåer.",
+      "req": {
+        "max_ovr": 83,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "CM"
+        ],
+        "not_positions": [
+          "LW",
+          "RW",
+          "ST",
+          "GK"
+        ]
+      },
+      "up": {
+        "ovr": [
+          35,
+          86
+        ],
+        "wf": [
+          3,
+          4
+        ],
+        "sm": [
+          3,
+          4
+        ],
+        "stats": {
+          "shot_power": [
+            30,
+            81
+          ],
+          "short_passing": [
+            35,
+            89
+          ],
+          "reactions": [
+            30,
+            84
+          ],
+          "def_awareness": [
+            30,
+            80
+          ],
+          "acceleration": [
+            30,
+            80
+          ],
+          "long_shots": [
+            30,
+            85
+          ],
+          "long_passing": [
+            35,
+            88
+          ],
+          "ball_control": [
+            35,
+            87
+          ],
+          "standing_tackle": [
+            30,
+            82
+          ],
+          "sprint_speed": [
+            30,
+            80
+          ],
+          "vision": [
+            35,
+            89
+          ],
+          "curve": [
+            35,
+            87
+          ],
+          "dribbling": [
+            35,
+            86
+          ],
+          "stamina": [
+            30,
+            87
+          ],
+          "positioning": [
+            35,
+            85
+          ],
+          "crossing": [
+            30,
+            82
+          ],
+          "agility": [
+            35,
+            87
+          ],
+          "composure": [
+            30,
+            87
+          ],
+          "finishing": [
+            30,
+            82
+          ],
+          "fk_accuracy": [
+            25,
+            82
+          ],
+          "balance": [
+            35,
+            88
+          ],
+          "interceptions": [
+            30,
+            85
+          ]
+        }
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2931-la-pausa/",
+        "https://nokafut.com/en/fc27/evolution/2931-la-pausa"
+      ]
     }
   ],
   "_hoppet_over": [
@@ -5123,9 +5252,14 @@
       "dato": "2026-12-03"
     },
     {
-      "navn": "La Pausa",
-      "grunn": "Krav og tall er like hos fcdata (2931) og FUT.GG (2730): gratis, CM, maks 83 OVR, maks 7 PS, 0 PS+, OVR +35 til 86, WF +3 til 4, SM +3 til 4, frist 30.9.2027. Men ingen kilde som kunne leses, viser navnene på PlayStyle+ (nivå 1, tak 1) og de fire PlayStylene (tak 4); Destructoid, FUTWIZ og FUTBIN kunne ikke hentes.",
-      "dato": "2026-12-04"
+      "navn": "Studge Shuffle",
+      "grunn": "Ny (ST, maks 82 OVR, maks Pace 90, maks 7 PS, 0 PS+, 30 000 mynter/150 points, frist 15.12 «19:00» hos fcdata), men bare fcdata har den ennå, og PlayStyle+-navnet (nivå 1) og PlayStyle-navnene (nivå 2–3, tak 4) mangler. Svakfot oppgis uklart («+2 WF, 3 til 4»). Sjekkes mot en andre kilde neste kjøring.",
+      "dato": "2026-12-05"
+    },
+    {
+      "navn": "Blue Classic Arrow Spin / Blue Match Spark / PL Barclaysmen Regular Badge",
+      "grunn": "Bare kortdesign/merke, ingen tall (fcdata: 10 000 / 20 000 mynter, badge gratis).",
+      "dato": "2026-12-05"
     }
   ]
 }
