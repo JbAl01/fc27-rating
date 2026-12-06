@@ -1,6 +1,6 @@
 {
   "_info": "Evoer lagt inn av den daglige sjekken (Claude). Hver evo er sjekket mot minst to kilder, se sources. Din egen data/mine_evoer.json overstyrer evoer med samme key. Sjekk med: py -m fcrating evo-sjekk",
-  "_sjekket": "2026-12-05T17:30:00Z",
+  "_sjekket": "2026-12-06T18:30:00Z",
   "evos": [
     {
       "key": "quick_step_ps",
@@ -1753,133 +1753,6 @@
         "https://www.fut.gg/evolutions/2607-flank-masterclass-sp-22/",
         "https://www.destructoid.com/best-players-for-fc-27-flank-masterclass-evolution/",
         "https://www.fut.gg/season-pass/"
-      ]
-    },
-    {
-      "key": "top_tier_striker",
-      "name": "Top Tier Striker",
-      "cost": "gratis",
-      "until": "2026-11-29T18:00Z",
-      "note": "Kom 18.–19.11. Bare én kilde så langt: fcdata (detaljside med alle fem nivåer, sjekket 19.11). FUT.GG har en detaljside (2670) og nevner evoen på «best»-siden, men den kunne ikke hentes; futmind, Destructoid og futfc.gg hadde den ikke ennå. Fristen: fcdata skriver «Submit by 29 Nov 2026, 19:00» uten tidssone (fullføres innen 6.12), satt til 18:00 UTC som for de andre evoene fra fcdata (samme visning ga 27.11 19:00 for Feline Flex). Fire PlayStyles med tak 4 (én på hvert av nivå 2–5); navnene Finesse Shot, Tiki Taka, Technical og Trickster står bare i fcdatas evoliste, ikke hvilket nivå hver kommer på. Krever 0 PlayStyle+. Svakfot +1 (maks 4) og skill moves +1 (maks 4). «+7 OVR (maks 84)» står på nivå 1. Repeterbar og roller er ikke oppgitt. Tallene er summen etter alle nivåer. Neste kjøring bør sjekke mot FUT.GG eller en guide.",
-      "req": {
-        "max_ovr": 82,
-        "max_pace": 90,
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "ST"
-        ]
-      },
-      "up": {
-        "ovr": [
-          7,
-          84
-        ],
-        "wf": [
-          1,
-          4
-        ],
-        "sm": [
-          1,
-          4
-        ],
-        "stats": {
-          "acceleration": [
-            15,
-            85
-          ],
-          "long_shots": [
-            15,
-            84
-          ],
-          "long_passing": [
-            15,
-            80
-          ],
-          "ball_control": [
-            15,
-            81
-          ],
-          "sprint_speed": [
-            15,
-            85
-          ],
-          "volleys": [
-            15,
-            84
-          ],
-          "curve": [
-            15,
-            80
-          ],
-          "dribbling": [
-            15,
-            81
-          ],
-          "positioning": [
-            15,
-            85
-          ],
-          "vision": [
-            15,
-            84
-          ],
-          "agility": [
-            20,
-            90
-          ],
-          "composure": [
-            15,
-            82
-          ],
-          "finishing": [
-            15,
-            85
-          ],
-          "crossing": [
-            15,
-            80
-          ],
-          "balance": [
-            15,
-            82
-          ],
-          "shot_power": [
-            15,
-            84
-          ],
-          "short_passing": [
-            15,
-            85
-          ],
-          "reactions": [
-            15,
-            82
-          ]
-        },
-        "ps": [
-          [
-            "Finesse Shot",
-            4
-          ],
-          [
-            "Tiki Taka",
-            4
-          ],
-          [
-            "Technical",
-            4
-          ],
-          [
-            "Trickster",
-            4
-          ]
-        ]
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2871-top-tier-striker/",
-        "https://fcdata.io/evolutions/",
-        "https://www.fut.gg/evolutions/best/"
       ]
     },
     {
@@ -5153,6 +5026,127 @@
         "https://fcdata.io/fc27/evolutions/2931-la-pausa/",
         "https://nokafut.com/en/fc27/evolution/2931-la-pausa"
       ]
+    },
+    {
+      "key": "studge_shuffle",
+      "name": "Studge Shuffle",
+      "cost": "30 000 mynter / 150 FC Points",
+      "until": "2026-12-15T18:00Z",
+      "note": "ST-evo, fire nivåer, én kamp per nivå. Krav (maks 82 OVR, ST, maks Pace 90, maks 7 PlayStyles, 0 PlayStyle+) og alle attributter med tak, OVR +7 til 85 og svakfot +2 til 4 er like hos fcdata og futmind (artikkel og evoside). Kostnad 30 000 mynter / 150 points hos fcdata og futmind-evosiden (futmind-artikkelen nevner ingen kostnad). PlayStyle+ Gamechanger (nivå 1, tak 1 hos fcdata), PlayStyles Quick Step (nivå 2) og Press Proven (nivå 3), tak 4 (fcdata og futmind). Frist for å starte 15.12 kl. 18:00 UTC, fullføres innen 22.12 (futmind; fcdata «15 Dec 2026, 19:00» uten tidssone). Repeterbar er ikke oppgitt. Tallene er summen etter alle nivåer.",
+      "req": {
+        "max_ovr": 82,
+        "max_pace": 90,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "ST"
+        ]
+      },
+      "up": {
+        "ovr": [
+          7,
+          85
+        ],
+        "wf": [
+          2,
+          4
+        ],
+        "psp": [
+          [
+            "Gamechanger",
+            1
+          ]
+        ],
+        "ps": [
+          [
+            "Quick Step",
+            4
+          ],
+          [
+            "Press Proven",
+            4
+          ]
+        ],
+        "stats": {
+          "shot_power": [
+            20,
+            85
+          ],
+          "crossing": [
+            7,
+            80
+          ],
+          "agility": [
+            15,
+            84
+          ],
+          "dribbling": [
+            15,
+            83
+          ],
+          "sprint_speed": [
+            15,
+            86
+          ],
+          "long_shots": [
+            20,
+            84
+          ],
+          "fk_accuracy": [
+            7,
+            81
+          ],
+          "balance": [
+            15,
+            84
+          ],
+          "composure": [
+            10,
+            82
+          ],
+          "positioning": [
+            20,
+            84
+          ],
+          "volleys": [
+            20,
+            85
+          ],
+          "short_passing": [
+            7,
+            81
+          ],
+          "reactions": [
+            15,
+            83
+          ],
+          "acceleration": [
+            15,
+            86
+          ],
+          "finishing": [
+            20,
+            84
+          ],
+          "penalties": [
+            20,
+            86
+          ],
+          "long_passing": [
+            7,
+            80
+          ],
+          "ball_control": [
+            15,
+            83
+          ]
+        }
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2939-studge-shuffle/",
+        "https://futmind.com/articles/24177/ea-sports-fc-27-ultimate-team-studge-shuffle-evolution-guide",
+        "https://futmind.com/evolutions/2939/studge-shuffle"
+      ]
     }
   ],
   "_hoppet_over": [
@@ -5252,14 +5246,14 @@
       "dato": "2026-12-03"
     },
     {
-      "navn": "Studge Shuffle",
-      "grunn": "Ny (ST, maks 82 OVR, maks Pace 90, maks 7 PS, 0 PS+, 30 000 mynter/150 points, frist 15.12 «19:00» hos fcdata), men bare fcdata har den ennå, og PlayStyle+-navnet (nivå 1) og PlayStyle-navnene (nivå 2–3, tak 4) mangler. Svakfot oppgis uklart («+2 WF, 3 til 4»). Sjekkes mot en andre kilde neste kjøring.",
-      "dato": "2026-12-05"
-    },
-    {
       "navn": "Blue Classic Arrow Spin / Blue Match Spark / PL Barclaysmen Regular Badge",
       "grunn": "Bare kortdesign/merke, ingen tall (fcdata: 10 000 / 20 000 mynter, badge gratis).",
       "dato": "2026-12-05"
+    },
+    {
+      "navn": "Safe as Houses",
+      "grunn": "Ny gratis GK-evo (maks 82 OVR, maks 7 PS, 0 PS+, frist 16.12 «19:00» hos fcdata, OVR +8 til 84). Bare fcdata har tallene; FUT.GG-listen viser den som åpen men uten detaljside, og futmind/futbin/futnext kunne ikke hentes. fcdata navngir ikke PlayStylene og «POS +15 (til 86)» er uklart. Sjekkes mot en andre kilde neste kjøring.",
+      "dato": "2026-12-06"
     }
   ]
 }
