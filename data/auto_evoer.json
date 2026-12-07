@@ -1,6 +1,6 @@
 {
   "_info": "Evoer lagt inn av den daglige sjekken (Claude). Hver evo er sjekket mot minst to kilder, se sources. Din egen data/mine_evoer.json overstyrer evoer med samme key. Sjekk med: py -m fcrating evo-sjekk",
-  "_sjekket": "2026-12-06T18:30:00Z",
+  "_sjekket": "2026-12-07T18:30:00Z",
   "evos": [
     {
       "key": "quick_step_ps",
@@ -1820,131 +1820,6 @@
       ]
     },
     {
-      "key": "circuit_breaker",
-      "name": "Circuit Breaker",
-      "cost": "gratis",
-      "until": "2026-11-30T18:00Z",
-      "note": "Thunderstruck-evo. Krav (maks 83 OVR, RW/RM, ikke ST, maks Defending 74, maks 7 PlayStyles, ingen PlayStyle+) og tallene for alle fire nivåer er like hos fcdata, FUT.GG og futmind. fcdata nevner også GK som utelukket posisjon. Navnene på PlayStylene (Quick Step, Trickster, Finesse Shot, hver med tak 3) står bare hos futmind; fcdata og FUT.GG viser tre PlayStyles med tak 3. Svakfot +1 (maks 4) og skill moves +1 (maks 4) hos alle. Fristen 30.11 kl. 18:00 UTC står hos futmind og stemmer med fcdata («Submit by 30 Nov 2026, 19:00» uten tidssone); FUT.GG viser ingen dato. FUT.GG sier online kreves, fcdata sier nei. Repeterbar er ikke oppgitt. Tallene er summen etter alle nivåer.",
-      "req": {
-        "max_ovr": 83,
-        "max_face": {
-          "defending": 74
-        },
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "RW",
-          "RM"
-        ],
-        "not_positions": [
-          "ST"
-        ]
-      },
-      "up": {
-        "ovr": [
-          12,
-          86
-        ],
-        "wf": [
-          1,
-          4
-        ],
-        "sm": [
-          1,
-          4
-        ],
-        "stats": {
-          "acceleration": [
-            30,
-            88
-          ],
-          "shot_power": [
-            30,
-            81
-          ],
-          "short_passing": [
-            25,
-            82
-          ],
-          "balance": [
-            30,
-            86
-          ],
-          "composure": [
-            30,
-            84
-          ],
-          "sprint_speed": [
-            30,
-            88
-          ],
-          "long_shots": [
-            30,
-            80
-          ],
-          "long_passing": [
-            25,
-            80
-          ],
-          "reactions": [
-            30,
-            85
-          ],
-          "positioning": [
-            30,
-            83
-          ],
-          "vision": [
-            25,
-            80
-          ],
-          "curve": [
-            25,
-            81
-          ],
-          "ball_control": [
-            30,
-            86
-          ],
-          "finishing": [
-            30,
-            83
-          ],
-          "crossing": [
-            25,
-            81
-          ],
-          "agility": [
-            30,
-            87
-          ],
-          "dribbling": [
-            30,
-            85
-          ]
-        },
-        "ps": [
-          [
-            "Quick Step",
-            3
-          ],
-          [
-            "Trickster",
-            3
-          ],
-          [
-            "Finesse Shot",
-            3
-          ]
-        ]
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2889-circuit-breaker/",
-        "https://www.fut.gg/evolutions/2671-circuit-breaker/",
-        "https://futmind.com/articles/22465/ea-sports-fc-27-ultimate-team-circuit-breaker-evolution-guide"
-      ]
-    },
-    {
       "key": "storm_wall",
       "name": "Storm Wall",
       "cost": "50 000 mynter / 250 FC Points",
@@ -2806,287 +2681,6 @@
         "https://fcdata.io/fc27/evolutions/2873-cutting-edge/",
         "https://timesaver.gg/blog/fc-27-cutting-edge-pocket-watcher-evo-worth-thunderstruck-tokens",
         "https://www.futnext.com/evolutions/cutting-edge/2873"
-      ]
-    },
-    {
-      "key": "static_surge",
-      "name": "Static Surge",
-      "cost": "gratis",
-      "until": "2026-11-30T18:00Z",
-      "note": "Thunderstruck-evo for LB/RB (første steg før Tempest Strike, men ingen kilde sier at den kreves). Krav (maks 81 OVR, LB/RB, ikke CB/CDM, maks Pace 86, maks 7 PlayStyles, ingen PlayStyle+) og alle attributtøkninger med tak for alle fem nivåer er like hos fcdata og FUT.GG. fcdata utelukker også GK. Ingen av sidene navngir PlayStylen på nivå 2 (bare taket 3); navnet Jockey er tatt fra beskrivelsen hos fcdata, usikkert. Svakfot +2 (maks 3) og skill moves +2 (maks 3) står i oppgraderingslinjene hos begge, men kortbildet hos fcdata viser 3★/4★, så dette er litt usikkert. Frist: fcdata «30 Nov 2026, 19:00» uten tidssone, satt til 18:00 UTC (samme som Tempest Strike hos futmind). 5 kamper. Repeterbar ikke oppgitt. Tallene er summen etter alle nivåer.",
-      "req": {
-        "max_ovr": 81,
-        "max_pace": 86,
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "LB",
-          "RB"
-        ],
-        "not_positions": [
-          "CB",
-          "CDM",
-          "GK"
-        ]
-      },
-      "up": {
-        "ovr": [
-          20,
-          82
-        ],
-        "wf": [
-          2,
-          3
-        ],
-        "sm": [
-          2,
-          3
-        ],
-        "ps": [
-          [
-            "Jockey",
-            3
-          ]
-        ],
-        "stats": {
-          "crossing": [
-            25,
-            78
-          ],
-          "balance": [
-            20,
-            78
-          ],
-          "interceptions": [
-            25,
-            76
-          ],
-          "jumping": [
-            20,
-            76
-          ],
-          "short_passing": [
-            25,
-            76
-          ],
-          "reactions": [
-            25,
-            77
-          ],
-          "heading_accuracy": [
-            20,
-            73
-          ],
-          "stamina": [
-            30,
-            84
-          ],
-          "acceleration": [
-            20,
-            82
-          ],
-          "long_passing": [
-            20,
-            75
-          ],
-          "ball_control": [
-            25,
-            76
-          ],
-          "def_awareness": [
-            25,
-            75
-          ],
-          "strength": [
-            20,
-            75
-          ],
-          "sprint_speed": [
-            20,
-            83
-          ],
-          "curve": [
-            20,
-            75
-          ],
-          "dribbling": [
-            25,
-            76
-          ],
-          "standing_tackle": [
-            25,
-            77
-          ],
-          "aggression": [
-            20,
-            77
-          ],
-          "vision": [
-            20,
-            73
-          ],
-          "agility": [
-            20,
-            78
-          ],
-          "composure": [
-            20,
-            78
-          ],
-          "sliding_tackle": [
-            25,
-            77
-          ]
-        }
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2896-static-surge/",
-        "https://www.fut.gg/evolutions/2695-static-surge/"
-      ]
-    },
-    {
-      "key": "tempest_strike",
-      "name": "Tempest Strike",
-      "cost": "gratis",
-      "until": "2026-11-30T18:00Z",
-      "note": "Thunderstruck-evo for LB/RB (naturlig steg etter Static Surge, som slutter på 82). Krav (maks 82 OVR, LB/RB, ikke CB/CDM, maks Pace 86, maks 7 PlayStyles, ingen PlayStyle+) og alle tall for fem nivåer er like hos fcdata, FUT.GG og futmind. fcdata utelukker også GK. PlayStyles (tak 3): Quick Step (nivå 2), Whipped Pass (nivå 3), Intercept (nivå 4), navngitt hos futmind og i fcdatas beskrivelse; FUT.GG viser bare taket 3. Svakfot +1 (maks 4), skill moves +1 (maks 4) (fcdatas kortbilde viser 3★ etter nivå 3, oppgraderingslinjene hos alle tre sier 4). Frist: futmind «2026-11-30 18:00 UTC», fcdata «30 Nov 2026, 19:00» uten tidssone. Repeterbar ikke oppgitt.",
-      "req": {
-        "max_ovr": 82,
-        "max_pace": 86,
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "LB",
-          "RB"
-        ],
-        "not_positions": [
-          "CB",
-          "CDM",
-          "GK"
-        ]
-      },
-      "up": {
-        "ovr": [
-          12,
-          85
-        ],
-        "wf": [
-          1,
-          4
-        ],
-        "sm": [
-          1,
-          4
-        ],
-        "ps": [
-          [
-            "Quick Step",
-            3
-          ],
-          [
-            "Whipped Pass",
-            3
-          ],
-          [
-            "Intercept",
-            3
-          ]
-        ],
-        "stats": {
-          "sprint_speed": [
-            12,
-            88
-          ],
-          "curve": [
-            13,
-            79
-          ],
-          "dribbling": [
-            10,
-            82
-          ],
-          "standing_tackle": [
-            13,
-            84
-          ],
-          "aggression": [
-            13,
-            79
-          ],
-          "vision": [
-            10,
-            78
-          ],
-          "agility": [
-            9,
-            83
-          ],
-          "composure": [
-            11,
-            81
-          ],
-          "sliding_tackle": [
-            25,
-            82
-          ],
-          "crossing": [
-            12,
-            83
-          ],
-          "balance": [
-            9,
-            83
-          ],
-          "interceptions": [
-            13,
-            83
-          ],
-          "jumping": [
-            13,
-            84
-          ],
-          "short_passing": [
-            10,
-            83
-          ],
-          "reactions": [
-            10,
-            84
-          ],
-          "heading_accuracy": [
-            10,
-            74
-          ],
-          "stamina": [
-            12,
-            86
-          ],
-          "acceleration": [
-            12,
-            87
-          ],
-          "long_passing": [
-            11,
-            78
-          ],
-          "ball_control": [
-            10,
-            83
-          ],
-          "def_awareness": [
-            15,
-            83
-          ],
-          "strength": [
-            15,
-            78
-          ]
-        }
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2895-tempest-strike/",
-        "https://www.fut.gg/evolutions/2694-tempest-strike/",
-        "https://futmind.com/articles/23120/ea-sports-fc-27-ultimate-team-tempest-strike-evolution-guide"
       ]
     },
     {
@@ -5147,6 +4741,82 @@
         "https://futmind.com/articles/24177/ea-sports-fc-27-ultimate-team-studge-shuffle-evolution-guide",
         "https://futmind.com/evolutions/2939/studge-shuffle"
       ]
+    },
+    {
+      "key": "safe_as_houses",
+      "name": "Safe as Houses",
+      "cost": "gratis",
+      "until": "2026-12-16T18:00Z",
+      "note": "Gratis GK-evo, to nivåer, 4 kamper (2 per nivå, Squad Battles min. Semi-Pro eller Rivals/Champions/Live Events). Krav (maks 82 OVR, GK, maks 7 PlayStyles, 0 PlayStyle+) og alle attributter med tak og OVR +8 til 84 er like hos fcdata, futmind og timesaver.gg. PlayStyle+ 1v1 Close Down (nivå 1) og PlayStyles Deflector og Pinged Pass (nivå 2, tak 4) står hos futmind og timesaver; fcdata viser bare antall. Frist for å starte 16.12 kl. 18:00 UTC, fullføres innen 23.12 (futmind, timesaver; fcdata «16 Dec 2026, 19:00» uten tidssone). Ikke repeterbar (timesaver). Tallene er summen etter alle nivåer.",
+      "req": {
+        "max_ovr": 82,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "GK"
+        ]
+      },
+      "up": {
+        "ovr": [
+          8,
+          84
+        ],
+        "psp": [
+          [
+            "1v1 Close Down",
+            1
+          ]
+        ],
+        "ps": [
+          [
+            "Deflector",
+            4
+          ],
+          [
+            "Pinged Pass",
+            4
+          ]
+        ],
+        "stats": {
+          "acceleration": [
+            15,
+            45
+          ],
+          "reactions": [
+            15,
+            80
+          ],
+          "gk_kicking": [
+            8,
+            78
+          ],
+          "gk_reflexes": [
+            10,
+            83
+          ],
+          "sprint_speed": [
+            15,
+            45
+          ],
+          "gk_diving": [
+            8,
+            81
+          ],
+          "gk_handling": [
+            10,
+            84
+          ],
+          "gk_positioning": [
+            15,
+            86
+          ]
+        }
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2940-safe-as-houses/",
+        "https://futmind.com/articles/24279/safe-as-houses-evolution-guide-best-players-requirements-and-upgrades-in-ea-sports-fc-27-ultimate-te",
+        "https://timesaver.gg/blog/fc-27-safe-as-houses-evolution-best-goalkeepers-free-84-gk"
+      ]
     }
   ],
   "_hoppet_over": [
@@ -5251,9 +4921,9 @@
       "dato": "2026-12-05"
     },
     {
-      "navn": "Safe as Houses",
-      "grunn": "Ny gratis GK-evo (maks 82 OVR, maks 7 PS, 0 PS+, frist 16.12 «19:00» hos fcdata, OVR +8 til 84). Bare fcdata har tallene; FUT.GG-listen viser den som åpen men uten detaljside, og futmind/futbin/futnext kunne ikke hentes. fcdata navngir ikke PlayStylene og «POS +15 (til 86)» er uklart. Sjekkes mot en andre kilde neste kjøring.",
-      "dato": "2026-12-06"
+      "navn": "Sesong 3-passet: Viking Row [SP+ 5] / Heavyweight Finisher [SP 7] / The Robot [SP 15] / Mohawk Magic [SP 16] / Quiet Genius [SP+ 24] / Gamechanger+ [SP 28] / Rapid+ [SP+ 28]",
+      "grunn": "Navn, nivå i passet og PlayStyles står hos FUT.GG (sesongpass) og RealSport101, men ingen kilde som kunne hentes har brukbare tall: FUT.GGs Quiet Genius-side viser «+50» på alt (feillest), de andre FUT.GG-sidene ble avvist, futbin/futwiz feilet, fcdata/futmind har dem ikke. Ingen frist oppgitt (pass ut 14.1.2027). Sjekkes neste kjøring.",
+      "dato": "2026-12-07"
     }
   ]
 }
