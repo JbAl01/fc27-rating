@@ -1,6 +1,6 @@
 {
   "_info": "Evoer lagt inn av den daglige sjekken (Claude). Hver evo er sjekket mot minst to kilder, se sources. Din egen data/mine_evoer.json overstyrer evoer med samme key. Sjekk med: py -m fcrating evo-sjekk",
-  "_sjekket": "2026-12-07T18:30:00Z",
+  "_sjekket": "2026-12-08T18:30:00Z",
   "evos": [
     {
       "key": "quick_step_ps",
@@ -1820,130 +1820,6 @@
       ]
     },
     {
-      "key": "storm_wall",
-      "name": "Storm Wall",
-      "cost": "50 000 mynter / 250 FC Points",
-      "until": "2026-12-01T18:00Z",
-      "note": "Thunderstruck-evo for midtstoppere, kom 21.11. Krav (maks 82 OVR, CB, maks Pace 82, maks 7 PlayStyles, ingen PlayStyle+) og tallene for alle fire nivåer er like hos fcdata og futmind. Kostnaden er usikker: fcdata viser 50 000 mynter / 250 FC Points, futmind kaller den gratis. Nivå 1 gir PlayStyle+ Anticipate (tak 1); PlayStyles Quick Step, Intercept og Bruiser (tak 3) på nivå 2–4 (navnene fra futmind, fcdata viser én PlayStyle+ og tre PlayStyles med samme tak). Svakfot +2 (maks 3). OVR +16 (maks 86) hos begge. Fristen 1.12 kl. 18:00 UTC står hos futmind og stemmer med fcdata («Submit by 1 Dec 2026, 19:00» uten tidssone). Ikke funnet hos FUT.GG ennå. Repeterbar er ikke oppgitt.",
-      "req": {
-        "max_ovr": 82,
-        "max_pace": 82,
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "CB"
-        ]
-      },
-      "up": {
-        "ovr": [
-          16,
-          86
-        ],
-        "wf": [
-          2,
-          3
-        ],
-        "stats": {
-          "crossing": [
-            20,
-            66
-          ],
-          "ball_control": [
-            20,
-            79
-          ],
-          "def_awareness": [
-            25,
-            86
-          ],
-          "stamina": [
-            20,
-            81
-          ],
-          "acceleration": [
-            25,
-            79
-          ],
-          "short_passing": [
-            20,
-            82
-          ],
-          "composure": [
-            20,
-            84
-          ],
-          "standing_tackle": [
-            25,
-            86
-          ],
-          "strength": [
-            25,
-            86
-          ],
-          "sprint_speed": [
-            25,
-            80
-          ],
-          "long_passing": [
-            20,
-            82
-          ],
-          "interceptions": [
-            25,
-            87
-          ],
-          "sliding_tackle": [
-            25,
-            87
-          ],
-          "aggression": [
-            22,
-            85
-          ],
-          "vision": [
-            12,
-            72
-          ],
-          "reactions": [
-            22,
-            86
-          ],
-          "heading_accuracy": [
-            20,
-            86
-          ],
-          "jumping": [
-            20,
-            88
-          ]
-        },
-        "psp": [
-          [
-            "Anticipate",
-            1
-          ]
-        ],
-        "ps": [
-          [
-            "Quick Step",
-            3
-          ],
-          [
-            "Intercept",
-            3
-          ],
-          [
-            "Bruiser",
-            3
-          ]
-        ]
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2888-storm-wall/",
-        "https://futmind.com/articles/22701/storm-wall-evolution-guide-best-players-requirements-and-upgrades-in-ea-sports-fc-27-ultimate-team"
-      ]
-    },
-    {
       "key": "lightning_rod",
       "name": "Lightning Rod",
       "cost": "gratis",
@@ -2972,358 +2848,6 @@
       "sources": [
         "https://fcdata.io/fc27/evolutions/2898-struck-by-lightning/",
         "https://futmind.com/articles/23254/ea-sports-fc-27-ultimate-team-struck-by-lightning-evolution-guide"
-      ]
-    },
-    {
-      "key": "initial_spark",
-      "name": "Initial Spark",
-      "cost": "gratis",
-      "until": "2026-12-01T18:00Z",
-      "note": "Flash-evo (Thunderstruck, 27.11) for ST/LW/RW, første av tre (Initial Spark → Rolling Thunder → Final Bolt etter OVR-tak, men ingen kilde sier at de kreves). Krav (maks 81 OVR, ST/LW/RW, ikke CM, maks Pace 88, maks 7 PlayStyles, ingen PlayStyle+) og alle tall for fire nivåer er like hos fcdata og futmind. fcdata utelukker også GK. PlayStylen First Touch (tak 3, nivå 2) er bare navngitt hos futmind. Svakfot +2 (maks 3), skill moves +2 (maks 3). Frist 1.12 kl. 18:00 UTC (futmind; fcdata «1 Dec 2026, 19:00» uten tidssone). 4 kamper.",
-      "req": {
-        "max_ovr": 81,
-        "max_pace": 88,
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "ST",
-          "LW",
-          "RW"
-        ],
-        "not_positions": [
-          "CM",
-          "GK"
-        ]
-      },
-      "up": {
-        "ovr": [
-          15,
-          82
-        ],
-        "wf": [
-          2,
-          3
-        ],
-        "sm": [
-          2,
-          3
-        ],
-        "ps": [
-          [
-            "First Touch",
-            3
-          ]
-        ],
-        "stats": {
-          "positioning": [
-            25,
-            80
-          ],
-          "volleys": [
-            20,
-            72
-          ],
-          "curve": [
-            20,
-            76
-          ],
-          "ball_control": [
-            25,
-            82
-          ],
-          "strength": [
-            20,
-            70
-          ],
-          "finishing": [
-            25,
-            79
-          ],
-          "vision": [
-            20,
-            74
-          ],
-          "agility": [
-            20,
-            82
-          ],
-          "dribbling": [
-            25,
-            82
-          ],
-          "acceleration": [
-            20,
-            83
-          ],
-          "shot_power": [
-            20,
-            80
-          ],
-          "crossing": [
-            20,
-            76
-          ],
-          "balance": [
-            20,
-            80
-          ],
-          "composure": [
-            20,
-            78
-          ],
-          "sprint_speed": [
-            20,
-            84
-          ],
-          "long_shots": [
-            20,
-            76
-          ],
-          "short_passing": [
-            25,
-            77
-          ],
-          "reactions": [
-            25,
-            80
-          ],
-          "stamina": [
-            25,
-            78
-          ]
-        }
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2907-initial-spark/",
-        "https://futmind.com/articles/23249/ea-sports-fc-27-initial-spark-evolutions-best-players-requirements-and-upgrades"
-      ]
-    },
-    {
-      "key": "rolling_thunder",
-      "name": "Rolling Thunder",
-      "cost": "gratis",
-      "until": "2026-12-01T18:00Z",
-      "note": "Flash-evo (Thunderstruck, 27.11) for ST/LW/RW, andre av tre. Krav (maks 82 OVR, ST/LW/RW, ikke CM, maks Pace 88, maks 7 PlayStyles, ingen PlayStyle+) og alle tall for tre nivåer er like hos fcdata og futmind. fcdata utelukker også GK. PlayStylen Rapid (tak 3, nivå 2) er bare navngitt hos futmind. Svakfot +1 (maks 4). Frist 1.12 kl. 18:00 UTC (futmind; fcdata «1 Dec 2026, 19:00» uten tidssone). 3 kamper.",
-      "req": {
-        "max_ovr": 82,
-        "max_pace": 88,
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "ST",
-          "LW",
-          "RW"
-        ],
-        "not_positions": [
-          "CM",
-          "GK"
-        ]
-      },
-      "up": {
-        "ovr": [
-          8,
-          83
-        ],
-        "wf": [
-          1,
-          4
-        ],
-        "ps": [
-          [
-            "Rapid",
-            3
-          ]
-        ],
-        "stats": {
-          "sprint_speed": [
-            9,
-            86
-          ],
-          "shot_power": [
-            8,
-            82
-          ],
-          "short_passing": [
-            7,
-            79
-          ],
-          "reactions": [
-            7,
-            82
-          ],
-          "composure": [
-            8,
-            80
-          ],
-          "positioning": [
-            8,
-            82
-          ],
-          "long_shots": [
-            8,
-            78
-          ],
-          "agility": [
-            8,
-            84
-          ],
-          "ball_control": [
-            8,
-            84
-          ],
-          "acceleration": [
-            9,
-            83
-          ],
-          "finishing": [
-            10,
-            81
-          ],
-          "vision": [
-            8,
-            76
-          ],
-          "balance": [
-            8,
-            82
-          ],
-          "dribbling": [
-            8,
-            84
-          ]
-        }
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2909-rolling-thunder/",
-        "https://futmind.com/articles/23250/ea-sports-fc-27-rolling-thunder-evolution-guide-best-players-and-upgrades"
-      ]
-    },
-    {
-      "key": "final_bolt",
-      "name": "Final Bolt",
-      "cost": "gratis",
-      "until": "2026-12-01T18:00Z",
-      "note": "Flash-evo (Thunderstruck, 27.11) for ST/LW/RW, tredje av tre. Krav (maks 83 OVR, ST/LW/RW, ikke CM, maks Pace 88, maks 7 PlayStyles, ingen PlayStyle+) og alle tall for fire nivåer er like hos fcdata og futmind. fcdata utelukker også GK. PlayStyles (tak 3): Technical (nivå 2) og Finesse Shot (nivå 3), bare navngitt hos futmind. Skill moves +1 (maks 4). Frist 1.12 kl. 18:00 UTC (futmind; fcdata «1 Dec 2026, 19:00» uten tidssone). 4 kamper.",
-      "req": {
-        "max_ovr": 83,
-        "max_pace": 88,
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "ST",
-          "LW",
-          "RW"
-        ],
-        "not_positions": [
-          "CM",
-          "GK"
-        ]
-      },
-      "up": {
-        "ovr": [
-          8,
-          85
-        ],
-        "sm": [
-          1,
-          4
-        ],
-        "ps": [
-          [
-            "Technical",
-            3
-          ],
-          [
-            "Finesse Shot",
-            3
-          ]
-        ],
-        "stats": {
-          "sprint_speed": [
-            9,
-            89
-          ],
-          "long_shots": [
-            9,
-            84
-          ],
-          "short_passing": [
-            7,
-            80
-          ],
-          "reactions": [
-            8,
-            85
-          ],
-          "jumping": [
-            12,
-            82
-          ],
-          "positioning": [
-            8,
-            85
-          ],
-          "volleys": [
-            12,
-            84
-          ],
-          "curve": [
-            9,
-            85
-          ],
-          "ball_control": [
-            7,
-            86
-          ],
-          "stamina": [
-            9,
-            85
-          ],
-          "finishing": [
-            10,
-            85
-          ],
-          "vision": [
-            9,
-            80
-          ],
-          "agility": [
-            7,
-            86
-          ],
-          "dribbling": [
-            7,
-            86
-          ],
-          "strength": [
-            12,
-            80
-          ],
-          "acceleration": [
-            9,
-            86
-          ],
-          "shot_power": [
-            8,
-            88
-          ],
-          "crossing": [
-            9,
-            85
-          ],
-          "balance": [
-            7,
-            84
-          ],
-          "composure": [
-            8,
-            82
-          ]
-        }
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2908-final-bolt/",
-        "https://futmind.com/articles/23251/ea-sports-fc-27-ultimate-team-final-bolt-evolution-guide"
       ]
     },
     {
@@ -4816,6 +4340,130 @@
         "https://fcdata.io/fc27/evolutions/2940-safe-as-houses/",
         "https://futmind.com/articles/24279/safe-as-houses-evolution-guide-best-players-requirements-and-upgrades-in-ea-sports-fc-27-ultimate-te",
         "https://timesaver.gg/blog/fc-27-safe-as-houses-evolution-best-goalkeepers-free-84-gk"
+      ]
+    },
+    {
+      "key": "proper_glow_up",
+      "name": "Proper Glow Up",
+      "cost": "gratis (treningsleir)",
+      "until": "2027-01-14T18:00Z",
+      "note": "Gratis treningsleir-evo for CM/CAM, fire nivåer uten kamper (bare send til treningsleir). Krav (maks 75 OVR, CM eller CAM, ikke ST, maks 7 PlayStyles, 0 PlayStyle+) og alle nivåer (OVR +40 til 82, alle attributter +40 med tak, svakfot +2 til 3, skill moves +2 til 3) er like hos fcdata, FUT.GG og futmind. fcdata nevner også GK som utelukket posisjon (spiller ingen rolle). Ingen PlayStyles. Frist for å starte 14.1.2027 kl. 18:00 UTC, fullføres innen 21.1 (futmind; fcdata «14 Jan 2027, 19:00» uten tidssone). Repeterbar er ikke oppgitt.",
+      "req": {
+        "max_ovr": 75,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "CM",
+          "CAM"
+        ],
+        "not_positions": [
+          "ST"
+        ]
+      },
+      "up": {
+        "ovr": [
+          40,
+          82
+        ],
+        "wf": [
+          2,
+          3
+        ],
+        "sm": [
+          2,
+          3
+        ],
+        "stats": {
+          "finishing": [
+            40,
+            80
+          ],
+          "penalties": [
+            40,
+            79
+          ],
+          "short_passing": [
+            40,
+            82
+          ],
+          "balance": [
+            40,
+            78
+          ],
+          "composure": [
+            40,
+            81
+          ],
+          "acceleration": [
+            40,
+            80
+          ],
+          "shot_power": [
+            40,
+            81
+          ],
+          "vision": [
+            40,
+            82
+          ],
+          "long_passing": [
+            40,
+            82
+          ],
+          "reactions": [
+            40,
+            81
+          ],
+          "stamina": [
+            40,
+            80
+          ],
+          "sprint_speed": [
+            40,
+            80
+          ],
+          "long_shots": [
+            40,
+            80
+          ],
+          "crossing": [
+            40,
+            78
+          ],
+          "curve": [
+            40,
+            81
+          ],
+          "ball_control": [
+            40,
+            82
+          ],
+          "positioning": [
+            40,
+            82
+          ],
+          "volleys": [
+            40,
+            79
+          ],
+          "fk_accuracy": [
+            40,
+            80
+          ],
+          "agility": [
+            40,
+            80
+          ],
+          "dribbling": [
+            40,
+            82
+          ]
+        }
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2941-proper-glow-up/",
+        "https://www.fut.gg/evolutions/2740-proper-glow-up/",
+        "https://futmind.com/articles/24329/proper-glow-up-best-players-free-82-ovr-evolution"
       ]
     }
   ],
