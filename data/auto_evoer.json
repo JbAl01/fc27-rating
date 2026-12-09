@@ -1,6 +1,6 @@
 {
   "_info": "Evoer lagt inn av den daglige sjekken (Claude). Hver evo er sjekket mot minst to kilder, se sources. Din egen data/mine_evoer.json overstyrer evoer med samme key. Sjekk med: py -m fcrating evo-sjekk",
-  "_sjekket": "2026-12-08T18:30:00Z",
+  "_sjekket": "2026-12-09T18:30:00Z",
   "evos": [
     {
       "key": "quick_step_ps",
@@ -1820,120 +1820,6 @@
       ]
     },
     {
-      "key": "lightning_rod",
-      "name": "Lightning Rod",
-      "cost": "gratis",
-      "until": "2026-12-02T18:00Z",
-      "note": "Thunderstruck-evo for CDM/CM, kom 22.11. Krav (maks 81 OVR, CDM/CM, ikke CB, maks 7 PlayStyles, ingen PlayStyle+) og alle attributtøkninger med tak er like hos fcdata (detaljside) og futmind (kort i evolisten; detaljsiden kunne ikke hentes). fcdata nevner også GK som utelukket. OVR +14 (maks 84). Svakfot +2 (maks 4) hos fcdata; futmind viser maks 4. PlayStyle-navnene (Intercept og Long Ball Pass, tak 3) står bare hos futmind; fcdata viser to PlayStyles med tak 3 uten navn. Kostnad gratis hos fcdata, futmind viser ingen kostnad. Fristen 2.12 kl. 18:00 UTC: fcdata «Submit by 2 Dec 2026, 19:00» uten tidssone, futmind nedtelling «9 Days 23 Hours» (hentet 22.11 ca. 18:15 UTC) stemmer. Repeterbar er ikke oppgitt. Tallene er summen etter alle fire nivåer.",
-      "req": {
-        "max_ovr": 81,
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "CDM",
-          "CM"
-        ],
-        "not_positions": [
-          "CB"
-        ]
-      },
-      "up": {
-        "ovr": [
-          14,
-          84
-        ],
-        "wf": [
-          2,
-          4
-        ],
-        "stats": {
-          "sprint_speed": [
-            15,
-            80
-          ],
-          "reactions": [
-            12,
-            85
-          ],
-          "heading_accuracy": [
-            14,
-            78
-          ],
-          "jumping": [
-            11,
-            80
-          ],
-          "vision": [
-            11,
-            82
-          ],
-          "ball_control": [
-            9,
-            84
-          ],
-          "def_awareness": [
-            22,
-            84
-          ],
-          "stamina": [
-            13,
-            86
-          ],
-          "short_passing": [
-            8,
-            85
-          ],
-          "composure": [
-            13,
-            85
-          ],
-          "standing_tackle": [
-            20,
-            85
-          ],
-          "strength": [
-            20,
-            84
-          ],
-          "acceleration": [
-            15,
-            80
-          ],
-          "long_passing": [
-            11,
-            84
-          ],
-          "interceptions": [
-            20,
-            84
-          ],
-          "sliding_tackle": [
-            17,
-            83
-          ],
-          "aggression": [
-            18,
-            85
-          ]
-        },
-        "ps": [
-          [
-            "Intercept",
-            3
-          ],
-          [
-            "Long Ball Pass",
-            3
-          ]
-        ]
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2887-lightning-rod/",
-        "https://futmind.com/evolutions",
-        "https://futmind.com/articles/22804/ea-sports-fc-27-ultimate-team-lightning-rod-evolution-guide"
-      ]
-    },
-    {
       "key": "forked_lightning",
       "name": "Forked Lightning",
       "cost": "gratis",
@@ -2848,140 +2734,6 @@
       "sources": [
         "https://fcdata.io/fc27/evolutions/2898-struck-by-lightning/",
         "https://futmind.com/articles/23254/ea-sports-fc-27-ultimate-team-struck-by-lightning-evolution-guide"
-      ]
-    },
-    {
-      "key": "eye_of_the_storm",
-      "name": "Eye of the Storm",
-      "cost": "gratis",
-      "until": "2026-12-02T18:00Z",
-      "note": "Thunderstruck-evo for keepere, to nivåer. Krav (maks 81 OVR, GK, maks 7 PlayStyles, ingen PlayStyle+) og alle tall med tak er like hos fcdata og futmind. PlayStylen Cross Claimer (tak 3, nivå 2) er bare navngitt hos futmind; fcdata viser «1 PlayStyle↗3». Frist 2.12 kl. 18:00 UTC (futmind; fcdata «2 Dec 2026, 19:00» uten tidssone). 3 kamper, online kreves (fcdata). Repeterbar ikke oppgitt. Tallene er summen etter alle nivåer.",
-      "req": {
-        "max_ovr": 81,
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "GK"
-        ]
-      },
-      "up": {
-        "ovr": [
-          22,
-          82
-        ],
-        "ps": [
-          [
-            "Cross Claimer",
-            3
-          ]
-        ],
-        "stats": {
-          "acceleration": [
-            12,
-            50
-          ],
-          "sprint_speed": [
-            12,
-            48
-          ],
-          "reactions": [
-            20,
-            76
-          ],
-          "gk_kicking": [
-            15,
-            76
-          ],
-          "gk_reflexes": [
-            25,
-            85
-          ],
-          "gk_diving": [
-            25,
-            83
-          ],
-          "gk_handling": [
-            25,
-            81
-          ],
-          "gk_positioning": [
-            25,
-            81
-          ]
-        }
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2902-eye-of-the-storm/",
-        "https://futmind.com/articles/23514/ea-sports-fc-27-ultimate-team-eye-of-the-storm-evolution-guide"
-      ]
-    },
-    {
-      "key": "lightning_reflexes",
-      "name": "Lightning Reflexes",
-      "cost": "gratis",
-      "until": "2026-12-02T18:00Z",
-      "note": "Thunderstruck-evo for keepere, to nivåer (passer etter Eye of the Storm etter OVR-tak, men ingen kilde sier at den kreves). Krav (maks 82 OVR, GK, maks 7 PlayStyles, ingen PlayStyle+) og alle tall med tak er like hos fcdata og futmind. PlayStyle-navnene Footwork (nivå 1) og Far Reach (nivå 2), begge tak 3, står bare hos futmind; fcdata viser «1 PlayStyle↗3» to ganger. Frist 2.12 kl. 18:00 UTC (futmind; fcdata «2 Dec 2026, 19:00» uten tidssone). 3 kamper, online kreves (fcdata). Tallene er summen etter alle nivåer.",
-      "req": {
-        "max_ovr": 82,
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "GK"
-        ]
-      },
-      "up": {
-        "ovr": [
-          6,
-          85
-        ],
-        "ps": [
-          [
-            "Footwork",
-            3
-          ],
-          [
-            "Far Reach",
-            3
-          ]
-        ],
-        "stats": {
-          "gk_positioning": [
-            8,
-            82
-          ],
-          "sprint_speed": [
-            10,
-            50
-          ],
-          "gk_diving": [
-            8,
-            84
-          ],
-          "gk_handling": [
-            8,
-            83
-          ],
-          "acceleration": [
-            10,
-            52
-          ],
-          "reactions": [
-            10,
-            77
-          ],
-          "gk_kicking": [
-            8,
-            79
-          ],
-          "gk_reflexes": [
-            8,
-            87
-          ]
-        }
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2903-lightning-reflexes/",
-        "https://futmind.com/articles/23509/lightning-reflexes-evolution-guide-in-ea-sports-fc-27-ultimate-team"
       ]
     },
     {
@@ -4464,6 +4216,144 @@
         "https://fcdata.io/fc27/evolutions/2941-proper-glow-up/",
         "https://www.fut.gg/evolutions/2740-proper-glow-up/",
         "https://futmind.com/articles/24329/proper-glow-up-best-players-free-82-ovr-evolution"
+      ]
+    },
+    {
+      "key": "the_little_prince",
+      "name": "The Little Prince",
+      "cost": "gratis",
+      "until": "2026-12-19T18:00Z",
+      "note": "Gratis evo for CM/CAM, fem nivåer, én kamp per nivå. Krav (maks 83 OVR, CM eller CAM, maks Pace 88, maks Standing Tackle 80, maks 7 PlayStyles, 0 PlayStyle+) og alle tall med tak (OVR +8 til 86, skill moves +2 til 4) er like hos fcdata og futmind. PlayStyle-navnene Technical (nivå 2), Press Proven (nivå 3), Incisive Pass (nivå 4) og Tiki Taka (nivå 5) står bare hos futmind; taket 4 står bare hos fcdata («1 PlayStyle ↗4» på hvert nivå). Frist for å starte 19.12 kl. 18:00 UTC, fullføres innen 26.12 (futmind; fcdata «19 Dec 2026, 19:00» uten tidssone). FUT.GGs liste viser et umerket «2» ved evoen (som ved Kop Captain), men ingen kilde sier at den er repeterbar, så repeat er utelatt. Tallene er summen etter alle nivåer.",
+      "req": {
+        "max_ovr": 83,
+        "max_pace": 88,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "CM",
+          "CAM"
+        ],
+        "max_stats": {
+          "standing_tackle": 80
+        }
+      },
+      "up": {
+        "ovr": [
+          8,
+          86
+        ],
+        "sm": [
+          2,
+          4
+        ],
+        "ps": [
+          [
+            "Technical",
+            4
+          ],
+          [
+            "Press Proven",
+            4
+          ],
+          [
+            "Incisive Pass",
+            4
+          ],
+          [
+            "Tiki Taka",
+            4
+          ]
+        ],
+        "stats": {
+          "acceleration": [
+            12,
+            83
+          ],
+          "long_shots": [
+            12,
+            85
+          ],
+          "fk_accuracy": [
+            10,
+            82
+          ],
+          "balance": [
+            12,
+            88
+          ],
+          "stamina": [
+            15,
+            87
+          ],
+          "sprint_speed": [
+            12,
+            84
+          ],
+          "volleys": [
+            10,
+            85
+          ],
+          "short_passing": [
+            12,
+            89
+          ],
+          "reactions": [
+            12,
+            84
+          ],
+          "positioning": [
+            10,
+            85
+          ],
+          "penalties": [
+            10,
+            85
+          ],
+          "long_passing": [
+            15,
+            88
+          ],
+          "ball_control": [
+            15,
+            87
+          ],
+          "finishing": [
+            12,
+            82
+          ],
+          "vision": [
+            15,
+            89
+          ],
+          "curve": [
+            12,
+            87
+          ],
+          "dribbling": [
+            15,
+            86
+          ],
+          "shot_power": [
+            10,
+            81
+          ],
+          "crossing": [
+            12,
+            82
+          ],
+          "agility": [
+            15,
+            87
+          ],
+          "composure": [
+            10,
+            87
+          ]
+        }
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2948-the-little-prince/",
+        "https://futmind.com/articles/24435/the-little-prince-best-players-for-this-free-86-ovr-evo"
       ]
     }
   ],
