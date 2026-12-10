@@ -1,6 +1,6 @@
 {
   "_info": "Evoer lagt inn av den daglige sjekken (Claude). Hver evo er sjekket mot minst to kilder, se sources. Din egen data/mine_evoer.json overstyrer evoer med samme key. Sjekk med: py -m fcrating evo-sjekk",
-  "_sjekket": "2026-12-09T18:30:00Z",
+  "_sjekket": "2026-12-10T18:30:00Z",
   "evos": [
     {
       "key": "quick_step_ps",
@@ -1817,129 +1817,6 @@
       "sources": [
         "https://fcdata.io/fc27/evolutions/2880-zero-to-sixty/",
         "https://fcdata.io/evolutions/"
-      ]
-    },
-    {
-      "key": "forked_lightning",
-      "name": "Forked Lightning",
-      "cost": "gratis",
-      "until": "2026-12-03T18:00Z",
-      "note": "Thunderstruck-evo for RW/LW/ST, kom 23.11. Krav (maks 81 OVR, RW/LW/ST, ikke CB, maks Pace 91, maks 7 PlayStyles, ingen PlayStyle+) og alle attributtøkninger med tak for alle fire nivåer er like hos fcdata (detaljside) og futmind (guide). fcdata nevner også GK som utelukket. OVR +4 (maks 84) på nivå 1, ingen OVR-økning oppgitt på nivå 2–4. PlayStyles (alle med tak 3): Quick Step (nivå 2) hos begge; Gamechanger (nivå 3) står bare hos futmind; Low Driven Shot (nivå 4) hos futmind og i fcdatas beskrivelse (fcdata viser bare «1 PlayStyle, 3» på nivå 3 og 4). Fristen 3.12 kl. 18:00 UTC: futmind «2026-12-03 18:00 UTC», fcdata «Submit by 3 Dec 2026, 19:00» uten tidssone. Repeterbar er ikke oppgitt. Tallene er summen etter alle nivåer.",
-      "req": {
-        "max_ovr": 81,
-        "max_pace": 91,
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "RW",
-          "LW",
-          "ST"
-        ],
-        "not_positions": [
-          "CB"
-        ]
-      },
-      "up": {
-        "ovr": [
-          4,
-          84
-        ],
-        "stats": {
-          "acceleration": [
-            6,
-            88
-          ],
-          "shot_power": [
-            6,
-            85
-          ],
-          "fk_accuracy": [
-            8,
-            78
-          ],
-          "agility": [
-            6,
-            87
-          ],
-          "dribbling": [
-            6,
-            87
-          ],
-          "sprint_speed": [
-            6,
-            88
-          ],
-          "long_shots": [
-            6,
-            82
-          ],
-          "short_passing": [
-            5,
-            84
-          ],
-          "balance": [
-            6,
-            86
-          ],
-          "composure": [
-            6,
-            85
-          ],
-          "positioning": [
-            8,
-            84
-          ],
-          "vision": [
-            5,
-            84
-          ],
-          "long_passing": [
-            8,
-            80
-          ],
-          "reactions": [
-            6,
-            85
-          ],
-          "stamina": [
-            5,
-            80
-          ],
-          "finishing": [
-            8,
-            84
-          ],
-          "crossing": [
-            8,
-            82
-          ],
-          "curve": [
-            8,
-            84
-          ],
-          "ball_control": [
-            6,
-            87
-          ]
-        },
-        "ps": [
-          [
-            "Quick Step",
-            3
-          ],
-          [
-            "Gamechanger",
-            3
-          ],
-          [
-            "Low Driven Shot",
-            3
-          ]
-        ]
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2892-forked-lightning/",
-        "https://futmind.com/articles/22880/forked-lightning-evolution-guide-best-players-requirements-and-upgrades-in-ea-sports-fc-27-ultimate"
       ]
     },
     {
@@ -4355,6 +4232,140 @@
         "https://fcdata.io/fc27/evolutions/2948-the-little-prince/",
         "https://futmind.com/articles/24435/the-little-prince-best-players-for-this-free-86-ovr-evo"
       ]
+    },
+    {
+      "key": "glow_up_general",
+      "name": "Glow-Up General",
+      "cost": "gratis (treningsleir)",
+      "until": "2027-01-17T18:00Z",
+      "note": "Gratis treningsleir-evo for CM/CDM, fem nivåer uten kamper (bare send til treningsleir). Krav (maks 75 OVR, CM eller CDM, ikke CB eller ST, maks Pace 80, maks 7 PlayStyles, 0 PlayStyle+) og alle nivåer (OVR +40 til 82, attributter +40 med tak, skill moves +2 til 3, svakfot +2 til 3) er like hos fcdata, futnext og futmind. fcdata nevner også GK som utelukket (spiller ingen rolle). Ingen PlayStyles. Frist for å starte 17.1.2027 kl. 18:00 UTC, fullføres innen 24.1 (futmind; fcdata «17 Jan 2027, 19:00» uten tidssone; futnexts nedtelling stemmer). Repeterbar er ikke oppgitt.",
+      "req": {
+        "max_ovr": 75,
+        "max_pace": 80,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "CM",
+          "CDM"
+        ],
+        "not_positions": [
+          "CB",
+          "ST"
+        ]
+      },
+      "up": {
+        "ovr": [
+          40,
+          82
+        ],
+        "wf": [
+          2,
+          3
+        ],
+        "sm": [
+          2,
+          3
+        ],
+        "stats": {
+          "vision": [
+            40,
+            82
+          ],
+          "balance": [
+            40,
+            79
+          ],
+          "interceptions": [
+            40,
+            81
+          ],
+          "jumping": [
+            40,
+            80
+          ],
+          "acceleration": [
+            40,
+            80
+          ],
+          "short_passing": [
+            40,
+            82
+          ],
+          "reactions": [
+            40,
+            78
+          ],
+          "heading_accuracy": [
+            40,
+            79
+          ],
+          "stamina": [
+            40,
+            80
+          ],
+          "sprint_speed": [
+            40,
+            80
+          ],
+          "long_passing": [
+            40,
+            82
+          ],
+          "ball_control": [
+            40,
+            79
+          ],
+          "def_awareness": [
+            40,
+            79
+          ],
+          "strength": [
+            40,
+            82
+          ],
+          "shot_power": [
+            40,
+            78
+          ],
+          "curve": [
+            40,
+            80
+          ],
+          "dribbling": [
+            40,
+            80
+          ],
+          "standing_tackle": [
+            40,
+            80
+          ],
+          "aggression": [
+            40,
+            81
+          ],
+          "long_shots": [
+            40,
+            80
+          ],
+          "agility": [
+            40,
+            80
+          ],
+          "composure": [
+            40,
+            79
+          ],
+          "sliding_tackle": [
+            40,
+            78
+          ]
+        }
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2949-glow-up-general/",
+        "https://www.futnext.com/evolutions/glow-up-general/2949",
+        "https://futmind.com/articles/24497/glow-up-general-best-players-and-upgrades-free-82-ovr"
+      ]
     }
   ],
   "_hoppet_over": [
@@ -4462,6 +4473,16 @@
       "navn": "Sesong 3-passet: Viking Row [SP+ 5] / Heavyweight Finisher [SP 7] / The Robot [SP 15] / Mohawk Magic [SP 16] / Quiet Genius [SP+ 24] / Gamechanger+ [SP 28] / Rapid+ [SP+ 28]",
       "grunn": "Navn, nivå i passet og PlayStyles står hos FUT.GG (sesongpass) og RealSport101, men ingen kilde som kunne hentes har brukbare tall: FUT.GGs Quiet Genius-side viser «+50» på alt (feillest), de andre FUT.GG-sidene ble avvist, futbin/futwiz feilet, fcdata/futmind har dem ikke. Ingen frist oppgitt (pass ut 14.1.2027). Sjekkes neste kjøring.",
       "dato": "2026-12-07"
+    },
+    {
+      "navn": "PL Barclaysmen: Still Got It",
+      "grunn": "Krever kortrarity Premier League Barclaysmen (FUTBIN), som Evo Lab ikke kan sjekke. Gir +1 OVR og +1 på alle hovedtall; FUTBIN er selv uenig om sluttallet (87 eller 88).",
+      "dato": "2026-12-10"
+    },
+    {
+      "navn": "Tiki Taka+",
+      "grunn": "PlayStyle+-evo med ett nivå (PS+ Tiki Taka, tak 1; maks 83 OVR, 0 PS+ hos futnext og FUTBIN). futnext viser et rarity-ikon uten å si hvilket, så rarity-kravet er uklart. Hoppet over som de andre PlayStyle+-evoene.",
+      "dato": "2026-12-10"
     }
   ]
 }
