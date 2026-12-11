@@ -1,6 +1,6 @@
 {
   "_info": "Evoer lagt inn av den daglige sjekken (Claude). Hver evo er sjekket mot minst to kilder, se sources. Din egen data/mine_evoer.json overstyrer evoer med samme key. Sjekk med: py -m fcrating evo-sjekk",
-  "_sjekket": "2026-12-10T18:30:00Z",
+  "_sjekket": "2026-12-11T19:30:00Z",
   "evos": [
     {
       "key": "quick_step_ps",
@@ -2325,9 +2325,9 @@
     {
       "key": "galvanic_wing",
       "name": "Galvanic Wing",
-      "cost": "150 000 mynter eller 750 FC Points (fcdata; futmind sier gratis)",
-      "until": "2026-12-07T18:00Z",
-      "note": "Thunderstruck-evo for LW/LM. Krav (maks 83 OVR, LW/LM, ikke CB/RB/CM, maks Pace 90, maks 7 PlayStyles, ingen PlayStyle+) og alle attributtøkninger med tak for fem nivåer er like hos fcdata og futmind. fcdata utelukker også GK. Kostnaden er uklar: fcdata viser 150 000 mynter / 750 points, futmind sier gratis. PlayStyle+ Finesse Shot+ (nivå 1). PlayStyles (tak 5): Rapid og Low Driven Shot (nivå 2), Power Shot (nivå 3), Trickster (nivå 4), Gamechanger (nivå 5); Low Driven Shot og Gamechanger er bare navngitt hos futmind (fcdata viser antall og tak). Svakfot +2 (maks 4), skill moves +2 (maks 4). Startfrist 7.12 kl. 18:00 UTC (futmind; fcdata «7 Dec 2026, 19:00» uten tidssone), fullføring 14.12. 5 kamper.",
+      "cost": "gratis",
+      "until": "2027-09-29T23:00Z",
+      "note": "Thunderstruck-evo for LW/LM, åpnet på nytt med ny ID (fcdata 2944, futnext 2944) og frist til slutten av sesongen. Ny frist: fcdata «Submit by 30 Sept 2027, 02:00» (sentraleuropeisk tid), futnext «292d22h» (11.12); satt til tidligste tid 29.9.2027 kl. 23:00 UTC. Kostnad nå gratis hos både fcdata og futnext (første utgave: 150 000 mynter / 750 points hos fcdata). Krav og alle tak hos fcdata 2944 er like som før. Opprinnelig: Thunderstruck-evo for LW/LM. Krav (maks 83 OVR, LW/LM, ikke CB/RB/CM, maks Pace 90, maks 7 PlayStyles, ingen PlayStyle+) og alle attributtøkninger med tak for fem nivåer er like hos fcdata og futmind. fcdata utelukker også GK. Kostnaden er uklar: fcdata viser 150 000 mynter / 750 points, futmind sier gratis. PlayStyle+ Finesse Shot+ (nivå 1). PlayStyles (tak 5): Rapid og Low Driven Shot (nivå 2), Power Shot (nivå 3), Trickster (nivå 4), Gamechanger (nivå 5); Low Driven Shot og Gamechanger er bare navngitt hos futmind (fcdata viser antall og tak). Svakfot +2 (maks 4), skill moves +2 (maks 4). Startfrist 7.12 kl. 18:00 UTC (futmind; fcdata «7 Dec 2026, 19:00» uten tidssone), fullføring 14.12. 5 kamper.",
       "req": {
         "max_ovr": 83,
         "max_pace": 90,
@@ -2465,6 +2465,8 @@
         }
       },
       "sources": [
+        "https://fcdata.io/fc27/evolutions/2944-galvanic-wing/",
+        "https://www.futnext.com/evolutions/galvanic-wing/2944",
         "https://fcdata.io/fc27/evolutions/2906-galvanic-wing/",
         "https://futmind.com/articles/23248/ea-sports-fc-27-ultimate-team-galvanic-wing-evolution-guide"
       ]
@@ -2473,8 +2475,8 @@
       "key": "struck_by_lightning",
       "name": "Struck by Lightning",
       "cost": "gratis",
-      "until": "2026-12-07T18:00Z",
-      "note": "Thunderstruck-evo for LW/RW. Krav (maks 74 OVR, LW/RW, ikke CM/ST, maks Pace 88, maks 7 PlayStyles, ingen PlayStyle+) og alle tall for fem nivåer er like hos fcdata og futmind. fcdata utelukker også GK. PlayStyles (tak 3): Technical (nivå 2) og Rapid (nivå 3). Skill moves +2 (maks 3). Treningsleir, ingen kamper. Startfrist 7.12 kl. 18:00 UTC (futmind; fcdata «7 Dec 2026, 19:00» uten tidssone), fullføring 14.12. Repeterbar ikke oppgitt.",
+      "until": "2027-09-29T23:00Z",
+      "note": "Thunderstruck-evo for LW/RW, åpnet på nytt med ny ID (fcdata 2942, futnext 2942), gratis, frist til slutten av sesongen (fcdata «30 Sept 2027, 02:00», futnext «292d22h» 11.12; satt til 29.9.2027 kl. 23:00 UTC). Krav og alle tak hos fcdata 2942 er like som før. Opprinnelig: Thunderstruck-evo for LW/RW. Krav (maks 74 OVR, LW/RW, ikke CM/ST, maks Pace 88, maks 7 PlayStyles, ingen PlayStyle+) og alle tall for fem nivåer er like hos fcdata og futmind. fcdata utelukker også GK. PlayStyles (tak 3): Technical (nivå 2) og Rapid (nivå 3). Skill moves +2 (maks 3). Treningsleir, ingen kamper. Startfrist 7.12 kl. 18:00 UTC (futmind; fcdata «7 Dec 2026, 19:00» uten tidssone), fullføring 14.12. Repeterbar ikke oppgitt.",
       "req": {
         "max_ovr": 74,
         "max_pace": 88,
@@ -2609,6 +2611,8 @@
         }
       },
       "sources": [
+        "https://fcdata.io/fc27/evolutions/2942-struck-by-lightning/",
+        "https://www.futnext.com/evolutions/struck-by-lightning/2942",
         "https://fcdata.io/fc27/evolutions/2898-struck-by-lightning/",
         "https://futmind.com/articles/23254/ea-sports-fc-27-ultimate-team-struck-by-lightning-evolution-guide"
       ]
@@ -4366,6 +4370,1119 @@
         "https://www.futnext.com/evolutions/glow-up-general/2949",
         "https://futmind.com/articles/24497/glow-up-general-best-players-and-upgrades-free-82-ovr"
       ]
+    },
+    {
+      "key": "forked_lightning",
+      "name": "Forked Lightning",
+      "cost": "gratis",
+      "until": "2027-09-29T23:00Z",
+      "note": "Åpnet på nytt 11.12 med ny ID (fcdata 2943, futnext 2943), gratis, frist til slutten av sesongen (fcdata «Submit by 30 Sept 2027, 02:00», futnext «292d22h»; satt til 29.9.2027 kl. 23:00 UTC). Krav og alle tak hos fcdata 2943 er like som i første utgave (OVR til 84, 19 attributter med samme tak). Økningene per attributt er fra første utgave (fcdata 2892 og futmind var enige). Første utgave: Thunderstruck-evo for RW/LW/ST, kom 23.11. Krav (maks 81 OVR, RW/LW/ST, ikke CB, maks Pace 91, maks 7 PlayStyles, ingen PlayStyle+) og alle attributtøkninger med tak for alle fire nivåer er like hos fcdata (detaljside) og futmind (guide). fcdata nevner også GK som utelukket. OVR +4 (maks 84) på nivå 1, ingen OVR-økning oppgitt på nivå 2–4. PlayStyles (alle med tak 3): Quick Step (nivå 2) hos begge; Gamechanger (nivå 3) står bare hos futmind; Low Driven Shot (nivå 4) hos futmind og i fcdatas beskrivelse (fcdata viser bare «1 PlayStyle, 3» på nivå 3 og 4). Fristen 3.12 kl. 18:00 UTC: futmind «2026-12-03 18:00 UTC», fcdata «Submit by 3 Dec 2026, 19:00» uten tidssone. Repeterbar er ikke oppgitt. Tallene er summen etter alle nivåer.",
+      "req": {
+        "max_ovr": 81,
+        "max_pace": 91,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "RW",
+          "LW",
+          "ST"
+        ],
+        "not_positions": [
+          "CB"
+        ]
+      },
+      "up": {
+        "ovr": [
+          4,
+          84
+        ],
+        "stats": {
+          "acceleration": [
+            6,
+            88
+          ],
+          "shot_power": [
+            6,
+            85
+          ],
+          "fk_accuracy": [
+            8,
+            78
+          ],
+          "agility": [
+            6,
+            87
+          ],
+          "dribbling": [
+            6,
+            87
+          ],
+          "sprint_speed": [
+            6,
+            88
+          ],
+          "long_shots": [
+            6,
+            82
+          ],
+          "short_passing": [
+            5,
+            84
+          ],
+          "balance": [
+            6,
+            86
+          ],
+          "composure": [
+            6,
+            85
+          ],
+          "positioning": [
+            8,
+            84
+          ],
+          "vision": [
+            5,
+            84
+          ],
+          "long_passing": [
+            8,
+            80
+          ],
+          "reactions": [
+            6,
+            85
+          ],
+          "stamina": [
+            5,
+            80
+          ],
+          "finishing": [
+            8,
+            84
+          ],
+          "crossing": [
+            8,
+            82
+          ],
+          "curve": [
+            8,
+            84
+          ],
+          "ball_control": [
+            6,
+            87
+          ]
+        },
+        "ps": [
+          [
+            "Quick Step",
+            3
+          ],
+          [
+            "Gamechanger",
+            3
+          ],
+          [
+            "Low Driven Shot",
+            3
+          ]
+        ]
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2943-forked-lightning/",
+        "https://www.futnext.com/evolutions/forked-lightning/2943",
+        "https://fcdata.io/fc27/evolutions/2892-forked-lightning/",
+        "https://futmind.com/articles/22880/forked-lightning-evolution-guide-best-players-requirements-and-upgrades-in-ea-sports-fc-27-ultimate"
+      ]
+    },
+    {
+      "key": "static_charge",
+      "name": "Static Charge",
+      "cost": "gratis",
+      "until": "2027-09-29T23:00Z",
+      "note": "Thunderstruck-kjede (Static Charge → High Voltage → Full Overload) for CM/CAM, åpnet på nytt med frist til slutten av sesongen (fcdata 2945 «Submit by 30 Sept 2027, 02:00», futnext «292d22h»; satt til 29.9.2027 kl. 23:00 UTC; første utgave hadde frist 24.11). Fire nivåer, 1 kamp hver. Krav (maks 81 OVR, CM/CAM, maks Pace 86, maks Defending 76, maks 7 PlayStyles, 0 PS+) og alle tall med tak er like hos fcdata og timesaver.gg. PlayStyle Pinged Pass (nivå 2) er navngitt bare hos timesaver; taket 3 hos fcdata («1 PlayStyle↗3»). Svakfot +2 (maks 3), skill moves +2 (maks 3). Kjeden er ikke et hardt krav (timesaver). Repeterbar ikke oppgitt. Tallene er summen etter alle nivåer.",
+      "req": {
+        "max_ovr": 81,
+        "max_pace": 86,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "CM",
+          "CAM"
+        ],
+        "max_face": {
+          "defending": 76
+        }
+      },
+      "up": {
+        "ovr": [
+          18,
+          82
+        ],
+        "wf": [
+          2,
+          3
+        ],
+        "sm": [
+          2,
+          3
+        ],
+        "ps": [
+          [
+            "Pinged Pass",
+            3
+          ]
+        ],
+        "stats": {
+          "positioning": [
+            25,
+            79
+          ],
+          "vision": [
+            25,
+            80
+          ],
+          "balance": [
+            20,
+            78
+          ],
+          "composure": [
+            25,
+            80
+          ],
+          "strength": [
+            20,
+            74
+          ],
+          "finishing": [
+            25,
+            76
+          ],
+          "short_passing": [
+            25,
+            83
+          ],
+          "reactions": [
+            25,
+            80
+          ],
+          "interceptions": [
+            20,
+            72
+          ],
+          "aggression": [
+            20,
+            78
+          ],
+          "acceleration": [
+            20,
+            75
+          ],
+          "shot_power": [
+            25,
+            82
+          ],
+          "long_passing": [
+            25,
+            79
+          ],
+          "ball_control": [
+            25,
+            82
+          ],
+          "standing_tackle": [
+            20,
+            72
+          ],
+          "sprint_speed": [
+            20,
+            76
+          ],
+          "long_shots": [
+            25,
+            77
+          ],
+          "agility": [
+            25,
+            80
+          ],
+          "dribbling": [
+            25,
+            81
+          ],
+          "stamina": [
+            30,
+            82
+          ]
+        }
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2945-static-charge/",
+        "https://timesaver.gg/blog/fc-27-thunderstruck-evos-static-charge-free-85-chain-best-players",
+        "https://www.futnext.com/evolutions/static-charge/2945"
+      ]
+    },
+    {
+      "key": "high_voltage",
+      "name": "High Voltage",
+      "cost": "gratis",
+      "until": "2027-09-29T23:00Z",
+      "note": "Steg 2 i Thunderstruck-kjeden for CM/CAM, åpnet på nytt med frist til slutten av sesongen (fcdata 2946 «30 Sept 2027, 02:00», futnext «292d22h»; satt til 29.9.2027 kl. 23:00 UTC). Tre nivåer, 1 kamp hver. Krav (maks 82 OVR, CM/CAM, maks Pace 86, maks Defending 76, maks 7 PlayStyles, 0 PS+) og alle tall med tak er like hos fcdata og timesaver.gg. PlayStyle Incisive Pass (nivå 2) navngitt bare hos timesaver; tak 3 hos fcdata. Ingen svakfot/skill moves. Static Charge først er ikke et hardt krav. Tallene er summen.",
+      "req": {
+        "max_ovr": 82,
+        "max_pace": 86,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "CM",
+          "CAM"
+        ],
+        "max_face": {
+          "defending": 76
+        }
+      },
+      "up": {
+        "ovr": [
+          8,
+          83
+        ],
+        "ps": [
+          [
+            "Incisive Pass",
+            3
+          ]
+        ],
+        "stats": {
+          "sprint_speed": [
+            9,
+            80
+          ],
+          "long_shots": [
+            8,
+            79
+          ],
+          "short_passing": [
+            6,
+            85
+          ],
+          "reactions": [
+            7,
+            82
+          ],
+          "composure": [
+            8,
+            82
+          ],
+          "standing_tackle": [
+            9,
+            73
+          ],
+          "positioning": [
+            7,
+            82
+          ],
+          "vision": [
+            8,
+            83
+          ],
+          "long_passing": [
+            8,
+            80
+          ],
+          "ball_control": [
+            6,
+            84
+          ],
+          "interceptions": [
+            9,
+            73
+          ],
+          "acceleration": [
+            9,
+            79
+          ],
+          "shot_power": [
+            6,
+            84
+          ],
+          "crossing": [
+            11,
+            78
+          ],
+          "curve": [
+            10,
+            78
+          ],
+          "dribbling": [
+            7,
+            84
+          ],
+          "def_awareness": [
+            11,
+            68
+          ]
+        }
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2946-high-voltage/",
+        "https://timesaver.gg/blog/fc-27-thunderstruck-evos-static-charge-free-85-chain-best-players",
+        "https://www.futnext.com/evolutions/high-voltage/2946"
+      ]
+    },
+    {
+      "key": "full_overload",
+      "name": "Full Overload",
+      "cost": "gratis",
+      "until": "2027-09-29T23:00Z",
+      "note": "Steg 3 i Thunderstruck-kjeden for CM/CAM, åpnet på nytt med frist til slutten av sesongen (fcdata 2947 «30 Sept 2027, 02:00», futnext «292d22h»; satt til 29.9.2027 kl. 23:00 UTC). Fem nivåer, 1 kamp hver. Krav (maks 83 OVR, CM/CAM, maks Pace 86, maks Defending 76, maks 7 PlayStyles, 0 PS+) og alle tall med tak er like hos fcdata, Destructoid og timesaver.gg. PlayStyle Low Driven Shot (nivå 2, tak 3) hos Destructoid og timesaver. Svakfot +1 (maks 4), skill moves +1 (maks 4). Kan tas uten de andre stegene. Tallene er summen.",
+      "req": {
+        "max_ovr": 83,
+        "max_pace": 86,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "CM",
+          "CAM"
+        ],
+        "max_face": {
+          "defending": 76
+        }
+      },
+      "up": {
+        "ovr": [
+          8,
+          85
+        ],
+        "wf": [
+          1,
+          4
+        ],
+        "sm": [
+          1,
+          4
+        ],
+        "ps": [
+          [
+            "Low Driven Shot",
+            3
+          ]
+        ],
+        "stats": {
+          "finishing": [
+            10,
+            80
+          ],
+          "fk_accuracy": [
+            12,
+            78
+          ],
+          "balance": [
+            7,
+            82
+          ],
+          "interceptions": [
+            10,
+            75
+          ],
+          "strength": [
+            11,
+            82
+          ],
+          "shot_power": [
+            6,
+            86
+          ],
+          "short_passing": [
+            6,
+            87
+          ],
+          "reactions": [
+            8,
+            87
+          ],
+          "def_awareness": [
+            12,
+            75
+          ],
+          "aggression": [
+            9,
+            80
+          ],
+          "acceleration": [
+            9,
+            84
+          ],
+          "long_shots": [
+            7,
+            82
+          ],
+          "long_passing": [
+            9,
+            85
+          ],
+          "ball_control": [
+            9,
+            87
+          ],
+          "standing_tackle": [
+            9,
+            78
+          ],
+          "sprint_speed": [
+            9,
+            85
+          ],
+          "vision": [
+            8,
+            88
+          ],
+          "curve": [
+            8,
+            84
+          ],
+          "dribbling": [
+            7,
+            87
+          ],
+          "jumping": [
+            9,
+            78
+          ],
+          "positioning": [
+            7,
+            84
+          ],
+          "crossing": [
+            9,
+            82
+          ],
+          "agility": [
+            7,
+            84
+          ],
+          "composure": [
+            7,
+            85
+          ],
+          "stamina": [
+            8,
+            85
+          ]
+        }
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2947-full-overload/",
+        "https://www.destructoid.com/best-players-for-fc-27-full-overload-evolution/",
+        "https://timesaver.gg/blog/fc-27-thunderstruck-evos-static-charge-free-85-chain-best-players"
+      ]
+    },
+    {
+      "key": "tight_space_terror",
+      "name": "Tight-Space Terror",
+      "cost": "gratis",
+      "until": "2026-12-21T18:00Z",
+      "note": "Ny gratis evo for LM/LW, fire nivåer (2+1+1+1 kamper i Squad Battles Semi-Pro+ eller Rush/Rivals/Champions/Live Events). Krav (maks 82 OVR, LM/LW, ikke CB/LB/RB, maks Pace 88, maks 7 PlayStyles, 0 PS+) og alle tall med tak er like hos fcdata og futmind. fcdata utelukker også GK. PlayStyle+ Technical (nivå 1, tak 1); PlayStyles Rapid, Finesse Shot og Quick Step (nivå 2–4, tak 4): navnene bare hos futmind, takene hos begge. Svakfot +1 (maks 4), skill moves +2 (maks 4). Frist for å starte 21.12 kl. 18:00 UTC, fullføres innen 28.12 (futmind; fcdata «21 Dec 2026, 19:00» uten tidssone). Repeterbar ikke oppgitt. Tallene er summen.",
+      "req": {
+        "max_ovr": 82,
+        "max_pace": 88,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "LM",
+          "LW"
+        ],
+        "not_positions": [
+          "CB",
+          "LB",
+          "RB",
+          "GK"
+        ]
+      },
+      "up": {
+        "ovr": [
+          10,
+          85
+        ],
+        "wf": [
+          1,
+          4
+        ],
+        "sm": [
+          2,
+          4
+        ],
+        "psp": [
+          [
+            "Technical",
+            1
+          ]
+        ],
+        "ps": [
+          [
+            "Rapid",
+            4
+          ],
+          [
+            "Finesse Shot",
+            4
+          ],
+          [
+            "Quick Step",
+            4
+          ]
+        ],
+        "stats": {
+          "finishing": [
+            18,
+            82
+          ],
+          "crossing": [
+            15,
+            82
+          ],
+          "balance": [
+            15,
+            86
+          ],
+          "composure": [
+            15,
+            82
+          ],
+          "acceleration": [
+            18,
+            88
+          ],
+          "shot_power": [
+            15,
+            82
+          ],
+          "short_passing": [
+            10,
+            82
+          ],
+          "reactions": [
+            15,
+            84
+          ],
+          "stamina": [
+            10,
+            80
+          ],
+          "sprint_speed": [
+            18,
+            88
+          ],
+          "long_shots": [
+            18,
+            83
+          ],
+          "curve": [
+            18,
+            85
+          ],
+          "ball_control": [
+            18,
+            85
+          ],
+          "positioning": [
+            15,
+            83
+          ],
+          "vision": [
+            10,
+            80
+          ],
+          "agility": [
+            18,
+            87
+          ],
+          "dribbling": [
+            18,
+            86
+          ]
+        }
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2953-tight-space-terror/",
+        "https://futmind.com/articles/24587/tight-space-terror-best-players-free-85-ovr-evolution"
+      ]
+    },
+    {
+      "key": "heavyweight_finisher",
+      "name": "Heavyweight Finisher [SP 7]",
+      "cost": "sesongpass 3, gratis (nivå 7)",
+      "until_ukjent": true,
+      "note": "Belønning i gratis Season Pass 3, nivå 7. Fem nivåer, 1 kamp hver. Krav (maks 81 OVR, CAM/ST, ikke CDM/LM/RM, maks Pace 84, maks 7 PlayStyles, 0 PS+) og alle tall med tak er like hos futnext (2922) og FUTWIZ (205). PlayStyles Power Shot, Low Driven Shot, Incisive Pass, Press Proven (nivå 2–5) hos begge og RealSport101; taket 4 står bare hos FUTWIZ. Skill moves +2 (maks 3, nivå 1), svakfot +2 (maks 4, nivå 5). Fristen er ukjent: futnext viser bare nedtelling «40d23h» (11.12, samme som Grafter m.fl.), futwiz sier «omtrent to måneder», ingen kilde oppgir dato. Tallene er summen.",
+      "req": {
+        "max_ovr": 81,
+        "max_pace": 84,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "CAM",
+          "ST"
+        ],
+        "not_positions": [
+          "CDM",
+          "LM",
+          "RM"
+        ]
+      },
+      "up": {
+        "ovr": [
+          30,
+          84
+        ],
+        "sm": [
+          2,
+          3
+        ],
+        "wf": [
+          2,
+          4
+        ],
+        "ps": [
+          [
+            "Power Shot",
+            4
+          ],
+          [
+            "Low Driven Shot",
+            4
+          ],
+          [
+            "Incisive Pass",
+            4
+          ],
+          [
+            "Press Proven",
+            4
+          ]
+        ],
+        "stats": {
+          "acceleration": [
+            40,
+            83
+          ],
+          "long_shots": [
+            40,
+            83
+          ],
+          "fk_accuracy": [
+            40,
+            78
+          ],
+          "balance": [
+            40,
+            82
+          ],
+          "jumping": [
+            40,
+            82
+          ],
+          "sprint_speed": [
+            35,
+            82
+          ],
+          "volleys": [
+            40,
+            87
+          ],
+          "short_passing": [
+            40,
+            86
+          ],
+          "reactions": [
+            40,
+            87
+          ],
+          "stamina": [
+            40,
+            84
+          ],
+          "positioning": [
+            20,
+            84
+          ],
+          "penalties": [
+            40,
+            77
+          ],
+          "long_passing": [
+            40,
+            80
+          ],
+          "ball_control": [
+            40,
+            82
+          ],
+          "strength": [
+            40,
+            82
+          ],
+          "finishing": [
+            40,
+            84
+          ],
+          "vision": [
+            40,
+            81
+          ],
+          "curve": [
+            40,
+            81
+          ],
+          "dribbling": [
+            40,
+            82
+          ],
+          "aggression": [
+            40,
+            82
+          ],
+          "shot_power": [
+            40,
+            87
+          ],
+          "crossing": [
+            40,
+            76
+          ],
+          "composure": [
+            40,
+            77
+          ],
+          "agility": [
+            40,
+            81
+          ]
+        }
+      },
+      "sources": [
+        "https://www.futnext.com/evolutions/heavyweight-finisher/2922",
+        "https://www.futwiz.com/evolutions/heavyweight-finisher/205",
+        "https://realsport101.com/article/fc-27-season-3-evolutions-all-free-premium-pass-upgrades-best-players"
+      ]
+    },
+    {
+      "key": "mohawk_magic",
+      "name": "Mohawk Magic [SP 16]",
+      "cost": "sesongpass 3, gratis (nivå 16)",
+      "until_ukjent": true,
+      "note": "Belønning i gratis Season Pass 3, nivå 16. Fem nivåer, 1 kamp hver. Krav (maks 82 OVR, RM/RW, ikke ST/CAM/LB, maks Pace 89, maks 4 posisjoner totalt / 3 alternative, maks 7 PlayStyles, 0 PS+) og alle tall med tak er like hos futnext (2921) og FUTWIZ (204). PlayStyle+ Rapid (nivå 1, tak 1) og PlayStyles Gamechanger, Inventive, Long Ball Pass (nivå 2–4, tak 4) hos FUTWIZ og RealSport101; futnext viser samme rekkefølge uten tak. Skill moves +2 (maks 4), svakfot +2 (maks 4). Fristen er ukjent: futnext viser bare nedtelling «40d23h» (11.12, samme som Grafter m.fl.), futwiz sier «omtrent to måneder», ingen kilde oppgir dato. Tallene er summen.",
+      "req": {
+        "max_ovr": 82,
+        "max_pace": 89,
+        "max_ps": 7,
+        "max_psp": 0,
+        "max_positions": 4,
+        "positions": [
+          "RM",
+          "RW"
+        ],
+        "not_positions": [
+          "ST",
+          "CAM",
+          "LB"
+        ]
+      },
+      "up": {
+        "ovr": [
+          40,
+          85
+        ],
+        "sm": [
+          2,
+          4
+        ],
+        "wf": [
+          2,
+          4
+        ],
+        "psp": [
+          [
+            "Rapid",
+            1
+          ]
+        ],
+        "ps": [
+          [
+            "Gamechanger",
+            4
+          ],
+          [
+            "Inventive",
+            4
+          ],
+          [
+            "Long Ball Pass",
+            4
+          ]
+        ],
+        "stats": {
+          "long_shots": [
+            40,
+            77
+          ],
+          "fk_accuracy": [
+            40,
+            77
+          ],
+          "balance": [
+            40,
+            80
+          ],
+          "jumping": [
+            40,
+            69
+          ],
+          "sprint_speed": [
+            40,
+            86
+          ],
+          "volleys": [
+            40,
+            74
+          ],
+          "short_passing": [
+            40,
+            83
+          ],
+          "reactions": [
+            40,
+            85
+          ],
+          "stamina": [
+            40,
+            85
+          ],
+          "positioning": [
+            40,
+            83
+          ],
+          "penalties": [
+            40,
+            74
+          ],
+          "long_passing": [
+            40,
+            74
+          ],
+          "ball_control": [
+            40,
+            85
+          ],
+          "strength": [
+            40,
+            73
+          ],
+          "finishing": [
+            40,
+            85
+          ],
+          "vision": [
+            40,
+            82
+          ],
+          "curve": [
+            40,
+            82
+          ],
+          "dribbling": [
+            40,
+            87
+          ],
+          "aggression": [
+            40,
+            72
+          ],
+          "acceleration": [
+            40,
+            89
+          ],
+          "shot_power": [
+            40,
+            80
+          ],
+          "crossing": [
+            40,
+            80
+          ],
+          "agility": [
+            40,
+            83
+          ],
+          "composure": [
+            40,
+            82
+          ]
+        }
+      },
+      "sources": [
+        "https://www.futnext.com/evolutions/mohawk-magic/2921",
+        "https://www.futwiz.com/evolutions/mohawk-magic/204",
+        "https://realsport101.com/article/fc-27-season-3-evolutions-all-free-premium-pass-upgrades-best-players"
+      ]
+    },
+    {
+      "key": "viking_row",
+      "name": "Viking Row [SP+ 5]",
+      "cost": "sesongpass 3, premium (nivå 5)",
+      "until_ukjent": true,
+      "premium": true,
+      "note": "Belønning i Premium Season Pass 3, nivå 5. Fem nivåer, 1 kamp hver. Krav (maks 83 OVR, RB/LB, ikke CB/CDM, maks Pace 90, maks 7 PlayStyles, 0 PS+) og alle tall med tak er like hos futnext (2912) og FUTWIZ (200). PlayStyle+ Power Shot (nivå 1, tak 1) og PlayStyles Bruiser, Jockey, Quick Step (nivå 2–4, tak 4) hos FUTWIZ og RealSport101; futnext viser samme navn uten tak. Ingen svakfot/skill moves (FUTWIZ-guiden). Fristen er ukjent: futnext viser bare nedtelling «40d23h» (11.12, samme som Grafter m.fl.), futwiz sier «omtrent to måneder», ingen kilde oppgir dato. Tallene er summen.",
+      "req": {
+        "max_ovr": 83,
+        "max_pace": 90,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "RB",
+          "LB"
+        ],
+        "not_positions": [
+          "CB",
+          "CDM"
+        ]
+      },
+      "up": {
+        "ovr": [
+          40,
+          85
+        ],
+        "psp": [
+          [
+            "Power Shot",
+            1
+          ]
+        ],
+        "ps": [
+          [
+            "Bruiser",
+            4
+          ],
+          [
+            "Jockey",
+            4
+          ],
+          [
+            "Quick Step",
+            4
+          ]
+        ],
+        "stats": {
+          "long_shots": [
+            40,
+            87
+          ],
+          "long_passing": [
+            40,
+            77
+          ],
+          "ball_control": [
+            40,
+            76
+          ],
+          "standing_tackle": [
+            40,
+            78
+          ],
+          "aggression": [
+            40,
+            86
+          ],
+          "sprint_speed": [
+            40,
+            85
+          ],
+          "penalties": [
+            40,
+            76
+          ],
+          "curve": [
+            40,
+            78
+          ],
+          "dribbling": [
+            40,
+            76
+          ],
+          "sliding_tackle": [
+            40,
+            76
+          ],
+          "positioning": [
+            40,
+            83
+          ],
+          "crossing": [
+            40,
+            88
+          ],
+          "agility": [
+            40,
+            77
+          ],
+          "composure": [
+            40,
+            75
+          ],
+          "jumping": [
+            40,
+            86
+          ],
+          "finishing": [
+            40,
+            82
+          ],
+          "fk_accuracy": [
+            40,
+            75
+          ],
+          "balance": [
+            40,
+            77
+          ],
+          "interceptions": [
+            40,
+            77
+          ],
+          "stamina": [
+            40,
+            87
+          ],
+          "acceleration": [
+            40,
+            85
+          ],
+          "shot_power": [
+            40,
+            88
+          ],
+          "short_passing": [
+            40,
+            78
+          ],
+          "reactions": [
+            40,
+            78
+          ],
+          "def_awareness": [
+            40,
+            78
+          ],
+          "strength": [
+            40,
+            86
+          ]
+        }
+      },
+      "sources": [
+        "https://www.futnext.com/evolutions/viking-row/2912",
+        "https://www.futwiz.com/evolutions/viking-row/200",
+        "https://realsport101.com/article/fc-27-season-3-evolutions-all-free-premium-pass-upgrades-best-players"
+      ]
     }
   ],
   "_hoppet_over": [
@@ -4470,9 +5587,9 @@
       "dato": "2026-12-05"
     },
     {
-      "navn": "Sesong 3-passet: Viking Row [SP+ 5] / Heavyweight Finisher [SP 7] / The Robot [SP 15] / Mohawk Magic [SP 16] / Quiet Genius [SP+ 24] / Gamechanger+ [SP 28] / Rapid+ [SP+ 28]",
-      "grunn": "Navn, nivå i passet og PlayStyles står hos FUT.GG (sesongpass) og RealSport101, men ingen kilde som kunne hentes har brukbare tall: FUT.GGs Quiet Genius-side viser «+50» på alt (feillest), de andre FUT.GG-sidene ble avvist, futbin/futwiz feilet, fcdata/futmind har dem ikke. Ingen frist oppgitt (pass ut 14.1.2027). Sjekkes neste kjøring.",
-      "dato": "2026-12-07"
+      "navn": "Sesong 3-passet: The Robot [SP 15] / Quiet Genius [SP+ 24] / Gamechanger+ [SP 28] / Rapid+ [SP+ 28]",
+      "grunn": "Viking Row, Heavyweight Finisher og Mohawk Magic er lagt inn 11.12 (futnext + FUTWIZ). De andre er ikke detaljsjekket ennå: The Robot og Quiet Genius mangler tall fra to kilder i denne kjøringen; Gamechanger+ og Rapid+ er PlayStyle+-evoer (rarity-krav uklart). Sjekkes neste kjøring.",
+      "dato": "2026-12-11"
     },
     {
       "navn": "PL Barclaysmen: Still Got It",
