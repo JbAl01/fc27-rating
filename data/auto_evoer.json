@@ -1,6 +1,6 @@
 {
   "_info": "Evoer lagt inn av den daglige sjekken (Claude). Hver evo er sjekket mot minst to kilder, se sources. Din egen data/mine_evoer.json overstyrer evoer med samme key. Sjekk med: py -m fcrating evo-sjekk",
-  "_sjekket": "2026-12-11T19:30:00Z",
+  "_sjekket": "2026-12-12T19:40:00Z",
   "evos": [
     {
       "key": "quick_step_ps",
@@ -1914,140 +1914,6 @@
         "https://www.futwiz.com/evolutions/slick-operator/171",
         "https://www.destructoid.com/best-players-for-fc-27-slick-operator-evolution/",
         "https://timesaver.gg/blog/fc-27-thunderstruck-evos-static-charge-free-85-chain-best-players"
-      ]
-    },
-    {
-      "key": "switchback_dynamo",
-      "name": "Switchback Dynamo",
-      "cost": "gratis",
-      "until": "2026-12-05T18:00Z",
-      "note": "Krav og tall for alle fem nivåer er like hos FUT.GG, futmind, fcdata og timesaver.gg. Startfristen 5.12 kl. 18:00 UTC står hos futmind og timesaver (fcdata viser «5 Dec 2026, 19:00» uten tidssone, dvs. samme tid i CET); fullføring innen 12.12. PlayStylen Block (tak 3) er navngitt hos futmind og timesaver; FUT.GG og fcdata viser bare taket 3. Nivå 1 gir posisjonene LB og RB (Evo Lab har ikke felt for nye posisjoner). Kravet «maks 5 posisjoner» kan ikke sjekkes. GK er utelukket hos fcdata og futmind. Treningsleir (4t 48m per nivå), ingen kamper. Én per klubb (timesaver). Tallene er summen etter alle fem nivåer.",
-      "req": {
-        "max_ovr": 74,
-        "max_pace": 86,
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "LB",
-          "RB"
-        ],
-        "not_positions": [
-          "CB",
-          "CDM",
-          "GK"
-        ]
-      },
-      "up": {
-        "ovr": [
-          30,
-          81
-        ],
-        "wf": [
-          1,
-          3
-        ],
-        "ps": [
-          [
-            "Block",
-            3
-          ]
-        ],
-        "stats": {
-          "dribbling": [
-            30,
-            75
-          ],
-          "standing_tackle": [
-            30,
-            79
-          ],
-          "aggression": [
-            30,
-            77
-          ],
-          "crossing": [
-            30,
-            75
-          ],
-          "agility": [
-            30,
-            77
-          ],
-          "composure": [
-            30,
-            75
-          ],
-          "sliding_tackle": [
-            30,
-            79
-          ],
-          "acceleration": [
-            30,
-            80
-          ],
-          "short_passing": [
-            30,
-            72
-          ],
-          "balance": [
-            30,
-            77
-          ],
-          "interceptions": [
-            30,
-            79
-          ],
-          "jumping": [
-            30,
-            77
-          ],
-          "sprint_speed": [
-            30,
-            81
-          ],
-          "long_passing": [
-            30,
-            70
-          ],
-          "reactions": [
-            30,
-            76
-          ],
-          "heading_accuracy": [
-            30,
-            76
-          ],
-          "stamina": [
-            30,
-            79
-          ],
-          "vision": [
-            30,
-            70
-          ],
-          "curve": [
-            30,
-            70
-          ],
-          "ball_control": [
-            30,
-            75
-          ],
-          "def_awareness": [
-            30,
-            81
-          ],
-          "strength": [
-            30,
-            79
-          ]
-        }
-      },
-      "sources": [
-        "https://www.fut.gg/evolutions/2692-switchback-dynamo/",
-        "https://futmind.com/articles/23052/switchback-dynamo-evolution-guide-best-players-requirements-and-upgrades-in-ea-sports-fc-27-ultimate",
-        "https://fcdata.io/fc27/evolutions/2893-switchback-dynamo/",
-        "https://timesaver.gg/blog/fc-27-switchback-dynamo-evolution-best-full-backs-free-81-chain"
       ]
     },
     {
@@ -5483,6 +5349,432 @@
         "https://www.futwiz.com/evolutions/viking-row/200",
         "https://realsport101.com/article/fc-27-season-3-evolutions-all-free-premium-pass-upgrades-best-players"
       ]
+    },
+    {
+      "key": "wingback_workshop",
+      "name": "Wingback Workshop",
+      "cost": "gratis (treningsleir)",
+      "until": "2027-01-14T18:00Z",
+      "note": "Gratis treningsleir-evo for LB/RB, fem nivåer uten kamper (bare send til treningsleir). Krav (maks 74 OVR, LB eller RB, ikke CB, maks Pace 86, maks 7 PlayStyles, 0 PS+) og alle 22 attributter med tak er like hos fcdata og futnext. fcdata utelukker også GK. Begge krever også Defending minst 50, som Evo Lab ikke kan sjekke: kort med Defending under 50 kan ikke ta evoen. OVR +40 til 82, svakfot +2 til 4, skill moves +2 til 3 (futnexts sammendrag sier 4★, men nivået og fcdata sier 3). PlayStyles Whipped Pass (nivå 2) og Jockey (nivå 3): navnene bare hos futnext, taket 4 hos fcdata. Økningen per attributt (+30/+35/+40) er fra futnext; fcdata viser bare taket. Frist for å starte 14.1.2027 kl. 18:00 UTC (fcdata «Submit by 14 Jan 2027, 19:00» uten tidssone, fullføres innen 21.1; futnexts nedtelling stemmer). Repeterbar er ikke oppgitt. Tallene er summen.",
+      "req": {
+        "max_ovr": 74,
+        "max_pace": 86,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "LB",
+          "RB"
+        ],
+        "not_positions": [
+          "CB",
+          "GK"
+        ]
+      },
+      "up": {
+        "ovr": [
+          40,
+          82
+        ],
+        "wf": [
+          2,
+          4
+        ],
+        "sm": [
+          2,
+          3
+        ],
+        "ps": [
+          [
+            "Whipped Pass",
+            4
+          ],
+          [
+            "Jockey",
+            4
+          ]
+        ],
+        "stats": {
+          "vision": [
+            30,
+            74
+          ],
+          "agility": [
+            30,
+            82
+          ],
+          "composure": [
+            30,
+            78
+          ],
+          "sliding_tackle": [
+            40,
+            80
+          ],
+          "crossing": [
+            35,
+            79
+          ],
+          "balance": [
+            30,
+            82
+          ],
+          "interceptions": [
+            40,
+            81
+          ],
+          "jumping": [
+            30,
+            76
+          ],
+          "short_passing": [
+            30,
+            80
+          ],
+          "reactions": [
+            35,
+            77
+          ],
+          "heading_accuracy": [
+            30,
+            74
+          ],
+          "stamina": [
+            40,
+            85
+          ],
+          "acceleration": [
+            35,
+            84
+          ],
+          "long_passing": [
+            30,
+            76
+          ],
+          "ball_control": [
+            30,
+            80
+          ],
+          "def_awareness": [
+            40,
+            82
+          ],
+          "strength": [
+            30,
+            78
+          ],
+          "sprint_speed": [
+            35,
+            84
+          ],
+          "curve": [
+            30,
+            76
+          ],
+          "dribbling": [
+            30,
+            80
+          ],
+          "standing_tackle": [
+            40,
+            83
+          ],
+          "aggression": [
+            30,
+            78
+          ]
+        }
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2954-wingback-workshop/",
+        "https://www.futnext.com/evolutions/wingback-workshop/2954"
+      ]
+    },
+    {
+      "key": "pentapichichi",
+      "name": "Pentapichichi",
+      "cost": "gratis",
+      "until_ukjent": true,
+      "note": "Gratis evo for ST, fire nivåer, 1 kamp hver. Krav (maks 83 OVR, ST, ikke CM, maks Pace 90, maks 7 PlayStyles, 0 PS+) og alle tall med tak er like hos futnext, FUTBIN, FUTWIZ og nokafut. PlayStyle+ Acrobatic (nivå 1, tak 1; FUTBIN og FUTWIZ), PlayStyles Technical (nivå 2) og Quick Step (nivå 3), tak 4. Svakfot +2 (maks 4), skill moves +2 (maks 4). Fristen er ukjent: futnext viser bare nedtelling «291d22h» (som de andre årslange evoene, ca. 29.9.2027), FUTBIN «12 Months», nokafut og fodder.gg «No end date»; ingen kilde oppgir dato. Hvordan den låses opp er ikke oppgitt. Repeterbar er ikke oppgitt. Tallene er summen.",
+      "req": {
+        "max_ovr": 83,
+        "max_pace": 90,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "ST"
+        ],
+        "not_positions": [
+          "CM"
+        ]
+      },
+      "up": {
+        "ovr": [
+          15,
+          86
+        ],
+        "wf": [
+          2,
+          4
+        ],
+        "sm": [
+          2,
+          4
+        ],
+        "psp": [
+          [
+            "Acrobatic",
+            1
+          ]
+        ],
+        "ps": [
+          [
+            "Technical",
+            4
+          ],
+          [
+            "Quick Step",
+            4
+          ]
+        ],
+        "stats": {
+          "shot_power": [
+            25,
+            87
+          ],
+          "fk_accuracy": [
+            15,
+            82
+          ],
+          "balance": [
+            25,
+            85
+          ],
+          "composure": [
+            25,
+            86
+          ],
+          "sprint_speed": [
+            20,
+            87
+          ],
+          "long_shots": [
+            20,
+            84
+          ],
+          "short_passing": [
+            15,
+            80
+          ],
+          "reactions": [
+            25,
+            84
+          ],
+          "heading_accuracy": [
+            25,
+            85
+          ],
+          "positioning": [
+            25,
+            85
+          ],
+          "volleys": [
+            20,
+            87
+          ],
+          "curve": [
+            15,
+            80
+          ],
+          "ball_control": [
+            25,
+            85
+          ],
+          "acceleration": [
+            20,
+            87
+          ],
+          "finishing": [
+            25,
+            86
+          ],
+          "penalties": [
+            20,
+            83
+          ],
+          "agility": [
+            25,
+            86
+          ],
+          "dribbling": [
+            25,
+            85
+          ]
+        }
+      },
+      "sources": [
+        "https://www.futbin.com/27/evolutions/280/pentapichichi",
+        "https://www.futwiz.com/evolutions/pentapichichi/229",
+        "https://www.futnext.com/evolutions/pentapichichi/2950",
+        "https://nokafut.com/en/fc27/evolution/2950-pentapichichi"
+      ]
+    },
+    {
+      "key": "quiet_genius",
+      "name": "Quiet Genius [SP+ 24]",
+      "cost": "sesongpass 3, premium (nivå 24)",
+      "premium": true,
+      "until": "2027-01-21T18:00Z",
+      "note": "Belønning i Premium Season Pass 3, nivå 24. Fem nivåer, 1 kamp hver. Krav (maks 83 OVR, CDM eller CM, ikke CAM/LM/RM, maks Physical 81, maks 7 PlayStyles, 0 PS+) og alle 22 attributter med tak er like hos FUT.GG og FUTWIZ; futevolution har de samme kravene. OVR +50 til 87, svakfot +2 til 4, skill moves +2 til 3. PlayStyle+ Incisive Pass (nivå 1, tak 1) og PlayStyles Pinged Pass, Intercept og Tiki Taka (nivå 2–4, tak 4): navnene hos FUTWIZ (detaljside og sesong 3-guide) og futevolution (Incisive Pass+), FUT.GG viser bare takene 1 og 4. Frist for å starte: futevolution «Submit by Jan 21, 06:00 PM» uten tidssone, tolket som 21.1.2027 kl. 18:00 UTC (samme som Grafter m.fl.); FUT.GG viser ingen dato. Tallene er summen.",
+      "req": {
+        "max_ovr": 83,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "CDM",
+          "CM"
+        ],
+        "not_positions": [
+          "CAM",
+          "LM",
+          "RM"
+        ],
+        "max_face": {
+          "physical": 81
+        }
+      },
+      "up": {
+        "ovr": [
+          50,
+          87
+        ],
+        "wf": [
+          2,
+          4
+        ],
+        "sm": [
+          2,
+          3
+        ],
+        "psp": [
+          [
+            "Incisive Pass",
+            1
+          ]
+        ],
+        "ps": [
+          [
+            "Pinged Pass",
+            4
+          ],
+          [
+            "Intercept",
+            4
+          ],
+          [
+            "Tiki Taka",
+            4
+          ]
+        ],
+        "stats": {
+          "short_passing": [
+            50,
+            92
+          ],
+          "reactions": [
+            50,
+            90
+          ],
+          "heading_accuracy": [
+            50,
+            81
+          ],
+          "stamina": [
+            50,
+            88
+          ],
+          "sprint_speed": [
+            50,
+            84
+          ],
+          "long_passing": [
+            50,
+            94
+          ],
+          "ball_control": [
+            50,
+            89
+          ],
+          "def_awareness": [
+            50,
+            87
+          ],
+          "strength": [
+            50,
+            76
+          ],
+          "vision": [
+            50,
+            89
+          ],
+          "curve": [
+            50,
+            87
+          ],
+          "dribbling": [
+            50,
+            81
+          ],
+          "standing_tackle": [
+            50,
+            85
+          ],
+          "aggression": [
+            50,
+            67
+          ],
+          "crossing": [
+            50,
+            80
+          ],
+          "agility": [
+            50,
+            80
+          ],
+          "composure": [
+            50,
+            90
+          ],
+          "sliding_tackle": [
+            50,
+            80
+          ],
+          "acceleration": [
+            50,
+            82
+          ],
+          "fk_accuracy": [
+            50,
+            76
+          ],
+          "balance": [
+            50,
+            85
+          ],
+          "interceptions": [
+            50,
+            88
+          ],
+          "jumping": [
+            50,
+            67
+          ]
+        }
+      },
+      "sources": [
+        "https://www.fut.gg/evolutions/2718-quiet-genius-sp-24/",
+        "https://www.futwiz.com/evolutions/quiet-genius/202",
+        "https://www.futevolution.com/evolutions/template/2718-quiet-genius-sp-24"
+      ]
     }
   ],
   "_hoppet_over": [
@@ -5587,11 +5879,6 @@
       "dato": "2026-12-05"
     },
     {
-      "navn": "Sesong 3-passet: The Robot [SP 15] / Quiet Genius [SP+ 24] / Gamechanger+ [SP 28] / Rapid+ [SP+ 28]",
-      "grunn": "Viking Row, Heavyweight Finisher og Mohawk Magic er lagt inn 11.12 (futnext + FUTWIZ). De andre er ikke detaljsjekket ennå: The Robot og Quiet Genius mangler tall fra to kilder i denne kjøringen; Gamechanger+ og Rapid+ er PlayStyle+-evoer (rarity-krav uklart). Sjekkes neste kjøring.",
-      "dato": "2026-12-11"
-    },
-    {
       "navn": "PL Barclaysmen: Still Got It",
       "grunn": "Krever kortrarity Premier League Barclaysmen (FUTBIN), som Evo Lab ikke kan sjekke. Gir +1 OVR og +1 på alle hovedtall; FUTBIN er selv uenig om sluttallet (87 eller 88).",
       "dato": "2026-12-10"
@@ -5600,6 +5887,21 @@
       "navn": "Tiki Taka+",
       "grunn": "PlayStyle+-evo med ett nivå (PS+ Tiki Taka, tak 1; maks 83 OVR, 0 PS+ hos futnext og FUTBIN). futnext viser et rarity-ikon uten å si hvilket, så rarity-kravet er uklart. Hoppet over som de andre PlayStyle+-evoene.",
       "dato": "2026-12-10"
+    },
+    {
+      "navn": "The Robot [SP 15]",
+      "grunn": "Krav (maks 82 OVR, ST, ikke LW/RW, maks Pace 80, 7 PS, 0 PS+) er like hos FUT.GG og FUTWIZ-guiden, men tallene for nivåene fantes bare på FUT.GGs polske side, der noen felt ikke kunne tolkes sikkert (en attributt kalt «Orientacja», og hva som er svakfot og skill moves). Den engelske FUT.GG-siden og FUTWIZ-detaljsiden kunne ikke hentes. Sjekkes neste kjøring.",
+      "dato": "2026-12-12"
+    },
+    {
+      "navn": "Gamechanger+ [SP 28] / Rapid+ [SP+ 28]",
+      "grunn": "PlayStyle+-evoer med ett nivå (maks 85/86 OVR, 0 PS+ hos FUTWIZ), ingen tall. Rarity-kravet er uklart, hoppet over som de andre PlayStyle+-evoene.",
+      "dato": "2026-12-12"
+    },
+    {
+      "navn": "Ice Cold / Green Classic Arrow Spin / PL Barclaysmen Premium Badge / Season 3 Badge [SP 27]",
+      "grunn": "Bare kortdesign/merke, ingen tall (fcdata, futnext: 20 000 / 10 000 mynter, badge gratis).",
+      "dato": "2026-12-12"
     }
   ]
 }
