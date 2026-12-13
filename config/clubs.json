@@ -1169,5 +1169,405 @@
     }
    ]
   }
+ },
+ "styles": {
+  "_info": "Spillestil per posisjon: skrur opp delene av IGR som stilen bruker mest og ned dem den bruker lite, ingen nye deler og ingen bonuspoeng. blend = ganger vekten på følelse/fart/ferdigheter/stopp (IGR deler på summen, så skalaen står), skill = ganger ferdighetsvekter som posisjonen allerede har (andre attributter får ingenting), ps = ganger hvor mye PlayStyles i kategorien teller, ball_share = hvor mye «vanskelig å stoppe» er med ball (resten uten ball). Tallene er en vurdering (eier 13.12), som de andre vektene. air = andel av kjernen til luftduellen fra Matchup (Heading Accuracy, Jumping, Strength og faktisk høyde): den eneste delen IGR mangler for en stil som spiller i lufta.",
+  "ST": [
+   {
+    "key": "dribler",
+    "name": "Dribler",
+    "blend": {
+     "feel": 1.8,
+     "skill": 0.8
+    },
+    "skill": {
+     "dribbling": 2.5,
+     "ball_control": 1.5
+    },
+    "ps": {
+     "ball": 1.6
+    },
+    "ball_share": 0.75
+   },
+   {
+    "key": "lop",
+    "name": "Løper i bakrom",
+    "blend": {
+     "pace": 2.0,
+     "stop": 1.6,
+     "feel": 0.9,
+     "skill": 0.8
+    },
+    "ps": {
+     "physical": 1.4
+    },
+    "ball_share": 0.25
+   },
+   {
+    "key": "avslutter",
+    "name": "Avslutter",
+    "blend": {
+     "skill": 1.6,
+     "feel": 0.7,
+     "pace": 0.8
+    },
+    "skill": {
+     "finishing": 2.5,
+     "shot_power": 2.0,
+     "volleys": 2.0,
+     "composure": 1.5,
+     "long_shots": 1.3
+    },
+    "ps": {
+     "shooting": 1.6
+    }
+   },
+   {
+    "key": "target",
+    "name": "Target (fysisk)",
+    "air": 0.5,
+    "blend": {
+     "stop": 1.4,
+     "feel": 0.5,
+     "pace": 0.7
+    },
+    "skill": {
+     "heading_accuracy": 3.0,
+     "strength": 3.0,
+     "shot_power": 1.3
+    },
+    "ps": {
+     "physical": 1.5
+    },
+    "ball_share": 0.7
+   }
+  ],
+  "W": [
+   {
+    "key": "dribler",
+    "name": "Dribler",
+    "blend": {
+     "feel": 1.8,
+     "skill": 0.8
+    },
+    "skill": {
+     "dribbling": 2.5,
+     "ball_control": 1.5
+    },
+    "ps": {
+     "ball": 1.6
+    },
+    "ball_share": 0.75
+   },
+   {
+    "key": "lop",
+    "name": "Løper i bakrom",
+    "blend": {
+     "pace": 2.0,
+     "stop": 1.6,
+     "feel": 0.9,
+     "skill": 0.8
+    },
+    "ps": {
+     "physical": 1.4
+    },
+    "ball_share": 0.25
+   },
+   {
+    "key": "avslutter",
+    "name": "Skjærer inn og skyter",
+    "blend": {
+     "skill": 1.5,
+     "feel": 0.85
+    },
+    "skill": {
+     "finishing": 2.2,
+     "long_shots": 2.0,
+     "curve": 2.0,
+     "composure": 1.4
+    },
+    "ps": {
+     "shooting": 1.6
+    }
+   },
+   {
+    "key": "innlegg",
+    "name": "Innlegg",
+    "blend": {
+     "skill": 1.4,
+     "feel": 0.8
+    },
+    "skill": {
+     "crossing": 3.5,
+     "curve": 2.0,
+     "short_passing": 1.3
+    },
+    "ps": {
+     "passing": 1.6
+    }
+   }
+  ],
+  "CAM": [
+   {
+    "key": "pasning",
+    "name": "Pasningsspiller",
+    "blend": {
+     "skill": 1.5,
+     "feel": 0.8
+    },
+    "skill": {
+     "short_passing": 1.6,
+     "vision": 1.8,
+     "long_passing": 2.5
+    },
+    "ps": {
+     "passing": 1.6
+    }
+   },
+   {
+    "key": "dribler",
+    "name": "Dribler",
+    "blend": {
+     "feel": 1.8,
+     "skill": 0.8
+    },
+    "skill": {
+     "dribbling": 2.5,
+     "ball_control": 1.5
+    },
+    "ps": {
+     "ball": 1.6
+    },
+    "ball_share": 0.75
+   },
+   {
+    "key": "skytter",
+    "name": "Skytter",
+    "blend": {
+     "skill": 1.4,
+     "feel": 0.85
+    },
+    "skill": {
+     "long_shots": 3.0,
+     "finishing": 1.8,
+     "composure": 1.4
+    },
+    "ps": {
+     "shooting": 1.7
+    }
+   }
+  ],
+  "CM": [
+   {
+    "key": "pasning",
+    "name": "Pasningsspiller",
+    "blend": {
+     "skill": 1.3,
+     "feel": 0.85
+    },
+    "skill": {
+     "short_passing": 1.6,
+     "long_passing": 2.2,
+     "vision": 1.6
+    },
+    "ps": {
+     "passing": 1.6
+    }
+   },
+   {
+    "key": "box",
+    "name": "Box-to-box",
+    "blend": {
+     "pace": 1.6,
+     "feel": 0.9
+    },
+    "skill": {
+     "stamina": 2.5,
+     "interceptions": 1.5,
+     "standing_tackle": 1.5,
+     "long_shots": 2.5
+    },
+    "ps": {
+     "physical": 1.5
+    }
+   },
+   {
+    "key": "dribler",
+    "name": "Dribler",
+    "blend": {
+     "feel": 1.7,
+     "skill": 0.85
+    },
+    "skill": {
+     "dribbling": 3.5,
+     "ball_control": 1.6
+    },
+    "ps": {
+     "ball": 1.6
+    }
+   }
+  ],
+  "CDM": [
+   {
+    "key": "ballvinner",
+    "name": "Ballvinner",
+    "blend": {
+     "skill": 1.2
+    },
+    "skill": {
+     "interceptions": 1.7,
+     "standing_tackle": 1.7,
+     "def_awareness": 1.5
+    },
+    "ps": {
+     "defending": 1.6
+    }
+   },
+   {
+    "key": "pasning",
+    "name": "Pasningsspiller",
+    "blend": {
+     "skill": 1.2,
+     "pace": 0.8
+    },
+    "skill": {
+     "short_passing": 1.8,
+     "long_passing": 2.5,
+     "vision": 2.5
+    },
+    "ps": {
+     "passing": 1.5
+    }
+   },
+   {
+    "key": "fysisk",
+    "name": "Fysisk anker",
+    "air": 0.15,
+    "blend": {
+     "pace": 1.2,
+     "feel": 0.8
+    },
+    "skill": {
+     "strength": 3.0,
+     "aggression": 3.5
+    },
+    "ps": {
+     "physical": 1.6
+    }
+   }
+  ],
+  "FB": [
+   {
+    "key": "offensiv",
+    "name": "Offensiv",
+    "blend": {
+     "pace": 1.5,
+     "feel": 1.4,
+     "skill": 0.9
+    },
+    "skill": {
+     "crossing": 2.5,
+     "dribbling": 2.5,
+     "short_passing": 1.2
+    },
+    "ps": {
+     "passing": 1.3,
+     "ball": 1.4
+    }
+   },
+   {
+    "key": "forsvarer",
+    "name": "Forsvarer",
+    "blend": {
+     "skill": 1.3,
+     "feel": 0.8
+    },
+    "skill": {
+     "def_awareness": 1.5,
+     "standing_tackle": 1.5,
+     "interceptions": 1.5,
+     "sliding_tackle": 1.8
+    },
+    "ps": {
+     "defending": 1.6
+    }
+   }
+  ],
+  "CB": [
+   {
+    "key": "leser",
+    "name": "Leser spillet",
+    "blend": {
+     "skill": 1.3,
+     "pace": 0.85
+    },
+    "skill": {
+     "interceptions": 1.8,
+     "def_awareness": 1.6
+    },
+    "ps": {
+     "defending": 1.5
+    }
+   },
+   {
+    "key": "fysisk",
+    "name": "Fysisk",
+    "air": 0.35,
+    "blend": {
+     "feel": 0.7
+    },
+    "skill": {
+     "strength": 2.5,
+     "aggression": 2.0,
+     "heading_accuracy": 2.5,
+     "jumping": 2.5
+    },
+    "ps": {
+     "physical": 1.6,
+     "defending": 1.2
+    }
+   },
+   {
+    "key": "rask",
+    "name": "Rask",
+    "blend": {
+     "pace": 1.7,
+     "feel": 1.4,
+     "skill": 0.85
+    }
+   },
+   {
+    "key": "ballspillende",
+    "name": "Ballspillende",
+    "blend": {
+     "skill": 1.2
+    },
+    "skill": {
+     "short_passing": 3.5,
+     "composure": 2.5
+    },
+    "ps": {
+     "passing": 2.0
+    }
+   }
+  ],
+  "GK": [
+   {
+    "key": "shotstopper",
+    "name": "Shot-stopper",
+    "skill": {
+     "gk_reflexes": 1.6,
+     "gk_diving": 1.5
+    }
+   },
+   {
+    "key": "sweeper",
+    "name": "Sweeper",
+    "skill": {
+     "gk_kicking": 3.0,
+     "gk_speed": 3.0
+    }
+   }
+  ]
  }
 }

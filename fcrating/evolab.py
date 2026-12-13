@@ -604,6 +604,7 @@ class FastRater:
         w, ps_cfg = cfg["weights"], cfg["playstyles"]
         self.p, self.g = p, group
         self.exact = False   # True: igr() unrounded (Clubs compares single attribute points, worth a few hundredths)
+        self.extra = []      # [(weight, attrs -> value)]: extra parts in the core (Clubs play styles)
         bl = w["blend"][group]
         self.b_skill, self.b_feel, self.b_pace, self.b_run = bl["skill"], bl["feel"], bl["pace"], bl.get("run") or 0.0
         self.b_stop = bl.get("stop") or 0.0
@@ -779,6 +780,11 @@ class FastRater:
         if self.b_stop and stp is not None:
             core += self.b_stop * self._stop_core
             used += self.b_stop
+        for wgt, fn in self.extra:   # parts only a Clubs play style adds (clubs.style_cfg), none for cards
+            v = fn(a)
+            if v is not None:
+                core += wgt * v
+                used += wgt
         core /= used
         items = []
         extra = []

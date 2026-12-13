@@ -133,6 +133,33 @@ class TestSearch(unittest.TestCase):
         self.assertEqual(CFG["weights"]["skill"]["ST"], before)
 
 
+class TestStyles(unittest.TestCase):
+    def style(self, g, key):
+        return next(x for x in clubs.styles_of(CC, g) if x["key"] == key)
+
+    def test_style_leaves_the_model_alone(self):
+        before = copy.deepcopy((CCFG["weights"]["blend"]["ST"], CCFG["weights"]["skill"]["ST"]))
+        sc = clubs.style_cfg(CCFG, "ST", self.style("ST", "avslutter"))
+        self.assertEqual((CCFG["weights"]["blend"]["ST"], CCFG["weights"]["skill"]["ST"]), before)
+        self.assertGreater(sc["weights"]["skill"]["ST"]["finishing"], before[1]["finishing"])
+
+    def test_only_existing_weights(self):
+        """A style only multiplies weights the position has (nothing new is scored), except the air duel."""
+        for g in clubs.GROUPS:
+            for st in clubs.styles_of(CC, g):
+                for k in st.get("skill", {}):
+                    self.assertIn(k, CFG["weights"]["skill"][g], (g, st["key"], k))
+                for k in st.get("blend", {}):
+                    self.assertTrue(CFG["weights"]["blend"][g].get(k), (g, st["key"], k))
+
+    def test_target_man_is_built_taller(self):
+        plain = clubs.search(CC, PR, "finisher", "ST", CCFG, 70, full=False, try_specs=False)
+        tcfg = clubs.style_cfg(CCFG, "ST", self.style("ST", "target"))
+        tall = clubs.search(CC, PR, "finisher", "ST", tcfg, 70, full=False, try_specs=False)
+        self.assertGreaterEqual(tall["cm"], plain["cm"] + 8)
+        self.assertGreater(tall["alloc"]["heading_accuracy"], plain["alloc"]["heading_accuracy"])
+
+
 class TestPage(unittest.TestCase):
     def test_keeper_page(self):
         data = clubs.build(CFG, groups=["GK"], log=lambda *a: None, workers=1)
@@ -140,6 +167,9 @@ class TestPage(unittest.TestCase):
         b = data["builds"]["GK|" + data["groups"]["GK"][0][0]]
         self.assertTrue(b["lvs"] and b["heights"] and b["wbands"] and b["path"])
         self.assertLessEqual(sum(x[2] for x in b["path"]), 1869)
+        for key, _ in data["styles"]["GK"]:
+            top = data["sgroups"]["GK"][key][0][0]
+            self.assertIsNotNone(data["builds"][f"GK|{key}|{top}"]["n_igr"])
         page = clubs.render(data)
         self.assertIn('<a href="clubs.html" class="on" aria-current="page">Clubs</a>', page)
         self.assertNotIn("__DATA__", page)

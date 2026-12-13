@@ -41,8 +41,9 @@ GK_KEYS = ("gk_diving", "gk_handling", "gk_kicking", "gk_reflexes", "gk_position
 STEPS = (1, 3, 5)
 LBS = 0.45359237
 TOP_FULL = 4   # heights optimised in full per archetype made for the position
+STYLE_FULL = 2  # per play style, the archetypes searched in full after the quick search
 CLOSE = 1.0    # an archetype not made for the position this close to the best one that is gets the full search
-VERSION = 3   # raise when the search changes, so a cached result is not reused
+VERSION = 4   # raise when the search changes, so a cached result is not reused
 REFRESH = 5   # lazy greedy: every move re-prices the moved attribute, every REFRESH moves re-price all
 
 
@@ -63,6 +64,49 @@ def clubs_cfg(cfg: dict) -> dict:
             s["positioning"] = 0.0
     c["weights"] = w
     return c
+
+
+def style_cfg(ccfg: dict, group: str, st: dict) -> dict:
+    """The model for one play style (config clubs.json styles): the parts the style uses count more. Weights that
+    already exist are multiplied (blend parts, the position's skill weights, PlayStyle categories, how much of
+    «vanskelig å stoppe» is with the ball). A style that plays in the air (air: share of the core) adds Matchup's air
+    duel, the one part IGR lacks for it (real height; Heading Accuracy and Jumping count little or nothing elsewhere)."""
+    c = dict(ccfg)
+    w = dict(ccfg["weights"])
+    bl = dict(w["blend"])
+    b = dict(bl[group])
+    for k, m in (st.get("blend") or {}).items():
+        if b.get(k):
+            b[k] = b[k] * m
+    bl[group] = b
+    w["blend"] = bl
+    sk = dict(w["skill"])
+    sg = dict(sk[group])
+    for k, m in (st.get("skill") or {}).items():
+        if k in sg:
+            sg[k] = sg[k] * m
+    sk[group] = sg
+    w["skill"] = sk
+    if "ball_share" in st and w.get("hard_to_stop"):
+        w["hard_to_stop"] = dict(w["hard_to_stop"], ball_share=st["ball_share"])
+    c["weights"] = w
+    c["clubs_style"] = {"key": st.get("key"), "air": float(st.get("air") or 0.0)}
+    if st.get("ps"):
+        ps = dict(ccfg["playstyles"])
+        tbl = {}
+        for name, e in ps["playstyles"].items():
+            if isinstance(e, dict) and e.get("category") in st["ps"]:
+                rel = dict(e.get("relevance") or ps["category_relevance"][e["category"]])
+                rel[group] = rel.get(group, 0.0) * st["ps"][e["category"]]
+                e = dict(e, relevance=rel)
+            tbl[name] = e
+        ps["playstyles"] = tbl
+        c["playstyles"] = ps
+    return c
+
+
+def styles_of(cc: dict, group: str) -> List[dict]:
+    return [s for s in (cc.get("styles") or {}).get(group, [])]
 
 
 class Prices:
@@ -161,6 +205,16 @@ class Body:
                    gender="M", roles={})
         self.fr = FastRater(p, group, ccfg)
         self.fr.exact = True
+        air = (ccfg.get("clubs_style") or {}).get("air")
+        if air:   # the air duel from Matchup (Heading Accuracy, Jumping, Strength and real height), for a play style
+            from .matchup import settings
+            ms = settings(ccfg)
+            lw, hc = ms["luft"], ms["height"]
+            h_adj = max(-hc["max"], min(hc["max"], (cm - hc["ref_cm"]) * hc["per_cm"]))
+            tot = sum(lw.values())
+            self.fr.extra = [(air * sum(ccfg["weights"]["blend"][group][k] for k in ("feel", "pace", "skill", "run", "stop")
+                                        if ccfg["weights"]["blend"][group].get(k)),
+                              lambda at: sum(at[k] * v for k, v in lw.items()) / tot + h_adj)]
         self.st = State.__new__(State)
         self.st.roles = {}
         self.gk = a["group"] == "GK"
@@ -449,7 +503,7 @@ def best_weight(scan: List[Tuple[int, float, str]], arch: dict) -> int:
 
 
 def search(cc: dict, pr: Prices, akey: str, group: str, ccfg: dict, level: int = 70, full: bool = True,
-           body: Optional[Tuple[float, int]] = None) -> dict:
+           body: Optional[Tuple[float, int]] = None, try_specs: bool = True) -> dict:
     """The best build of one archetype in one position.
 
     Heights: every whole inch is rated with the spending found so far (each with the weight that suits it best);
@@ -507,15 +561,16 @@ def search(cc: dict, pr: Prices, akey: str, group: str, ccfg: dict, level: int =
             estimate(best)
     # every Specialization forced at the best body (the greedy can pick a cheap one that blocks a better one)
     specs = []
-    for s in arch["specializations"]:
+    for s in (arch["specializations"] if try_specs else []):
         bd, r = opt(best["cm"], best["kg"], forced=s)
         specs.append([s["name"], s["ps"], None if r["igr"] is None else round(r["igr"], 2), s["ap"]])
         if r["igr"] is not None and r["igr"] > best["igr"] + 1e-6:
             best_bd, best = bd, r
-    bd0, r0 = opt(best["cm"], best["kg"], specs=[])
-    specs.append(["Ingen", None, round(r0["igr"], 2), 0])
-    if r0["igr"] > best["igr"] + 1e-6:
-        best_bd, best = bd0, r0
+    if try_specs:
+        bd0, r0 = opt(best["cm"], best["kg"], specs=[])
+        specs.append(["Ingen", None, round(r0["igr"], 2), 0])
+        if r0["igr"] > best["igr"] + 1e-6:
+            best_bd, best = bd0, r0
     for row in rows:
         if row["cm"] == best["cm"]:
             row["igr"] = max(row["igr"], best["igr"])
@@ -589,17 +644,40 @@ def _init(cc: dict, ccfg: dict) -> None:
     _W.update(cc=cc, ccfg=ccfg, pr=Prices(cc))
 
 
-def _task(job: Tuple[str, str, bool]) -> Tuple[str, str, dict]:
-    """One archetype in one position: the level-70 build (with its heights and Specializations) and, for the
-    archetypes made for the position, the builds at level 40 and 55 with the same body."""
-    g, akey, full = job
-    cc, ccfg, pr = _W["cc"], _W["ccfg"], _W["pr"]
-    b = search(cc, pr, akey, g, ccfg, 70, full=full)
+def _cfg_for(g: str, style: Optional[str]) -> dict:
+    """The model for this position and play style (made once per worker)."""
+    if not style:
+        return _W["ccfg"]
+    key = (g, style)
+    if key not in _W.setdefault("styled", {}):
+        st = next(x for x in styles_of(_W["cc"], g) if x["key"] == style)
+        _W["styled"][key] = style_cfg(_W["ccfg"], g, st)
+    return _W["styled"][key]
+
+
+def _neutral(cc, pr, akey: str, g: str, o: dict, level: int) -> float:
+    """The plain IGR of a build made for a play style."""
+    bd = Body(cc, pr, akey, g, o["cm"], o["kg"], _W["ccfg"])
+    bd.set_level(level)
+    return round(bd.igr(o["alloc"], o["sm"], o["wf"], o["base"], o["plus"], o["reg"]), 2)
+
+
+def _task(job: tuple) -> Tuple[str, str, dict]:
+    """One archetype in one position (and play style): the level-70 build (with its heights and Specializations)
+    and, when searched in full, the builds at level 40 and 55 with the same body. A quick search (full False and a
+    play style) leaves out the forced Specializations; the best ones are searched again in full."""
+    g, akey, full = job[:3]
+    style = job[3] if len(job) > 3 else None
+    cc, pr = _W["cc"], _W["pr"]
+    ccfg = _cfg_for(g, style)
+    b = search(cc, pr, akey, g, ccfg, 70, full=full, try_specs=full or not style)
     out = _build_out(cc, akey, b, ccfg)
     out["heights"] = [[r["in"], r["cm"], int(round(r["kg"] / LBS)), round(r["igr"], 2), 1 if r["bd"] is not None else 0]
                       for r in sorted(b["rows"], key=lambda r: r["in"])]
     out["specs"] = b["specs"]
     out["lvs"] = {}
+    if style:
+        out["n_igr"] = _neutral(cc, pr, akey, g, out, 70)
     if full:
         for lv in cc["levels"]:
             if lv == 70:
@@ -608,7 +686,9 @@ def _task(job: Tuple[str, str, bool]) -> Tuple[str, str, dict]:
             o = _build_out(cc, akey, bl, ccfg)
             out["lvs"][str(lv)] = {k: o[k] for k in ("igr", "alloc", "sm", "wf", "spec", "drop", "plus", "base", "reg",
                                                      "alts", "spent", "left", "acc", "path", "parts", "val")}
-    return g, akey, out
+            if style:
+                out["lvs"][str(lv)]["n_igr"] = _neutral(cc, pr, akey, g, o, lv)
+    return (g if not style else f"{g}|{style}"), akey, out
 
 
 def signature(cc: dict, ccfg: dict) -> str:
@@ -657,29 +737,45 @@ def build(cfg: dict, cc: Optional[dict] = None, groups: Optional[List[str]] = No
             for job in todo:
                 g, akey, out = _task(job)
                 builds[f"{g}|{akey}"] = out
-    run_jobs(jobs)
+    # play styles: every archetype quickly, the best STYLE_FULL of each style again in full (with the levels)
+    sjobs = [(g, akey, False, st["key"]) for g in (groups or GROUPS) for st in styles_of(cc, g)
+             for akey, a in cc["archetypes"].items() if (a["group"] == "GK") == (g == "GK")]
+    run_jobs(jobs + sjobs)
     # an archetype not made for the position that comes close gets the full search too (and the levels on the way up)
     again = []
     for g in groups or GROUPS:
         made = [builds[f"{g}|{k}"]["igr"] for k in cc["groups"][g] if f"{g}|{k}" in builds]
         bar = max(made) - CLOSE if made else -1e9
         again += [(g, akey, True) for (g2, akey, full) in jobs if g2 == g and not full and builds[f"{g}|{akey}"]["igr"] >= bar]
+    for g in groups or GROUPS:
+        for st in styles_of(cc, g):
+            pre = f"{g}|{st['key']}|"
+            rows = sorted(((k[len(pre):], v["igr"]) for k, v in builds.items() if k.startswith(pre)), key=lambda r: -r[1])
+            again += [(g, akey, True, st["key"]) for akey, _ in rows[:STYLE_FULL]]
     if again:
         run_jobs(again)
-        for g, akey, _ in again:
-            builds[f"{g}|{akey}"]["full"] = 1
     out_groups = {}
     for g in groups or GROUPS:
         rows = sorted(([k.split("|")[1], v["igr"], 1 if k.split("|")[1] in cc["groups"][g] else 0]
-                       for k, v in builds.items() if k.startswith(g + "|")), key=lambda r: -r[1])
+                       for k, v in builds.items() if k.startswith(g + "|") and k.count("|") == 1), key=lambda r: -r[1])
         out_groups[g] = rows
         log(f"Clubs {GROUP_NO[g]}: " + ", ".join(f"{cc['archetypes'][k]['name']} {v:.1f}" for k, v, _ in rows[:3]))
+    sgroups: Dict[str, Dict[str, list]] = {}
+    for g in groups or GROUPS:
+        for st in styles_of(cc, g):
+            pre = f"{g}|{st['key']}|"
+            rows = sorted(([k[len(pre):], v["igr"], 1 if k[len(pre):] in cc["groups"][g] else 0, v.get("n_igr")]
+                           for k, v in builds.items() if k.startswith(pre)), key=lambda r: -r[1])
+            sgroups.setdefault(g, {})[st["key"]] = rows
+            log(f"Clubs {GROUP_NO[g]}, {st['name']}: " + ", ".join(
+                f"{cc['archetypes'][k]['name']} {v:.1f}" for k, v, _, _ in rows[:3]))
     log(f"Clubs: {len(builds)} bygg på {time.time() - t0:.0f} s")
     arch = {k: {"name": a["name"], "group": a["group"], "positions": a["positions"], "sig": a["signature"],
                 "attrs": a["attrs"], "specs": [[s["name"], s["ps"], s["req"], s.get("note")] for s in a["specializations"]],
                 "sm": a["skill_moves"][:2], "wf": a["weak_foot"][:2], "body": a["body"], "model": a.get("inspired_by")}
             for k, a in cc["archetypes"].items()}
-    data = {"sig": sig, "groups": out_groups, "builds": builds, "arch": arch,
+    data = {"sig": sig, "groups": out_groups, "sgroups": sgroups, "builds": builds, "arch": arch,
+            "styles": {g: [[st["key"], st["name"]] for st in styles_of(cc, g)] for g in (groups or GROUPS)},
             "labels": {k: v for k, v in ATTRIBUTE_LABELS.items()},
             "group_no": GROUP_NO, "designed": {g: cc["groups"][g] for g in GROUPS},
             "ap": {str(lv): ap_at(cc, lv) for lv in cc["levels"]}, "ap_by_level": cc["ap_by_level"], "pros": cc["pros"],
