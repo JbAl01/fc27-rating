@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="no"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clubs</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0f1216"><script>try{if(localStorage.getItem("fcth")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+__CSS__
+.posbar{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 18px}
+.posbar button{min-height:40px;padding:8px 14px;border-radius:999px;font:700 16px/1 var(--num);letter-spacing:.01em;color:var(--muted);background:transparent;border:1px solid var(--line2)}
+.posbar button:hover{color:var(--ink);background:transparent}
+.posbar button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cl{display:grid;grid-template-columns:300px minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:900px){.cl{grid-template-columns:minmax(0,1fr);gap:18px}}
+.cl>*{min-width:0}
+.sh{font:600 13px var(--text);color:var(--faint);margin:0 0 8px}
+ol.arch{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+ol.arch li{border-bottom:1px solid var(--line)}
+ol.arch button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:22px 1fr auto;gap:2px 10px;width:100%;padding:10px 8px 10px 6px;cursor:pointer;border-radius:6px}
+ol.arch button:hover{background:var(--hl)}
+ol.arch button:focus-visible{outline:2px solid var(--link);outline-offset:-2px}
+ol.arch button[aria-current=true]{background:var(--hl);box-shadow:inset 3px 0 0 var(--ink)}
+ol.arch .rk{grid-row:span 2;font:500 14px/1.6 var(--num);color:var(--faint)}
+ol.arch .an{font-weight:600;font-size:15.5px}
+ol.arch .an{min-width:0}
+ol.arch .an em{font-style:normal;font:500 12px var(--text);color:var(--faint);margin-left:6px}
+@media (max-width:600px){ol.arch .an em{display:block;margin:1px 0 0}}
+ol.arch .ai{font:700 18px/1.2 var(--num);text-align:right}
+ol.arch .am{font:500 13px var(--num);color:var(--muted)}
+ol.arch .ad{font:500 13px var(--num);color:var(--faint);text-align:right}
+.bh{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+.bh h2{margin:0;font:700 28px/1.05 var(--num);letter-spacing:.01em}
+.bh h2 span{font-weight:500;color:var(--muted)}
+.lvl{display:flex;gap:4px;padding:3px;border:1px solid var(--line2);border-radius:10px}
+.lvl button{min-height:32px;padding:4px 12px;border:0;border-radius:7px;background:transparent;color:var(--muted);font:700 14px var(--num)}
+.lvl button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.lvl span{font:500 13px var(--text);color:var(--faint);padding:6px 8px}
+.stats .stat span{display:block;font:500 13px var(--num);color:var(--muted);margin-top:1px}
+.stat b.big{font-size:34px}
+.line{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin:12px 0 0;font-size:14px}
+.line>b{font:600 13px var(--text);color:var(--faint);min-width:118px}
+.sh2{display:inline-flex;gap:4px;flex-wrap:wrap}
+.sh2 i{font-style:normal;font:600 13px var(--num);padding:1px 7px;border-radius:5px;background:var(--raised)}
+.sh2 i.p{color:var(--up)}.sh2 i.m{color:var(--down)}
+.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:26px;margin-top:22px}
+@media (max-width:1100px){.two{grid-template-columns:minmax(0,1fr)}}
+.two>*{min-width:0}
+.blk h3{font:600 15px var(--text);color:var(--muted);margin:0 0 8px}
+.blk+.blk{margin-top:24px}
+table.t{width:100%;border-collapse:collapse;font-size:14px}
+table.t th{font:500 12.5px var(--text);color:var(--faint);text-align:right;padding:6px 8px;border-bottom:1px solid var(--line2);white-space:nowrap}
+table.t td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right;font:600 15px var(--num);font-variant-numeric:tabular-nums;white-space:nowrap}
+table.t th:first-child,table.t td:first-child{text-align:left}
+table.t td:first-child{font:500 14px var(--text)}
+table.t td.mu{color:var(--faint);font-weight:500}
+table.t tr.best td{background:var(--hl)}
+table.t td .tg{font:600 11px var(--text);color:var(--faint);margin-left:6px}
+.tier{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:7px;vertical-align:1px;border:1px solid var(--line2)}
+.tier.t0{background:var(--up);border-color:var(--up)}.tier.t1{background:color-mix(in srgb,var(--up) 45%,transparent);border-color:var(--up)}
+.tier.t2{background:color-mix(in srgb,var(--down) 45%,transparent);border-color:var(--down)}.tier.t3{background:var(--down);border-color:var(--down)}
+.tierkey{display:flex;gap:12px;flex-wrap:wrap;font-size:12.5px;color:var(--faint);margin:8px 0 0}
+.bar2{display:inline-block;height:6px;border-radius:3px;background:var(--ink);opacity:.7;vertical-align:middle;margin-left:8px}
+ol.path{list-style:none;margin:0;padding:0;counter-reset:p}
+ol.path li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px;line-height:1.5}
+ol.path li b{font-weight:600}
+ol.path li .c{font:500 13px var(--num);color:var(--faint);white-space:nowrap}
+ol.path .spx{color:var(--gold);font-weight:600}
+.tw2{overflow-x:auto}
+.foot2{color:var(--faint);font-size:13px;margin:26px 0 0;max-width:90ch}
+@media (max-width:600px){
+  .bh h2{font-size:24px}
+  .line>b{min-width:100%}
+  table.t th,table.t td{padding:6px 5px}
+  table.t .s0{display:none}
+  .stat b.big{font-size:28px}
+}
+</style></head><body>
+<div class="page">
+<header class="top"><h1 class="sr">Clubs</h1><nav class="tabs" aria-label="Sider"><a href="rapport.html">Players</a><a href="evolab.html">Evolab</a><a href="matchup.html">Matchup</a><a href="clubs.html" class="on" aria-current="page">Clubs</a></nav>
+<div class="tools"><button type="button" class="link" id="th"></button></div></header>
+<div class="posbar" id="pos" role="group" aria-label="Posisjon"></div>
+<div class="cl">
+<section aria-labelledby="rh"><h2 class="sh" id="rh">Arketyper, beste bygg på nivå 70</h2><ol class="arch" id="arch"></ol></section>
+<section id="build" aria-live="polite"></section>
+</div>
+<footer><p class="foot2">Arketypetall: pro11.net og Pro Clubs HQ (EA publiserer dem ikke). IGR for en pro du styrer selv: uten løps-AI, Att. Position og roller. Oppdatert __STAMP__.</p>
+<p class="legal">Denne siden er ikke godkjent av eller tilknyttet EA eller deres lisensgivere. <a href="om.html">Om siden, kilder og personvern</a></p></footer>
+</div>
+<script>
+const D=__DATA__;
+const $=id=>document.getElementById(id),esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmt=(v,d=1)=>v==null?"–":(Math.round(v*10**d)/10**d).toFixed(d).replace(".",","),sg=(v,d=1)=>(v>0?"+":v<0?"−":"±")+fmt(Math.abs(v),d);
+const G=["ST","W","CAM","CM","CDM","FB","CB","GK"],LAG={ST:"FWD",W:"FWD",CAM:"MID",CM:"MID",CDM:"MID",FB:"DEF",CB:"DEF"};
+const LAGNO={FWD:"angriperne",MID:"midtbanespillerne",DEF:"forsvarerne"};
+const ft=i=>`${Math.floor(i/12)}'${i%12}"`,LB=0.45359237;
+const TIER=["billigst","billig","dyr","dyrest"];
+const lab=k=>k==="skill_moves"?"Skill moves":k==="weak_foot"?"Svakfot":(D.labels[k]||k);
+// AP for a point raised TO value v, per price tier (config/clubs.json cost_bands)
+const PT=D.tiers.tiers.map(row=>{const a=[0];for(let v=1;v<100;v++){let i=D.tiers.upto.findIndex(u=>v<=u);a.push(row[i])}return a});
+const apTo=(t,a,b)=>{let s=0;for(let v=a+1;v<=b;v++)s+=PT[t][v];return s};
+const lvlOf=ap=>{const L=D.ap_by_level;for(let i=0;i<L.length;i++)if(L[i]>=ap)return i+1;return L.length};
+let S={g:"ST",a:{},lv:"70"};try{const o=JSON.parse(localStorage.getItem("fc27-clubs")||"{}");if(o&&G.includes(o.g))S.g=o.g;if(o&&o.a)S.a=o.a;if(o&&["40","55","70"].includes(o.lv))S.lv=o.lv}catch(e){}
+const save=()=>{try{localStorage.setItem("fc27-clubs",JSON.stringify(S))}catch(e){}};
+function posbar(){$("pos").innerHTML=G.map(g=>`<button type="button" data-g="${g}" aria-pressed="${g===S.g}">${esc(D.group_no[g])}</button>`).join("");
+$("pos").querySelectorAll("button").forEach(b=>b.onclick=()=>{S.g=b.dataset.g;save();draw()})}
+const cur=()=>{const rows=D.groups[S.g];const a=S.a[S.g]&&rows.some(r=>r[0]===S.a[S.g])?S.a[S.g]:rows[0][0];return a};
+function share(a){const l=LAG[S.g];const v=l&&D.pros.share[l]?D.pros.share[l][a]:null;return v?`Topp 100: ${v} % av ${LAGNO[l]}`:""}
+let allA=false;
+function archList(){const rows=D.groups[S.g],best=rows[0][1],a0=cur(),few=innerWidth<900&&!allA;
+$("arch").innerHTML=rows.map(([a,igr,full],i)=>{const B=D.builds[S.g+"|"+a],A=D.arch[a];
+const meta=`${ft(B.in)} · ${B.lbs} lbs${B.spec?" · "+esc(B.spec):""}`;
+return`<li><button type="button" data-a="${a}" aria-current="${a===a0}"><span class="rk">${i+1}</span><span class="an">${esc(A.name)}${full?"":"<em>ikke laget for posisjonen</em>"}</span><span class="ai">${fmt(igr)}</span><span class="am">${meta}</span><span class="ad">${i?sg(igr-best):""}</span></button></li>`}).filter((x,i)=>!few||i<4||rows[i][0]===a0).join("")+(few&&rows.length>4?`<li><button type="button" class="link" id="allA" style="all:unset;cursor:pointer;color:var(--link);font-weight:600;padding:10px 6px;display:block">Vis alle ${rows.length}</button></li>`:"");
+if($("allA"))$("allA").onclick=()=>{allA=true;archList()};
+$("arch").querySelectorAll("button[data-a]").forEach(b=>b.onclick=()=>{S.a[S.g]=b.dataset.a;save();draw();if(innerWidth<900)$("build").scrollIntoView({behavior:"smooth",block:"start"})})}
+function chips(V){const c=(n,p)=>`<span class="psc${p?" plus":""}"><i></i>${esc(n)}${p?"<b>+</b>":""}</span>`;
+return`<span class="pscs">${V.plus.map(n=>c(n,1)).join("")}${V.base.map(n=>c(n,0)).join("")}${V.reg.map(n=>c(n,0)).join("")}</span>`}
+function shiftLine(sh){const ks=Object.keys(sh);if(!ks.length)return"ingen endring";return`<span class="sh2">${ks.map(k=>`<i class="${sh[k]>0?"p":"m"}">${sg(sh[k],0)} ${esc(lab(k))}</i>`).join("")}</span>`}
+function attrTable(a,B,V){const A=D.arch[a],rows=[],sp=V.spec?(A.specs.find(s=>s[0]===V.spec)||[])[2]||{}:{};
+for(const k in A.attrs){const[s0,cap,t]=A.attrs[k],v=V.alloc[k],sh=B.shift[k]||0,ap=apTo(t,s0,v),val=V.val[k]||[0,0];
+rows.push({k,s0,cap,t,v,m:Math.max(1,Math.min(99,v+sh)),sh,ap,up:val[0],dn:val[1]})}
+const bought=rows.filter(r=>r.v>r.s0).sort((x,y)=>y.ap-x.ap),rest=rows.filter(r=>r.v<=r.s0).sort((x,y)=>y.up-x.up);
+const tr=r=>`<tr><td><span class="tier t${r.t}" title="${TIER[r.t]}"></span>${esc(lab(r.k))}</td><td class="mu s0">${r.s0}</td><td>${r.v}${r.v>=r.cap?'<span class="tg">tak</span>':sp[r.k]&&r.v<=sp[r.k]?'<span class="tg">krav</span>':""}</td><td class="mu">${r.sh?r.m:"="}</td><td class="mu">${r.ap||""}</td><td>${r.dn?sg(-r.dn,2):"–"}</td></tr>`;
+const head=`<thead><tr><th>Attributt</th><th class="s0">Start</th><th>Sett til</th><th>I kamp</th><th>AP</th><th>−5</th></tr></thead>`;
+const tr2=r=>`<tr><td><span class="tier t${r.t}"></span>${esc(lab(r.k))}</td><td class="mu">${r.s0}</td><td class="mu">${r.cap}</td><td>${r.up?sg(r.up,2):"0"}</td></tr>`;
+return`<div class="tw2"><table class="t">${head}<tbody>${bought.map(tr).join("")}</tbody></table></div>
+<div class="tierkey">${TIER.map((n,i)=>`<span><span class="tier t${i}"></span>${n}</span>`).join("")}<span>−5 = IGR du mister med 5 poeng mindre</span></div>
+${rest.length?`<details style="margin-top:10px"><summary>Ikke verdt AP (${rest.length})</summary><div class="tw2"><table class="t"><thead><tr><th>Attributt</th><th>Start</th><th>Tak</th><th>+5 gir</th></tr></thead><tbody>${rest.map(tr2).join("")}</tbody></table></div></details>`:""}`}
+function pathList(V){// the purchase order in level steps: what to have bought by each level
+const M=[10,20,30,40,55,70],ph=[];let cum=0,k0=0;
+const steps=[];for(const [k,to,ap,sp] of V.path){const l=steps[steps.length-1];
+if(sp&&l&&l.sp===sp){l.req.push(`${lab(k)} ${to}`);l.ap+=ap}else steps.push(sp?{k:"spec:"+sp,sp,req:[`${lab(k)} ${to}`],ap}:{k,to,ap})}
+for(const st of steps){cum+=st.ap;const lv=lvlOf(cum);while(k0<M.length-1&&lv>M[k0])k0++;
+let p=ph[ph.length-1];if(!p||p.to!==M[k0])ph.push(p={from:ph.length?ph[ph.length-1].to+1:1,to:M[k0],it:new Map(),sp:null,ap:0});
+const o=p.it.get(st.k)||{to:st.to,ap:0,sp:st.sp,req:st.req};o.to=st.to;o.ap+=st.ap;p.it.set(st.k,o);p.ap+=st.ap;if(st.sp)p.sp=st.sp}
+const txt=(k,o)=>o.sp?`${o.sp} (${o.req.join(", ")})`:k==="skill_moves"||k==="weak_foot"?`${lab(k)} ${o.to}★`:`${lab(k)} ${o.to}`;
+return`<ol class="path">${ph.map(p=>`<li><span><b>Nivå ${p.from}–${p.to}</b><br>${[...p.it].sort((x,y)=>(y[1].sp?1e9:y[1].ap)-(x[1].sp?1e9:x[1].ap)).map(([k,o])=>o.sp?`<span class="spx">${esc(txt(k,o))}</span>`:esc(txt(k,o))).join(" · ")}</span><span class="c">${p.ap} AP</span></li>`).join("")}</ol>`}
+function heightTable(a,B){const best=Math.max(...B.heights.map(h=>h[3])),pm=D.pros.median_cm[a],pin=pm?Math.round(pm/2.54):null;
+return`<div class="tw2"><table class="t"><thead><tr><th>Høyde</th><th>cm</th><th>Vekt</th><th>IGR</th><th></th></tr></thead><tbody>${B.heights.map(([i,cm,lbs,v,o])=>
+`<tr class="${i===B.in?"best":""}"><td>${ft(i)}${i===pin?'<span class="tg">proffene</span>':""}</td><td class="mu">${Math.round(cm)}</td><td class="mu">${i===B.in?B.lbs:lbs} lbs</td><td>${o?"":"~"}${fmt(v,2)}</td><td class="mu">${v>=best-1e-9?"":sg(v-best,2)}</td></tr>`).join("")}</tbody></table></div>${B.heights.some(h=>!h[4])?'<p class="foot2" style="margin-top:6px">~ = regnet med samme poengfordeling, ikke optimalisert for den høyden.</p>':""}`}
+function weightList(B){const best=Math.max(...B.wbands.map(w=>w[2]));
+return`<div class="tw2"><table class="t"><thead><tr><th>Vekt ved ${ft(B.in)}</th><th>kg</th><th>IGR</th><th></th></tr></thead><tbody>${B.wbands.map(([lo,hi,v])=>
+`<tr class="${v>=best-1e-9?"best":""}"><td>${lo===hi?lo:lo+"–"+hi} lbs</td><td class="mu">${Math.round(lo*LB)}${hi>lo?"–"+Math.round(hi*LB):""}</td><td>${fmt(v,2)}</td><td class="mu">${v>=best-1e-9?"":sg(v-best,2)}</td></tr>`).join("")}</tbody></table></div>`}
+function specTable(a,B){const A=D.arch[a],best=Math.max(...B.specs.filter(s=>s[2]!=null).map(s=>s[2]));
+return`<div class="tw2"><table class="t"><thead><tr><th>Spesialisering</th><th>Krav</th><th>IGR</th><th></th></tr></thead><tbody>${B.specs.map(([n,ps,v])=>{const s=A.specs.find(x=>x[0]===n);
+const req=s?Object.entries(s[2]).map(([k,x])=>`${lab(k)} ${x}`).join(", ")+(s[3]?" *":""):"";
+return`<tr class="${v!=null&&v>=best-1e-9?"best":""}"><td>${esc(n)}${ps?`<span class="tg">${esc(ps)}+</span>`:""}</td><td class="mu" style="white-space:normal;text-align:left;font:500 13px var(--text)">${esc(req)}</td><td>${v==null?"–":fmt(v,2)}</td><td class="mu">${v==null||v>=best-1e-9?"":sg(v-best,2)}</td></tr>`}).join("")}</tbody></table></div>
+${A.specs.some(s=>s[3])?'<p class="foot2" style="margin-top:6px">* Kravet er ikke bekreftet av EA etter 22.10.</p>':""}`}
+function psTable(V){const chosen=new Set(V.reg);
+return`<div class="tw2"><table class="t"><thead><tr><th>Vanlig PlayStyle</th><th>IGR</th></tr></thead><tbody>${V.alts.map(([n,v])=>`<tr class="${chosen.has(n)?"best":""}"><td>${esc(n)}${chosen.has(n)?'<span class="tg">valgt</span>':""}</td><td>${sg(v,2)}</td></tr>`).join("")}</tbody></table></div>`}
+function build(){const a=cur(),B=D.builds[S.g+"|"+a],A=D.arch[a];
+const lvs=Object.keys(B.lvs||{});const lv=lvs.includes(S.lv)?S.lv:"70";const V=lv==="70"?B:Object.assign({},B,B.lvs[lv]);
+const p=V.parts||{};
+const lvlBtns=lvs.length?`<div class="lvl" role="group" aria-label="Nivå">${["40","55","70"].map(l=>`<button type="button" data-l="${l}" aria-pressed="${l===lv}">Nivå ${l}</button>`).join("")}</div>`:`<div class="lvl"><span>Nivå 70</span></div>`;
+const specTxt=V.spec?`<b>${esc(V.spec)}</b><span>${esc((A.specs.find(s=>s[0]===V.spec)||[])[1]||"")}+ i stedet for ${esc(V.drop)}+</span>`:`<b>Ingen</b><span>beholder begge signaturene</span>`;
+$("build").innerHTML=`<div class="bh"><h2>${esc(A.name)} <span>${esc(D.group_no[S.g])}</span></h2>${lvlBtns}</div>
+<div class="stats">
+<div class="stat"><small>IGR</small><b class="big">${fmt(V.igr)}</b></div>
+<div class="stat"><small>Høyde</small><b>${ft(B.in)}</b><span>${Math.round(B.cm)} cm</span></div>
+<div class="stat"><small>Vekt</small><b>${B.lbs} lbs</b><span>${B.lbs_lo<B.lbs_hi?`${B.lbs_lo}–${B.lbs_hi} lbs gir det samme`:`${Math.round(B.kg)} kg`}</span></div>
+<div class="stat"><small>AcceleRATE</small><b>${esc(V.acc||"–")}</b><span>${esc(B.label||"")}</span></div>
+<div class="stat"><small>Spesialisering</small>${specTxt}</div>
+</div>
+<p class="line"><b>Høyde og vekt i kamp</b>${shiftLine(B.shift)}</p>
+<p class="line"><b>PlayStyles</b>${chips(V)}</p>
+<p class="line"><b>Svakfot og skill</b><span class="n">Svakfot ${V.wf}★ · Skill moves ${V.sm}★</span></p>
+${S.g==="GK"?"":`<p class="line"><b>Delene</b><span class="n">Følelse ${fmt(p.feel)} · Fart ${fmt(p.pace)} · Vanskelig å stoppe ${fmt(p.stp)} · Kropp ${sg(p.body||0)}</span></p>`}
+<p class="line"><b>AP</b><span class="n">${V.spent} av ${D.ap[lv]} brukt${V.left?` · ${V.left} igjen`:""}${share(a)?` · ${share(a)}`:""}</span></p>
+<div class="two"><div><div class="blk"><h3>Attributter</h3>${attrTable(a,B,V)}</div>
+<div class="blk"><h3>Rekkefølge, nivå for nivå</h3>${pathList(V)}</div></div>
+<div><div class="blk"><h3>Høyde (beste vekt for hver)</h3>${heightTable(a,B)}</div>
+<div class="blk"><h3>Vekt</h3>${weightList(B)}</div>
+<div class="blk"><h3>Spesialisering</h3>${specTable(a,B)}</div>
+<div class="blk"><h3>PlayStyle-plassene</h3>${psTable(V)}</div></div></div>`;
+$("build").querySelectorAll(".lvl button").forEach(b=>b.onclick=()=>{S.lv=b.dataset.l;save();build()})}
+function draw(){posbar();archList();build()}
+draw();
+</script>
+<script>(function(){const t=document.getElementById("th");if(!t)return;const cur=()=>document.documentElement.getAttribute("data-theme")==="light";const lab=()=>t.textContent=cur()?"Mørk":"Lys";
+t.onclick=()=>{if(cur())document.documentElement.removeAttribute("data-theme");else document.documentElement.setAttribute("data-theme","light");try{localStorage.setItem("fcth",cur()?"light":"dark")}catch(e){}lab()};lab()})()</script>
+</body></html>

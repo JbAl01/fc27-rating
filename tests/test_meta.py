@@ -105,7 +105,7 @@ class MetaPageTests(unittest.TestCase):
         from fcrating.cli import main
         root = Path(__file__).resolve().parent.parent
         with tempfile.TemporaryDirectory() as d:
-            main(["rate", str(root / "data" / "eksempel_spillere.json"), "--out", d, "--top", "1", "--uten-evolab"])
+            main(["rate", str(root / "data" / "eksempel_spillere.json"), "--out", d, "--top", "1", "--uten-evolab", "--uten-clubs"])
             page = (Path(d) / "rapport.html").read_text(encoding="utf-8")
             self.assertIn('data-k="meta"', page)
             self.assertIn('"meta":{"since"', page)

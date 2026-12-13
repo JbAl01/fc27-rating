@@ -8,6 +8,7 @@
   kalibrer     Fit the Løps-AI weights to runs you have counted yourself
   kombo        Rank cards by a combination of profile categories (e.g. følelse + løp + dribling)
   evolab       How good each card can become through evolutions (live evo plan + simulated futures)
+  clubs        The best Pro Clubs build per position (archetype, height, weight, attributes, PlayStyles)
   evo-import   Add an evolution from text copied from FUTBIN / FUT.GG
   test-par     Save a blind A-vs-B test (which card played better)
   evaluer      How well the model agrees with your blind tests
@@ -277,6 +278,40 @@ def _write_matchup(players, results, cfg, out_dir, summary=None, lab=None):
         return None
 
 
+def _write_clubs(cfg, out_dir):
+    """output/clubs.html: the best Pro Clubs build per position (the result is reused while the model is unchanged)."""
+    from . import clubs
+    try:
+        return clubs.write(cfg, out_dir, cache=Path(__file__).resolve().parent.parent / "data" / "cache" / "clubs.json")
+    except Exception as exc:   # the other pages must still be written
+        print(f"Clubs ble ikke laget: {exc}")
+        return None
+
+
+def cmd_clubs(args) -> int:
+    """Best Pro Clubs build per position, printed (and output/clubs.html written)."""
+    from . import clubs
+    cfg = load_config()
+    groups = [args.posisjon.upper()] if args.posisjon else None
+    if groups and groups[0] not in clubs.GROUPS:
+        print(f"Ukjent posisjon {args.posisjon}. Bruk {', '.join(clubs.GROUPS)}.")
+        return 2
+    data = clubs.build(cfg, groups=groups)
+    for g in groups or clubs.GROUPS:
+        print(f"\n{clubs.GROUP_NO[g]}")
+        for akey, igr, full in data["groups"][g]:
+            b = data["builds"][f"{g}|{akey}"]
+            a = data["arch"][akey]
+            print(f"  {a['name']:15s} {igr:6.1f}  {clubs.ft_in(b['in'])} ({b['cm']:.0f} cm)  {b['lbs']} lbs ({b['kg']:.0f} kg)  "
+                  f"{b['acc'] or '':10s} {b['spec'] or 'ingen spesialisering'}{'' if full else '  (ikke laget for posisjonen)'}")
+    if not groups:
+        out = Path(args.out) / "clubs.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(clubs.render(data), encoding="utf-8")
+        print(f"\nSiden: {out}")
+    return 0
+
+
 def cmd_rate(args) -> int:
     from .model import rank_by_position
     cfg = load_config()
@@ -303,6 +338,8 @@ def cmd_rate(args) -> int:
         players, results, evos, cfg, args.out, ignore_used=getattr(args, "ignorer_brukte", False))
     if not lab_paths:
         _write_matchup(players, results, cfg, args.out)
+    if not getattr(args, "uten_clubs", False):
+        _write_clubs(cfg, args.out)
     paths = write_outputs(results, evos, args.out, evolab=bool(lab_paths), meta_info=meta_info)  # write first, so output is saved even if printing fails
     print_tables(results, group, args.top if group else min(args.top, 10))
     print(f"\nSkrev {len(results)} spillere til {paths['html']}, {paths['csv']} og {paths['json']}")
@@ -1233,11 +1270,17 @@ def build_parser() -> argparse.ArgumentParser:
     r.add_argument("--top", type=int, default=50)
     r.add_argument("--out", default=str(ROOT / "output"))
     r.add_argument("--uten-evolab", action="store_true", help="hopp over Evo Lab (raskere)")
+    r.add_argument("--uten-clubs", action="store_true", help="hopp over Clubs-siden (raskere)")
     r.add_argument("--lagre-meta-start", action="store_true",
                    help="lagre startnivået for Meta hvis det mangler (gjøres av GitHub-jobben første gang)")
     r.add_argument("--ignorer-brukte", action="store_true",
                    help="regn som om ingen evoer er brukt opp (for siden du deler; hver venn huker av sine egne)")
     r.set_defaults(func=cmd_rate)
+
+    cl = sub.add_parser("clubs", help="beste Pro Clubs-bygg per posisjon (arketype, høyde, vekt, attributter)")
+    cl.add_argument("--posisjon", help="ST, W, CAM, CM, CDM, FB, CB eller GK (ellers alle, og siden skrives)")
+    cl.add_argument("--out", default=str(ROOT / "output"))
+    cl.set_defaults(func=cmd_clubs)
 
     el = sub.add_parser("evolab", help="hvor gode kortene kan bli med evoer")
     el.add_argument("files", nargs="+")

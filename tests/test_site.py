@@ -17,7 +17,7 @@ class SiteTests(unittest.TestCase):
         cls.tmp = tempfile.TemporaryDirectory()
         cls.out = Path(cls.tmp.name) / "output"
         cls.dest = Path(cls.tmp.name) / "site"
-        main(["rate", SAMPLE, "--out", str(cls.out), "--top", "1", "--ignorer-brukte"])
+        main(["rate", SAMPLE, "--out", str(cls.out), "--top", "1", "--ignorer-brukte", "--uten-clubs"])
         cfg = {"eier": "Testperson", "kontakt": "venn@example.com", "innlogging": "cloudflare-access",
                "cloudflare_prosjekt": "test"}
         cls.res = site.publish(cls.out, cls.dest, cfg)

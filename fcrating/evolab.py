@@ -603,6 +603,7 @@ class FastRater:
         from .schema import norm_work_rate
         w, ps_cfg = cfg["weights"], cfg["playstyles"]
         self.p, self.g = p, group
+        self.exact = False   # True: igr() unrounded (Clubs compares single attribute points, worth a few hundredths)
         bl = w["blend"][group]
         self.b_skill, self.b_feel, self.b_pace, self.b_run = bl["skill"], bl["feel"], bl["pace"], bl.get("run") or 0.0
         self.b_stop = bl.get("stop") or 0.0
@@ -849,7 +850,7 @@ class FastRater:
         if detail:
             out["igr"] = round(igr, 1)
             return out
-        return round(igr, 1)
+        return igr if self.exact else round(igr, 1)
 
 
 class Evaluator:

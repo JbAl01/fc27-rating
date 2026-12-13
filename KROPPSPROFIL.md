@@ -172,6 +172,13 @@ FK Accuracy          0.0   0.0   0.0   0.0   0.0   0.0   0.0
 - «Følelse med ball» (visning, eiertester, Matchup) = følelse + kropp + Rapid/Technical/Press Proven + svakfot (weights.json `feel_ball`). IGR har PlayStyles og svakfot i egne ledd, så ingenting telles to ganger.
 - Eiertestene: begge enige på følelse med ball (Tsitaishvili 88,2 mot Antony 88,0; Little 95,6 mot Kanu 82,9).
 
+## Lagt til 13.12 (Clubs, eier: «beste build per posisjon, ALT rated»)
+- **Ny fane Clubs** (`fcrating/clubs.py`, data i `config/clubs.json`): beste arketype, høyde, vekt, attributter, PlayStyles og spesialisering per posisjon, med IGR. Ingen ny poenglogikk: samme modell, med det en menneskestyrt Pro ikke bruker tatt ut (løps-AI, Att. Position, roller).
+- **Kropp i Clubs**: høyde og vekt flytter seks attributter i trinn (4 cm / 8 kg fra arketypens standardkropp), bekreftet mot eierens Maestro-skjermbilde. Kroppstypen (Lean/Average/Stocky, Short/Medium/Tall) regnes fra høyde og BMI og teller halvt (`estimated_factor`), fordi ingen vet om spillet sorterer en laget Pro i EAs kroppstyper. Uten halveringen valgte søket Lean-kropp nesten uansett, med 1–3 poeng.
+- **Hva søket velger** (nivå 70, med de lærte kroppstilleggene): lav og lett for angripere og midtbane (Spark/Magician 5'5", Maestro 5'7", Finisher 5'10"), Progressor 6'1" som midtstopper, keepere 6'6". Vekten blir nesten alltid den letteste som gir to trinn lettere, som topp 100-klubbene (pro11: «most built» er minstevekten for alle arketypene).
+- **Uenig med proffene** (topp 100, pro11 8.10): spiss: modellen har Spark og Magician over Finisher (1,2 IGR), proffene bruker Finisher (56 % av angriperne). Midtstopper: modellen har Progressor over Boss (1,5) og 6'1", proffene bruker Boss (49 % av forsvarerne) på 6'5". Mulige grunner: signatur-perks er ikke med (ingen tall), og høyde over «Tall» gir ikke mer rekkevidde i IGR (bare i Matchup). Ikke justert uten eierens dom.
+- **Stamina** er beholdt som i modellen: i Clubs gjelder kortsiktig utmattelse, men ikke langsiktig (fifauteam), så verken mer eller mindre er begrunnet.
+
 ## Neste steg
 1. Etter 1–2 kjøringer: sjekk i loggen at «Kroppstype kjent for X av Y kort» stiger, og at `hent-kropp` i dypsøket ikke feiler (`kropp.log`).
 2. Sjekk kjente kort på siden: Mbappé og Messi (unik), Yamal (Lean Medium), Ekitiké og Barcola (Lean Tall), Haaland (unik og tung), en Stocky Tall-kant og et par bronse- eller sølv-evokort med Lean-kropp.

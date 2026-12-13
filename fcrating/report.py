@@ -358,7 +358,7 @@ def render_html(results: List[dict], evos: Dict[str, dict], cfg: Optional[dict] 
                     "groups": {group_label(g): [v["now"], v["start"], v["drift"]] for g, v in (mi.get("groups") or {}).items()}}
     meta["pg"] = {p: g for p, g in POSITION_GROUPS.items()}
     stamp = html.escape(datetime.now().strftime("%d.%m.%Y kl. %H:%M"))
-    link = ('<a href="evolab.html">Evolab</a>' if evolab else "") + '<a href="matchup.html">Matchup</a>'
+    link = ('<a href="evolab.html">Evolab</a>' if evolab else "") + '<a href="matchup.html">Matchup</a><a href="clubs.html">Clubs</a>'
     return (_HTML.replace("__CSS__", PAGE_CSS).replace("__DATA__", dump(data)).replace("__STAMP__", stamp)
             .replace("__META__", dump(meta)).replace("__EVOLAB__", link))
 

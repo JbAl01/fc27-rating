@@ -1,0 +1,1173 @@
+{
+ "_info": "FC 27 Clubs (The Grounds): arketyper, AP-priser og høyde/vekt. EA publiserer ikke tabellene. Start og tak per attributt er lest av pro11.net sine arketypesider (snittene stemmer med deres kategorisnitt), pristrinnene er Pro Clubs HQ sine etter EAs endring 22.10 (stemmer med EAs liste over hva som ble dyrere og billigere). Kontroll: prisene gir nøyaktig de publiserte AP-summene for spesialiseringene (Finisher+ 308, Boss+ 316, Recycler+ 412, Progressor+ 401, Marauder+ 353, Shot Stopper+ 455, Sweeper Keeper+ 380) og for enkeltattributter (Spark Acceleration 75-99 = 467). Pristrinn: 0 billigst, 1 billig, 2 dyr, 3 dyrest.",
+ "_kilder": {
+  "ea_22_10": "https://www.ea.com/games/ea-sports-fc/news/fc-27-the-grounds-developer-archetypes-update",
+  "pro11_arketyper": "https://www.pro11.net/archetypes/",
+  "pro11_hoyde_vekt": "https://www.pro11.net/best-height-and-weight-pro-clubs/",
+  "pro11_spesialiseringer": "https://www.pro11.net/pro-clubs-specializations/",
+  "pro11_topp100": "https://www.pro11.net/pro-clubs-meta/",
+  "pchq_priser": "https://proclubshq.com/blog/pro-clubs-attribute-upgrade-costs/",
+  "pchq_accelerate": "https://proclubshq.com/blog/pro-clubs-accelerate-explosive-lengthy-controlled/",
+  "aoeah_ap_per_niva": "https://www.aoeah.com/news/4913--fc-27-pro-clubs-attribute-points-per-level--how-to-reach-max-level",
+  "lest": "13.12.2026"
+ },
+ "cost_bands": {
+  "_info": "AP for hvert poeng når attributtet heves TIL verdien (til og med upto), per pristrinn 0-3.",
+  "upto": [60, 63, 66, 69, 74, 79, 84, 89, 92, 94, 95, 96, 97, 98, 99],
+  "tiers": [
+   [1, 1, 1, 1, 2, 3, 3, 6, 8, 10, 15, 20, 25, 30, 35],
+   [1, 1, 2, 2, 3, 4, 5, 8, 11, 15, 20, 25, 30, 35, 40],
+   [1, 2, 3, 3, 4, 6, 7, 11, 15, 20, 25, 30, 35, 40, 45],
+   [2, 3, 4, 5, 6, 8, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+  ]
+ },
+ "ap_by_level": [100, 109, 118, 127, 146, 156, 166, 176, 186, 224, 237, 250, 263, 276, 301, 314, 327, 340, 353, 397, 416, 435, 454, 473, 511, 536, 561, 586, 611, 674, 699, 724, 749, 774, 812, 837, 862, 887, 912, 962, 987, 1012, 1037, 1062, 1106, 1131, 1156, 1181, 1206, 1269, 1294, 1319, 1344, 1369, 1419, 1444, 1469, 1494, 1519, 1569, 1594, 1619, 1644, 1669, 1719, 1744, 1769, 1794, 1819, 1869],
+ "level_cap": 70,
+ "levels": [40, 55, 70],
+ "_stars_info": "skill_moves/weak_foot: [start, maks, [AP for hver stjerne videre]]. Summene er publisert per arketype; fordelingen på hver stjerne er utledet (samme trapp gar igjen på tvers av arketypene).",
+ "body": {
+  "_info": "Høyde og vekt flytter seks attributter, målt fra arketypens standardkropp (pro11/Pro Clubs HQ, målt i spillet). Høyde: ett trinn per påbegynte 4 cm, maks 4. Vekt: ett trinn per påbegynte 8 kg, maks 2. Bekreftet mot skjermbildet fra eieren: Maestro 5'7\" / 176 lbs = Acc +1, Agi +1, Bal +3, Jump -1, Sprint -3, Str -1. Med fot og tommer er høyden hele tommer, lagret som hele cm rundet ned (6'0\" = 182 cm, 6'1\" = 185 cm).",
+  "height_step_cm": 4,
+  "height_max_steps": 4,
+  "weight_step_kg": 8,
+  "weight_max_steps": 2,
+  "outfield": {
+   "acceleration": [-1, -1],
+   "agility": [-1, -1],
+   "balance": [-1, 1],
+   "jumping": [1, 1],
+   "sprint_speed": [1, -1],
+   "strength": [1, 1]
+  },
+  "gk": {
+   "gk_diving": [1, -1],
+   "gk_reflexes": [1, -1],
+   "sprint_speed": [1, -1],
+   "strength": [1, 1],
+   "gk_handling": [-1, 1],
+   "acceleration": [-1, -1]
+  },
+  "_effect_info": "[per høydetrinn (høyere), per vekttrinn (tyngre)]"
+ },
+ "playstyle_slots": {
+  "_info": "Vanlige PlayStyle-plasser: nr. 1 på nivå 5, 2 på 15, 3 på 40, 4 på 55 (Pro Clubs HQ). Signaturene blir PlayStyle+ på nivå 20 og 55. En aktiv spesialisering bytter ut en signatur med sin PlayStyle+.",
+  "slots_from_level": [5, 15, 40, 55],
+  "signature_plus_levels": [20, 55]
+ },
+ "groups": {
+  "ST": ["finisher", "target"],
+  "W": ["spark", "magician"],
+  "CAM": ["maestro", "creator"],
+  "CM": ["maestro", "creator"],
+  "CDM": ["recycler", "disruptor", "maestro"],
+  "FB": ["marauder", "boss"],
+  "CB": ["boss", "progressor"],
+  "GK": ["shot_stopper", "sweeper_keeper"],
+  "_info": "Arketypene som er laget for posisjonen. Alle utespiller-arketyper rates i alle utespillerposisjoner."
+ },
+ "pros": {
+  "_info": "Hva topp 100-klubbene bruker (pro11, 8.10.2026, 1059 spillere): andel per lagdel og median høyde.",
+  "share": {
+   "FWD": {
+    "finisher": 56,
+    "magician": 16,
+    "spark": 14,
+    "target": 8
+   },
+   "MID": {
+    "maestro": 28,
+    "creator": 16,
+    "recycler": 13,
+    "disruptor": 9
+   },
+   "DEF": {
+    "boss": 49,
+    "marauder": 20,
+    "progressor": 18,
+    "recycler": 6
+   }
+  },
+  "median_cm": {
+   "finisher": 173,
+   "boss": 196,
+   "maestro": 172,
+   "marauder": 181,
+   "creator": 171,
+   "recycler": 182,
+   "progressor": 189,
+   "magician": 171,
+   "spark": 173,
+   "disruptor": 178,
+   "target": 194,
+   "shot_stopper": 197,
+   "sweeper_keeper": 197
+  }
+ },
+ "archetypes": {
+  "finisher": {
+   "name": "Finisher",
+   "group": "FWD",
+   "positions": ["ST"],
+   "inspired_by": "Alex Morgan",
+   "attrs": {
+    "acceleration": [75, 95, 3],
+    "sprint_speed": [70, 95, 3],
+    "positioning": [80, 99, 1],
+    "finishing": [75, 99, 2],
+    "shot_power": [75, 99, 2],
+    "long_shots": [60, 96, 2],
+    "volleys": [75, 99, 0],
+    "penalties": [75, 99, 1],
+    "vision": [65, 92, 2],
+    "crossing": [55, 92, 2],
+    "fk_accuracy": [65, 99, 1],
+    "short_passing": [70, 92, 3],
+    "long_passing": [50, 92, 2],
+    "curve": [70, 96, 1],
+    "agility": [72, 99, 3],
+    "balance": [75, 96, 2],
+    "reactions": [75, 99, 0],
+    "ball_control": [75, 96, 2],
+    "dribbling": [70, 96, 3],
+    "composure": [75, 99, 1],
+    "interceptions": [60, 85, 3],
+    "heading_accuracy": [75, 96, 2],
+    "def_awareness": [55, 85, 2],
+    "standing_tackle": [50, 75, 3],
+    "sliding_tackle": [40, 75, 2],
+    "jumping": [65, 92, 1],
+    "stamina": [65, 92, 1],
+    "strength": [70, 92, 2],
+    "aggression": [65, 96, 1]
+   },
+   "skill_moves": [
+    3,
+    5,
+    [15, 25]
+   ],
+   "weak_foot": [
+    3,
+    5,
+    [35, 50]
+   ],
+   "body": [177, 80, 164, 190, 70, 90],
+   "signature": ["Low Driven Shot", "First Touch"],
+   "specializations": [
+    {
+     "name": "Finisher+",
+     "ps": "Chip Shot",
+     "req": {
+      "composure": 92,
+      "reactions": 90,
+      "ball_control": 90
+     },
+     "ap": 308
+    },
+    {
+     "name": "Hunter",
+     "ps": "Gamechanger",
+     "req": {
+      "curve": 92,
+      "finishing": 90,
+      "balance": 90
+     },
+     "ap": 388,
+     "note": "krav rapportert, ikke bekreftet av EA"
+    },
+    {
+     "name": "Presser",
+     "ps": "Relentless",
+     "req": {
+      "stamina": 92,
+      "agility": 90,
+      "aggression": 90
+     },
+     "ap": 457
+    }
+   ]
+  },
+  "magician": {
+   "name": "Magician",
+   "group": "FWD",
+   "positions": ["LW", "RW", "LM", "RM"],
+   "inspired_by": "Ronaldinho",
+   "attrs": {
+    "acceleration": [75, 95, 2],
+    "sprint_speed": [70, 95, 3],
+    "positioning": [80, 96, 1],
+    "finishing": [75, 99, 3],
+    "shot_power": [70, 92, 2],
+    "long_shots": [65, 96, 2],
+    "volleys": [72, 96, 1],
+    "penalties": [75, 99, 1],
+    "vision": [75, 96, 2],
+    "crossing": [65, 92, 2],
+    "fk_accuracy": [65, 99, 1],
+    "short_passing": [75, 96, 2],
+    "long_passing": [50, 92, 2],
+    "curve": [75, 99, 0],
+    "agility": [72, 99, 3],
+    "balance": [75, 99, 2],
+    "reactions": [75, 99, 1],
+    "ball_control": [75, 96, 1],
+    "dribbling": [75, 96, 3],
+    "composure": [72, 96, 2],
+    "interceptions": [50, 82, 3],
+    "heading_accuracy": [65, 85, 2],
+    "def_awareness": [45, 82, 2],
+    "standing_tackle": [40, 75, 3],
+    "sliding_tackle": [40, 75, 2],
+    "jumping": [60, 85, 1],
+    "stamina": [65, 92, 1],
+    "strength": [65, 90, 2],
+    "aggression": [55, 92, 1]
+   },
+   "skill_moves": [
+    3,
+    5,
+    [20, 35]
+   ],
+   "weak_foot": [
+    3,
+    5,
+    [25, 40]
+   ],
+   "body": [175, 70, 162, 188, 60, 80],
+   "signature": ["Technical", "Finesse Shot"],
+   "specializations": [
+    {
+     "name": "Invader",
+     "ps": "Incisive Pass",
+     "req": {
+      "long_passing": 92,
+      "vision": 90
+     },
+     "ap": 348,
+     "note": "tredje krav ikke kjent etter 22.10"
+    },
+    {
+     "name": "Magician+",
+     "ps": "First Touch",
+     "req": {
+      "ball_control": 92,
+      "acceleration": 90,
+      "composure": 90
+     },
+     "ap": 386
+    },
+    {
+     "name": "Hotshot",
+     "ps": "Power Shot",
+     "req": {
+      "shot_power": 92,
+      "finishing": 90,
+      "long_shots": 90
+     },
+     "ap": 525
+    }
+   ]
+  },
+  "spark": {
+   "name": "Spark",
+   "group": "FWD",
+   "positions": ["LW", "RW", "LM", "RM"],
+   "inspired_by": "Luís Figo",
+   "attrs": {
+    "acceleration": [75, 99, 3],
+    "sprint_speed": [75, 95, 2],
+    "positioning": [80, 96, 1],
+    "finishing": [65, 96, 3],
+    "shot_power": [65, 92, 2],
+    "long_shots": [65, 92, 2],
+    "volleys": [72, 96, 1],
+    "penalties": [75, 99, 1],
+    "vision": [75, 96, 1],
+    "crossing": [75, 99, 2],
+    "fk_accuracy": [65, 99, 1],
+    "short_passing": [75, 96, 3],
+    "long_passing": [65, 92, 2],
+    "curve": [75, 96, 1],
+    "agility": [75, 99, 2],
+    "balance": [75, 96, 2],
+    "reactions": [75, 99, 1],
+    "ball_control": [75, 96, 2],
+    "dribbling": [75, 99, 2],
+    "composure": [72, 96, 2],
+    "interceptions": [55, 85, 3],
+    "heading_accuracy": [50, 85, 2],
+    "def_awareness": [50, 85, 2],
+    "standing_tackle": [55, 80, 3],
+    "sliding_tackle": [45, 75, 2],
+    "jumping": [55, 85, 1],
+    "stamina": [65, 92, 1],
+    "strength": [65, 90, 2],
+    "aggression": [50, 92, 1]
+   },
+   "skill_moves": [
+    3,
+    5,
+    [15, 25]
+   ],
+   "weak_foot": [
+    3,
+    5,
+    [25, 40]
+   ],
+   "body": [175, 70, 162, 188, 60, 80],
+   "signature": ["Trickster", "Rapid"],
+   "specializations": [
+    {
+     "name": "Joker",
+     "ps": "Whipped Pass",
+     "req": {
+      "crossing": 92,
+      "long_passing": 90
+     },
+     "ap": 326,
+     "note": "tredje krav ikke kjent etter 22.10"
+    },
+    {
+     "name": "Spark+",
+     "ps": "Quick Step",
+     "req": {
+      "agility": 92,
+      "acceleration": 90,
+      "sprint_speed": 90
+     },
+     "ap": 465
+    },
+    {
+     "name": "Ace",
+     "ps": "Chip Shot",
+     "req": {
+      "finishing": 92,
+      "reactions": 90,
+      "ball_control": 90
+     },
+     "ap": 495
+    }
+   ]
+  },
+  "target": {
+   "name": "Target",
+   "group": "FWD",
+   "positions": ["ST"],
+   "inspired_by": "Zlatan Ibrahimović",
+   "attrs": {
+    "acceleration": [70, 90, 3],
+    "sprint_speed": [65, 92, 3],
+    "positioning": [80, 96, 1],
+    "finishing": [72, 96, 3],
+    "shot_power": [75, 99, 2],
+    "long_shots": [65, 96, 2],
+    "volleys": [72, 96, 1],
+    "penalties": [75, 99, 1],
+    "vision": [65, 92, 2],
+    "crossing": [50, 90, 2],
+    "fk_accuracy": [65, 99, 1],
+    "short_passing": [75, 96, 3],
+    "long_passing": [50, 92, 2],
+    "curve": [55, 90, 1],
+    "agility": [70, 92, 3],
+    "balance": [75, 92, 1],
+    "reactions": [75, 99, 1],
+    "ball_control": [70, 92, 2],
+    "dribbling": [70, 92, 3],
+    "composure": [72, 96, 2],
+    "interceptions": [50, 82, 3],
+    "heading_accuracy": [75, 99, 1],
+    "def_awareness": [50, 82, 2],
+    "standing_tackle": [45, 75, 3],
+    "sliding_tackle": [40, 75, 2],
+    "jumping": [75, 96, 0],
+    "stamina": [60, 92, 1],
+    "strength": [75, 99, 1],
+    "aggression": [65, 92, 1]
+   },
+   "skill_moves": [
+    2,
+    5,
+    [10, 20, 35]
+   ],
+   "weak_foot": [
+    2,
+    5,
+    [20, 35, 50]
+   ],
+   "body": [186, 90, 177, 195, 80, 100],
+   "signature": ["Precision Header", "Enforcer"],
+   "specializations": [
+    {
+     "name": "Target+",
+     "ps": "Acrobatic",
+     "req": {
+      "jumping": 92,
+      "agility": 90,
+      "volleys": 90
+     },
+     "ap": 392
+    },
+    {
+     "name": "Runner",
+     "ps": "Enforcer",
+     "req": {
+      "sprint_speed": 92,
+      "strength": 90,
+      "aggression": 90
+     },
+     "ap": 485,
+     "note": "krav rapportert, ikke bekreftet av EA"
+    },
+    {
+     "name": "Roamer",
+     "ps": "Incisive Pass",
+     "req": {
+      "short_passing": 92,
+      "vision": 90,
+      "long_passing": 90
+     },
+     "ap": 573
+    }
+   ]
+  },
+  "creator": {
+   "name": "Creator",
+   "group": "MID",
+   "positions": ["CAM", "CM"],
+   "inspired_by": "Andrés Iniesta",
+   "attrs": {
+    "acceleration": [70, 92, 3],
+    "sprint_speed": [65, 92, 3],
+    "positioning": [80, 99, 1],
+    "finishing": [65, 96, 3],
+    "shot_power": [72, 96, 2],
+    "long_shots": [72, 99, 1],
+    "volleys": [72, 96, 1],
+    "penalties": [75, 99, 1],
+    "vision": [75, 99, 1],
+    "crossing": [75, 96, 2],
+    "fk_accuracy": [75, 99, 1],
+    "short_passing": [75, 96, 3],
+    "long_passing": [75, 96, 2],
+    "curve": [75, 99, 0],
+    "agility": [72, 99, 3],
+    "balance": [65, 96, 2],
+    "reactions": [75, 99, 1],
+    "ball_control": [75, 96, 2],
+    "dribbling": [75, 96, 2],
+    "composure": [72, 96, 2],
+    "interceptions": [55, 85, 3],
+    "heading_accuracy": [50, 85, 2],
+    "def_awareness": [50, 85, 2],
+    "standing_tackle": [65, 90, 3],
+    "sliding_tackle": [50, 90, 2],
+    "jumping": [60, 90, 1],
+    "stamina": [65, 92, 1],
+    "strength": [65, 92, 2],
+    "aggression": [55, 92, 1]
+   },
+   "skill_moves": [
+    2,
+    5,
+    [10, 20, 35]
+   ],
+   "weak_foot": [
+    3,
+    5,
+    [25, 40]
+   ],
+   "body": [175, 75, 162, 188, 65, 85],
+   "signature": ["Incisive Pass", "Inventive"],
+   "specializations": [
+    {
+     "name": "Creator+",
+     "ps": "Whipped Pass",
+     "req": {
+      "vision": 92,
+      "crossing": 90,
+      "long_passing": 90
+     },
+     "ap": 372
+    },
+    {
+     "name": "Architect",
+     "ps": "Dead Ball",
+     "req": {
+      "crossing": 92,
+      "shot_power": 90,
+      "fk_accuracy": 90
+     },
+     "ap": 394
+    },
+    {
+     "name": "Sniper",
+     "ps": "Power Shot",
+     "req": {
+      "shot_power": 92,
+      "finishing": 90,
+      "long_shots": 90
+     },
+     "ap": 509
+    }
+   ]
+  },
+  "maestro": {
+   "name": "Maestro",
+   "group": "MID",
+   "positions": ["CM", "CAM", "CDM"],
+   "inspired_by": "Toni Kroos",
+   "attrs": {
+    "acceleration": [70, 90, 3],
+    "sprint_speed": [65, 90, 3],
+    "positioning": [80, 96, 1],
+    "finishing": [65, 96, 3],
+    "shot_power": [70, 96, 2],
+    "long_shots": [70, 96, 2],
+    "volleys": [65, 96, 1],
+    "penalties": [70, 99, 1],
+    "vision": [75, 99, 2],
+    "crossing": [75, 92, 2],
+    "fk_accuracy": [75, 99, 1],
+    "short_passing": [75, 96, 3],
+    "long_passing": [75, 99, 1],
+    "curve": [70, 96, 1],
+    "agility": [75, 99, 2],
+    "balance": [70, 96, 2],
+    "reactions": [65, 99, 0],
+    "ball_control": [75, 99, 1],
+    "dribbling": [65, 96, 3],
+    "composure": [75, 99, 2],
+    "interceptions": [75, 92, 3],
+    "heading_accuracy": [50, 85, 2],
+    "def_awareness": [65, 90, 2],
+    "standing_tackle": [72, 90, 3],
+    "sliding_tackle": [50, 90, 2],
+    "jumping": [60, 90, 1],
+    "stamina": [65, 92, 1],
+    "strength": [65, 92, 2],
+    "aggression": [65, 92, 1]
+   },
+   "skill_moves": [
+    2,
+    5,
+    [10, 20, 35]
+   ],
+   "weak_foot": [
+    3,
+    5,
+    [25, 40]
+   ],
+   "body": [175, 75, 162, 188, 65, 85],
+   "signature": ["Pinged Pass", "Long Ball Pass"],
+   "specializations": [
+    {
+     "name": "Heartbeat",
+     "ps": "Relentless",
+     "req": {
+      "agility": 92,
+      "stamina": 90,
+      "aggression": 90
+     },
+     "ap": 397
+    },
+    {
+     "name": "Crasher",
+     "ps": "First Touch",
+     "req": {
+      "composure": 92,
+      "ball_control": 90,
+      "finishing": 90
+     },
+     "ap": 485
+    },
+    {
+     "name": "Maestro+",
+     "ps": "Technical",
+     "req": {
+      "vision": 92,
+      "balance": 90,
+      "dribbling": 90
+     },
+     "ap": 544
+    }
+   ]
+  },
+  "disruptor": {
+   "name": "Disruptor",
+   "group": "MID",
+   "positions": ["CDM"],
+   "inspired_by": "Roy Keane",
+   "attrs": {
+    "acceleration": [75, 92, 2],
+    "sprint_speed": [70, 92, 3],
+    "positioning": [70, 90, 1],
+    "finishing": [50, 90, 3],
+    "shot_power": [70, 92, 2],
+    "long_shots": [65, 85, 2],
+    "volleys": [65, 90, 1],
+    "penalties": [65, 92, 1],
+    "vision": [65, 90, 2],
+    "crossing": [65, 96, 2],
+    "fk_accuracy": [50, 95, 1],
+    "short_passing": [75, 96, 3],
+    "long_passing": [70, 92, 2],
+    "curve": [65, 90, 1],
+    "agility": [68, 92, 3],
+    "balance": [75, 96, 2],
+    "reactions": [70, 99, 1],
+    "ball_control": [65, 92, 2],
+    "dribbling": [65, 92, 3],
+    "composure": [70, 92, 2],
+    "interceptions": [75, 92, 3],
+    "heading_accuracy": [65, 90, 2],
+    "def_awareness": [70, 92, 2],
+    "standing_tackle": [70, 92, 2],
+    "sliding_tackle": [75, 92, 2],
+    "jumping": [65, 92, 1],
+    "stamina": [75, 99, 0],
+    "strength": [75, 96, 2],
+    "aggression": [70, 96, 0]
+   },
+   "skill_moves": [
+    2,
+    4,
+    [10, 20]
+   ],
+   "weak_foot": [
+    3,
+    5,
+    [35, 50]
+   ],
+   "body": [178, 75, 168, 188, 65, 85],
+   "signature": ["Jockey", "Relentless"],
+   "specializations": [
+    {
+     "name": "Disruptor+",
+     "ps": "Intercept",
+     "req": {
+      "interceptions": 92,
+      "balance": 90,
+      "reactions": 90
+     },
+     "ap": 454
+    },
+    {
+     "name": "Destroyer",
+     "ps": "Slide Tackle",
+     "req": {
+      "strength": 92,
+      "sprint_speed": 90,
+      "sliding_tackle": 90
+     },
+     "ap": 497
+    },
+    {
+     "name": "Anchor",
+     "ps": "Bruiser",
+     "req": {
+      "short_passing": 92,
+      "ball_control": 90,
+      "dribbling": 90
+     },
+     "ap": 618
+    }
+   ]
+  },
+  "recycler": {
+   "name": "Recycler",
+   "group": "MID",
+   "positions": ["CDM"],
+   "inspired_by": "Claude Makélélé",
+   "attrs": {
+    "acceleration": [70, 90, 3],
+    "sprint_speed": [70, 90, 3],
+    "positioning": [70, 90, 1],
+    "finishing": [55, 90, 3],
+    "shot_power": [70, 96, 2],
+    "long_shots": [65, 96, 2],
+    "volleys": [65, 90, 1],
+    "penalties": [65, 92, 1],
+    "vision": [75, 96, 2],
+    "crossing": [65, 92, 2],
+    "fk_accuracy": [50, 99, 1],
+    "short_passing": [70, 96, 2],
+    "long_passing": [75, 96, 2],
+    "curve": [65, 90, 1],
+    "agility": [68, 92, 3],
+    "balance": [75, 92, 2],
+    "reactions": [65, 99, 1],
+    "ball_control": [65, 96, 2],
+    "dribbling": [65, 92, 3],
+    "composure": [72, 99, 2],
+    "interceptions": [75, 99, 2],
+    "heading_accuracy": [60, 90, 2],
+    "def_awareness": [75, 99, 1],
+    "standing_tackle": [75, 96, 3],
+    "sliding_tackle": [75, 92, 2],
+    "jumping": [65, 90, 1],
+    "stamina": [72, 96, 1],
+    "strength": [72, 96, 1],
+    "aggression": [75, 96, 1]
+   },
+   "skill_moves": [
+    2,
+    4,
+    [8, 15]
+   ],
+   "weak_foot": [
+    3,
+    5,
+    [25, 40]
+   ],
+   "body": [182, 75, 172, 192, 65, 85],
+   "signature": ["Intercept", "Press Proven"],
+   "specializations": [
+    {
+     "name": "Recycler+",
+     "ps": "Pinged Pass",
+     "req": {
+      "short_passing": 92,
+      "long_passing": 90,
+      "strength": 90
+     },
+     "ap": 412
+    },
+    {
+     "name": "Thief",
+     "ps": "Anticipate",
+     "req": {
+      "standing_tackle": 92,
+      "interceptions": 90,
+      "def_awareness": 90
+     },
+     "ap": 438
+    },
+    {
+     "name": "Driver",
+     "ps": "Enforcer",
+     "req": {
+      "balance": 92,
+      "sprint_speed": 90,
+      "strength": 90
+     },
+     "ap": 470
+    }
+   ]
+  },
+  "boss": {
+   "name": "Boss",
+   "group": "DEF",
+   "positions": ["CB", "LB", "RB"],
+   "inspired_by": "Nemanja Vidić",
+   "attrs": {
+    "acceleration": [70, 90, 3],
+    "sprint_speed": [70, 90, 3],
+    "positioning": [75, 90, 1],
+    "finishing": [45, 82, 3],
+    "shot_power": [70, 96, 2],
+    "long_shots": [60, 85, 2],
+    "volleys": [60, 80, 1],
+    "penalties": [65, 92, 1],
+    "vision": [55, 90, 2],
+    "crossing": [45, 90, 2],
+    "fk_accuracy": [50, 90, 1],
+    "short_passing": [65, 92, 3],
+    "long_passing": [65, 90, 2],
+    "curve": [50, 75, 1],
+    "agility": [65, 90, 3],
+    "balance": [75, 90, 2],
+    "reactions": [60, 99, 1],
+    "ball_control": [65, 92, 2],
+    "dribbling": [60, 88, 3],
+    "composure": [65, 92, 2],
+    "interceptions": [75, 96, 3],
+    "heading_accuracy": [75, 99, 1],
+    "def_awareness": [75, 96, 2],
+    "standing_tackle": [75, 96, 3],
+    "sliding_tackle": [75, 99, 2],
+    "jumping": [75, 99, 0],
+    "stamina": [70, 92, 1],
+    "strength": [75, 99, 1],
+    "aggression": [75, 99, 0]
+   },
+   "skill_moves": [
+    2,
+    3,
+    [10]
+   ],
+   "weak_foot": [
+    2,
+    4,
+    [20, 35]
+   ],
+   "body": [188, 90, 180, 196, 80, 100],
+   "signature": ["Bruiser", "Aerial Fortress"],
+   "specializations": [
+    {
+     "name": "Boss+",
+     "ps": "Slide Tackle",
+     "req": {
+      "sliding_tackle": 92,
+      "strength": 90,
+      "aggression": 90
+     },
+     "ap": 316
+    },
+    {
+     "name": "Capitano",
+     "ps": "Block",
+     "req": {
+      "def_awareness": 92,
+      "agility": 90,
+      "reactions": 90
+     },
+     "ap": 519
+    },
+    {
+     "name": "Enforcer",
+     "ps": "Press Proven",
+     "req": {
+      "composure": 92,
+      "vision": 90,
+      "ball_control": 90
+     },
+     "ap": 548
+    }
+   ]
+  },
+  "marauder": {
+   "name": "Marauder",
+   "group": "DEF",
+   "positions": ["LB", "RB"],
+   "inspired_by": "Cafu",
+   "attrs": {
+    "acceleration": [75, 95, 3],
+    "sprint_speed": [75, 95, 2],
+    "positioning": [65, 92, 1],
+    "finishing": [55, 90, 3],
+    "shot_power": [65, 92, 2],
+    "long_shots": [60, 90, 2],
+    "volleys": [65, 96, 1],
+    "penalties": [65, 96, 1],
+    "vision": [60, 92, 2],
+    "crossing": [75, 99, 1],
+    "fk_accuracy": [60, 95, 1],
+    "short_passing": [65, 92, 3],
+    "long_passing": [65, 92, 2],
+    "curve": [75, 96, 1],
+    "agility": [70, 95, 3],
+    "balance": [65, 92, 2],
+    "reactions": [70, 99, 1],
+    "ball_control": [70, 96, 2],
+    "dribbling": [70, 92, 3],
+    "composure": [65, 92, 2],
+    "interceptions": [70, 96, 3],
+    "heading_accuracy": [65, 90, 2],
+    "def_awareness": [70, 96, 2],
+    "standing_tackle": [70, 96, 3],
+    "sliding_tackle": [75, 96, 1],
+    "jumping": [60, 92, 1],
+    "stamina": [75, 96, 0],
+    "strength": [60, 92, 2],
+    "aggression": [72, 96, 1]
+   },
+   "skill_moves": [
+    2,
+    5,
+    [10, 20, 35]
+   ],
+   "weak_foot": [
+    3,
+    5,
+    [25, 40]
+   ],
+   "body": [178, 75, 168, 188, 65, 85],
+   "signature": ["Quick Step", "Whipped Pass"],
+   "specializations": [
+    {
+     "name": "Marauder+",
+     "ps": "Slide Tackle",
+     "req": {
+      "sprint_speed": 92,
+      "sliding_tackle": 90,
+      "aggression": 90
+     },
+     "ap": 353
+    },
+    {
+     "name": "Athlete",
+     "ps": "Bruiser",
+     "req": {
+      "strength": 92,
+      "def_awareness": 90,
+      "aggression": 90
+     },
+     "ap": 462
+    },
+    {
+     "name": "Speedster",
+     "ps": "Rapid",
+     "req": {
+      "sprint_speed": 92,
+      "acceleration": 90,
+      "dribbling": 90
+     },
+     "ap": 545
+    }
+   ]
+  },
+  "progressor": {
+   "name": "Progressor",
+   "group": "DEF",
+   "positions": ["CB"],
+   "inspired_by": "Fernando Hierro",
+   "attrs": {
+    "acceleration": [70, 92, 3],
+    "sprint_speed": [72, 92, 3],
+    "positioning": [70, 90, 1],
+    "finishing": [50, 85, 3],
+    "shot_power": [65, 92, 2],
+    "long_shots": [50, 85, 2],
+    "volleys": [50, 75, 1],
+    "penalties": [65, 92, 1],
+    "vision": [75, 92, 2],
+    "crossing": [50, 92, 2],
+    "fk_accuracy": [45, 90, 1],
+    "short_passing": [75, 96, 3],
+    "long_passing": [75, 96, 1],
+    "curve": [50, 85, 1],
+    "agility": [70, 92, 3],
+    "balance": [70, 92, 2],
+    "reactions": [65, 99, 1],
+    "ball_control": [70, 96, 1],
+    "dribbling": [65, 92, 3],
+    "composure": [75, 96, 1],
+    "interceptions": [75, 96, 3],
+    "heading_accuracy": [75, 96, 2],
+    "def_awareness": [75, 99, 1],
+    "standing_tackle": [75, 99, 3],
+    "sliding_tackle": [75, 96, 2],
+    "jumping": [75, 99, 1],
+    "stamina": [65, 92, 1],
+    "strength": [70, 96, 2],
+    "aggression": [65, 96, 1]
+   },
+   "skill_moves": [
+    2,
+    4,
+    [10, 20]
+   ],
+   "weak_foot": [
+    3,
+    4,
+    [25]
+   ],
+   "body": [186, 85, 177, 195, 75, 95],
+   "signature": ["Long Ball Pass", "Anticipate"],
+   "specializations": [
+    {
+     "name": "Progressor+",
+     "ps": "Jockey",
+     "req": {
+      "standing_tackle": 92,
+      "long_passing": 90,
+      "def_awareness": 90
+     },
+     "ap": 401
+    },
+    {
+     "name": "Pioneer",
+     "ps": "Pinged Pass",
+     "req": {
+      "dribbling": 92,
+      "short_passing": 90,
+      "long_passing": 90
+     },
+     "ap": 543
+    },
+    {
+     "name": "Janitor",
+     "ps": "Quick Step",
+     "req": {
+      "acceleration": 92,
+      "sprint_speed": 90,
+      "sliding_tackle": 90
+     },
+     "ap": 575
+    }
+   ]
+  },
+  "shot_stopper": {
+   "name": "Shot Stopper",
+   "group": "GK",
+   "positions": ["GK"],
+   "inspired_by": "Gianluigi Buffon",
+   "attrs": {
+    "acceleration": [75, 92, 2],
+    "sprint_speed": [55, 85, 3],
+    "positioning": [50, 85, 1],
+    "finishing": [40, 75, 3],
+    "shot_power": [50, 75, 2],
+    "long_shots": [40, 60, 2],
+    "volleys": [40, 60, 1],
+    "penalties": [40, 70, 1],
+    "vision": [65, 92, 2],
+    "crossing": [40, 82, 2],
+    "fk_accuracy": [40, 75, 1],
+    "short_passing": [65, 92, 2],
+    "long_passing": [65, 90, 2],
+    "curve": [40, 75, 1],
+    "agility": [50, 90, 3],
+    "balance": [65, 90, 2],
+    "reactions": [75, 96, 0],
+    "ball_control": [65, 85, 2],
+    "dribbling": [45, 75, 3],
+    "composure": [55, 90, 2],
+    "interceptions": [65, 90, 3],
+    "heading_accuracy": [40, 75, 2],
+    "def_awareness": [40, 75, 2],
+    "standing_tackle": [40, 75, 3],
+    "sliding_tackle": [50, 70, 2],
+    "jumping": [65, 96, 1],
+    "stamina": [65, 90, 1],
+    "strength": [65, 96, 2],
+    "aggression": [65, 92, 1],
+    "gk_diving": [75, 99, 2],
+    "gk_handling": [75, 99, 2],
+    "gk_kicking": [65, 99, 3],
+    "gk_reflexes": [75, 99, 2],
+    "gk_positioning": [75, 99, 3]
+   },
+   "skill_moves": [
+    1,
+    2,
+    [5]
+   ],
+   "weak_foot": [
+    1,
+    3,
+    [10, 20]
+   ],
+   "body": [188, 90, 179, 197, 80, 100],
+   "signature": ["Far Reach", "Deflector"],
+   "specializations": [
+    {
+     "name": "Shot Stopper+",
+     "ps": "Cross Claimer",
+     "req": {
+      "gk_handling": 92,
+      "jumping": 90,
+      "gk_positioning": 90
+     },
+     "ap": 455
+    },
+    {
+     "name": "Octopus",
+     "ps": "Deflector",
+     "req": {
+      "gk_diving": 92,
+      "strength": 90,
+      "gk_positioning": 90
+     },
+     "ap": 503
+    },
+    {
+     "name": "Spider",
+     "ps": "1v1 Close Down",
+     "req": {
+      "gk_reflexes": 92,
+      "acceleration": 90,
+      "agility": 90
+     },
+     "ap": 559
+    }
+   ]
+  },
+  "sweeper_keeper": {
+   "name": "Sweeper Keeper",
+   "group": "GK",
+   "positions": ["GK"],
+   "inspired_by": "Edwin van der Sar",
+   "attrs": {
+    "acceleration": [75, 92, 3],
+    "sprint_speed": [65, 88, 3],
+    "positioning": [50, 85, 1],
+    "finishing": [40, 75, 3],
+    "shot_power": [50, 75, 2],
+    "long_shots": [45, 60, 2],
+    "volleys": [40, 60, 1],
+    "penalties": [55, 80, 1],
+    "vision": [75, 99, 1],
+    "crossing": [40, 85, 2],
+    "fk_accuracy": [40, 75, 1],
+    "short_passing": [50, 92, 3],
+    "long_passing": [75, 96, 1],
+    "curve": [40, 75, 1],
+    "agility": [65, 90, 3],
+    "balance": [70, 90, 2],
+    "reactions": [75, 96, 1],
+    "ball_control": [65, 90, 1],
+    "dribbling": [65, 85, 3],
+    "composure": [75, 92, 2],
+    "interceptions": [75, 96, 3],
+    "heading_accuracy": [65, 90, 2],
+    "def_awareness": [40, 75, 2],
+    "standing_tackle": [50, 85, 3],
+    "sliding_tackle": [65, 90, 2],
+    "jumping": [75, 99, 1],
+    "stamina": [75, 92, 1],
+    "strength": [70, 96, 2],
+    "aggression": [75, 96, 1],
+    "gk_diving": [75, 99, 2],
+    "gk_handling": [65, 99, 3],
+    "gk_kicking": [75, 99, 2],
+    "gk_reflexes": [75, 99, 3],
+    "gk_positioning": [75, 99, 2]
+   },
+   "skill_moves": [
+    1,
+    3,
+    [5, 10]
+   ],
+   "weak_foot": [
+    1,
+    4,
+    [8, 15, 25]
+   ],
+   "body": [192, 90, 184, 200, 80, 100],
+   "signature": ["Footwork", "Cross Claimer"],
+   "specializations": [
+    {
+     "name": "Sweeper Keeper+",
+     "ps": "Far Throw",
+     "req": {
+      "gk_diving": 92,
+      "vision": 90,
+      "gk_kicking": 90
+     },
+     "ap": 380
+    },
+    {
+     "name": "Launcher",
+     "ps": "Long Ball Pass",
+     "req": {
+      "gk_kicking": 92,
+      "long_passing": 90,
+      "gk_reflexes": 90
+     },
+     "ap": 428
+    },
+    {
+     "name": "Extra",
+     "ps": "Press Proven",
+     "req": {
+      "gk_positioning": 92,
+      "short_passing": 90,
+      "composure": 90
+     },
+     "ap": 559
+    }
+   ]
+  }
+ }
+}

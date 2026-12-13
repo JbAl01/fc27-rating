@@ -42,6 +42,10 @@ python -m fcrating kalibrer data/ea_players.json data/spesialkort.json
 python -m fcrating test-par data/ea_players.json data/spesialkort.json --a "Pichon" --b "Vicky López" --vinner a --styrke 2
 python -m fcrating evaluer data/ea_players.json data/spesialkort.json
 
+# Pro Clubs: beste bygg per posisjon (skriver også output/clubs.html, rate gjør det av seg selv)
+python -m fcrating clubs
+python -m fcrating clubs --posisjon CB
+
 # Uten nett: prøv med eksempelspillerne
 python -m fcrating rate data/eksempel_spillere.json
 
@@ -154,6 +158,7 @@ Er en side over 20 MiB, legges kortdataene i egne filer (`evolab-data-1.js` osv.
 | `evo FILER... [--group W] [--sort etter/gevinst]` | Rangerer kortene som kan evolueres: IGR nå og etter, gevinst og plass før og etter |
 | `perler FILER... [--group ST] [--alle] [--sorter iq\|effekt\|stopp] [--min-iq N] [--min-effekt N]` | Skjulte perler: spisser, kanter og CAM-er som løper mye bedre enn kort med samme OVR |
 | `evolab FILER... [--maks-ovr 79] [--group ST] [--horisont nå/s2/s4/aar] [--sorter forventet/tak/op/gevinst/dna/sikker] [--name NAVN]` | Evo Lab: evo-plan med evoene som er ute nå, og et anslag for resten av året |
+| `clubs [--posisjon ST]` | Pro Clubs: beste arketype, høyde, vekt, attributter, PlayStyles og spesialisering per posisjon, ratet med IGR. Uten `--posisjon` skrives også `output/clubs.html` (rate lager den av seg selv; `--uten-clubs` hopper over) |
 | `evo-sjekk [FIL] [--min-kilder 2]` | Sjekker evo-filen (standard `data/auto_evoer.json`) for feil: ukjente attributter og PlayStyles, ugyldige tall og datoer, for få kilder |
 | `brukt [NAVN...] [--fjern NAVN] [--tom]` | Evoer du har brukt opp på andre kort. Evo Lab og rapporten regner uten dem (lagres i `data/brukte_evoer.json`) |
 | `evo-import tekst.txt [--til DATO] [--kostnad ...]` | Legger inn en ny evo fra tekst kopiert fra FUTBIN/FUT.GG (lagres i data/mine_evoer.json) |
@@ -410,6 +415,17 @@ Den viser krav og oppgraderinger den fant, og lagrer evoen i `data/mine_evoer.js
 - Krav: maks OVR, maks Pace (PAC-hovedtallet), maks antall PlayStyles og PlayStyle+, posisjon og antall posisjoner.
 - Maks 3 PlayStyle+ per kort i FC 27, ned fra 5 (EA Pitch Notes).
 - EA sier at oppgraderingene blir mindre gjennom året enn i FC 26. De fremtidige evoene er derfor satt forsiktig. Alle tall står under `future` i `config/evolab.json` og kan endres.
+
+## Clubs: beste Pro per posisjon
+
+Fanen Clubs (`output/clubs.html`, `fcrating/clubs.py`) bygger den beste Pro-en for hver posisjon og rater alt med samme IGR som kortene. For hver posisjon rates alle arketypene: beste høyde og vekt, hvor AP skal brukes, de fire vanlige PlayStyle-plassene, spesialisering, svakfot og skill moves, nivå 40, 55 og 70, og rekkefølgen å kjøpe i nivå for nivå. Høyde, vekt, spesialisering og PlayStyles vises med IGR for hvert valg.
+
+- **Data** (`config/clubs.json`): start, tak og pristrinn for hver attributt i alle 13 arketypene, prisen per poeng, AP per nivå (1 869 på nivå 70), standardkropp og høyde-/vektspenn, signaturer og spesialiseringer. EA publiserer ikke tabellene. Start og tak er fra pro11.net, pristrinnene fra Pro Clubs HQ etter EAs endring 22.10. Kontroll: tallene gir nøyaktig den publiserte AP-summen for alle 39 spesialiseringene (test).
+- **Høyde og vekt** flytter Acceleration, Agility, Balance, Jumping, Sprint Speed og Strength (keepere: også GK-attributtene): ett trinn per påbegynte 4 cm fra arketypens standardhøyde (maks 4) og per påbegynte 8 kg (maks 2). Stemmer med eierens skjermbilde (Maestro 5'7" / 176 lbs). Høyden er hele tommer; 6'0" er 182,9 cm, altså verken Explosive (maks 182) eller Lengthy (minst 185).
+- **IGR for en Pro**: Pro-en styres alltid av et menneske, så løps-AI og Att. Position er tatt ut (de sier hvordan datamaskinen flytter spilleren), og roller gir ingenting (menneske-Pros ignorerer roller). Kroppstypen regnes fra høyde og vekt og teller halvt, som for kort uten kjent kroppstype. Resten er modellen uendret (`evolab.FastRater`, testet mot `model.rate`).
+- **Søket**: grådig AP-bruk, alltid det kjøpet som gir mest IGR per AP (+1, +3 eller +5 poeng, en stjerne, eller en spesialisering med poengene den krever). Hver høyde rates med beste vekt, de beste optimaliseres helt, og hver spesialisering prøves. Sjekket mot bytte av poeng to og to: under 0,02 IGR å hente.
+- **Uten**: mastery-bonuser, Amps, fasiliteter og signatur-perks (ingen tall finnes for hva perks gjør).
+- Resultatet lagres i `data/cache/clubs.json` og regnes ikke ut på nytt før modellen eller dataene endres (ca. 1 minutt).
 
 ## Spesialkort: Icons, Heroes, TOTW, kampanjer og lekkasjer
 
