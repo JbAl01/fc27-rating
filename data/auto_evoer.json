@@ -1,6 +1,6 @@
 {
   "_info": "Evoer lagt inn av den daglige sjekken (Claude). Hver evo er sjekket mot minst to kilder, se sources. Din egen data/mine_evoer.json overstyrer evoer med samme key. Sjekk med: py -m fcrating evo-sjekk",
-  "_sjekket": "2026-12-12T19:40:00Z",
+  "_sjekket": "2026-12-13T19:30:00Z",
   "evos": [
     {
       "key": "quick_step_ps",
@@ -5774,6 +5774,164 @@
         "https://www.fut.gg/evolutions/2718-quiet-genius-sp-24/",
         "https://www.futwiz.com/evolutions/quiet-genius/202",
         "https://www.futevolution.com/evolutions/template/2718-quiet-genius-sp-24"
+      ]
+    },
+    {
+      "key": "midfield_maestro",
+      "name": "Midfield Maestro",
+      "cost": "125 000 mynter / 625 FC Points",
+      "until": "2026-12-23T18:00Z",
+      "note": "Ny evo for CM/CDM, fem nivåer (2+2+2+1+1 kamper i alle moduser). Krav (maks 83 OVR, CM eller CDM, ikke CB, maks Pace 86, maks 7 PlayStyles, 0 PS+) er like hos fcdata, futnext og futmind; fcdata utelukker også GK. Alle attributter med økning og tak er like hos futnext og futmind, og takene stemmer med fcdata. OVR +40 (maks 87) hos futnext og futmind; fcdata viser +4 for et 83-kort. PlayStyle+ Jockey (nivå 1, tak 1) og PlayStyles Pinged Pass, Press Proven, Tiki Taka og Relentless (nivå 2–5, tak 5): navnene hos futnext og futmind, takene hos fcdata og futnext. Kostnad 125 000 mynter / 625 FC Points hos fcdata, futnext og FUT.GG (futmind sier gratis). Frist for å starte 23.12 kl. 18:00 UTC, fullføres innen 30.12 (futmind; fcdata «23 Dec 2026, 19:00» uten tidssone). Svakfot, skill moves og repeterbar er ikke oppgitt. Tallene er summen.",
+      "req": {
+        "max_ovr": 83,
+        "max_pace": 86,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "CM",
+          "CDM"
+        ],
+        "not_positions": [
+          "CB",
+          "GK"
+        ]
+      },
+      "up": {
+        "ovr": [
+          40,
+          87
+        ],
+        "psp": [
+          [
+            "Jockey",
+            1
+          ]
+        ],
+        "ps": [
+          [
+            "Pinged Pass",
+            5
+          ],
+          [
+            "Press Proven",
+            5
+          ],
+          [
+            "Tiki Taka",
+            5
+          ],
+          [
+            "Relentless",
+            5
+          ]
+        ],
+        "stats": {
+          "shot_power": [
+            35,
+            88
+          ],
+          "long_passing": [
+            35,
+            88
+          ],
+          "ball_control": [
+            35,
+            88
+          ],
+          "standing_tackle": [
+            35,
+            86
+          ],
+          "aggression": [
+            35,
+            86
+          ],
+          "acceleration": [
+            35,
+            84
+          ],
+          "long_shots": [
+            35,
+            86
+          ],
+          "curve": [
+            30,
+            82
+          ],
+          "dribbling": [
+            35,
+            85
+          ],
+          "sliding_tackle": [
+            35,
+            84
+          ],
+          "sprint_speed": [
+            35,
+            84
+          ],
+          "vision": [
+            35,
+            86
+          ],
+          "agility": [
+            30,
+            83
+          ],
+          "composure": [
+            35,
+            88
+          ],
+          "jumping": [
+            30,
+            84
+          ],
+          "positioning": [
+            30,
+            84
+          ],
+          "crossing": [
+            30,
+            80
+          ],
+          "balance": [
+            30,
+            82
+          ],
+          "interceptions": [
+            35,
+            86
+          ],
+          "stamina": [
+            35,
+            90
+          ],
+          "finishing": [
+            30,
+            82
+          ],
+          "short_passing": [
+            35,
+            89
+          ],
+          "reactions": [
+            35,
+            88
+          ],
+          "def_awareness": [
+            35,
+            85
+          ],
+          "strength": [
+            35,
+            86
+          ]
+        }
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2952-midfield-maestro/",
+        "https://www.futnext.com/evolutions/midfield-maestro/2952",
+        "https://futmind.com/articles/24913/midfield-maestro-best-players-and-87-ovr-upgrades"
       ]
     }
   ],
