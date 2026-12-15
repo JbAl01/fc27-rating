@@ -1,6 +1,6 @@
 {
   "_info": "Evoer lagt inn av den daglige sjekken (Claude). Hver evo er sjekket mot minst to kilder, se sources. Din egen data/mine_evoer.json overstyrer evoer med samme key. Sjekk med: py -m fcrating evo-sjekk",
-  "_sjekket": "2026-12-14T18:15:00Z",
+  "_sjekket": "2026-12-15T19:20:00Z",
   "evos": [
     {
       "key": "quick_step_ps",
@@ -1756,70 +1756,6 @@
       ]
     },
     {
-      "key": "field_general",
-      "name": "Field General",
-      "cost": "gratis",
-      "until": "2026-12-08T18:00Z",
-      "note": "Kom 20.11. Bare én kilde så langt: fcdata (detaljside, ett nivå, ingen kamper). Krav: maks 81 OVR, maks 2 PlayStyles, ingen PlayStyle+, ingen posisjonskrav. Gir tre PlayStyles, hver med tak 3; navnene Long Ball Pass, Pinged Pass og Incisive Pass står i fcdatas beskrivelse. fcdata skriver «Submit by 8 Dec 2026, 19:00» uten tidssone; satt til 18:00 UTC som for de andre evoene fra fcdata. Repeterbar er ikke oppgitt. Neste kjøring bør sjekke mot FUT.GG, FUTBIN eller en guide.",
-      "req": {
-        "max_ovr": 81,
-        "max_ps": 2,
-        "max_psp": 0
-      },
-      "up": {
-        "ps": [
-          [
-            "Long Ball Pass",
-            3
-          ],
-          [
-            "Pinged Pass",
-            3
-          ],
-          [
-            "Incisive Pass",
-            3
-          ]
-        ]
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2878-field-general/",
-        "https://fcdata.io/evolutions/"
-      ]
-    },
-    {
-      "key": "zero_to_sixty",
-      "name": "Zero to Sixty",
-      "cost": "gratis",
-      "until": "2026-12-08T18:00Z",
-      "note": "Kom 20.11. Bare én kilde så langt: fcdata (detaljside, ett nivå, ingen kamper). Krav: maks 81 OVR, maks 2 PlayStyles, ingen PlayStyle+, ingen posisjonskrav. Gir tre PlayStyles, hver med tak 3; navnene Quick Step, Rapid og First Touch står i fcdatas beskrivelse. fcdata skriver «Submit by 8 Dec 2026, 19:00» uten tidssone; satt til 18:00 UTC som for de andre evoene fra fcdata. Repeterbar er ikke oppgitt. Neste kjøring bør sjekke mot FUT.GG, FUTBIN eller en guide.",
-      "req": {
-        "max_ovr": 81,
-        "max_ps": 2,
-        "max_psp": 0
-      },
-      "up": {
-        "ps": [
-          [
-            "Quick Step",
-            3
-          ],
-          [
-            "Rapid",
-            3
-          ],
-          [
-            "First Touch",
-            3
-          ]
-        ]
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2880-zero-to-sixty/",
-        "https://fcdata.io/evolutions/"
-      ]
-    },
-    {
       "key": "pocket_watcher",
       "name": "Pocket Watcher",
       "cost": "300 Thunderstruck-tokens (Token Store)",
@@ -2384,141 +2320,6 @@
         "https://www.futnext.com/evolutions/struck-by-lightning/2942",
         "https://fcdata.io/fc27/evolutions/2898-struck-by-lightning/",
         "https://futmind.com/articles/23254/ea-sports-fc-27-ultimate-team-struck-by-lightning-evolution-guide"
-      ]
-    },
-    {
-      "key": "semiconductor",
-      "name": "Semiconductor",
-      "cost": "gratis",
-      "until": "2026-12-08T18:00Z",
-      "note": "Thunderstruck-evo for CB, fem nivåer. Krav (maks 83 OVR, CB, maks Pace 82, maks 7 PlayStyles, ingen PlayStyle+) og alle tall med tak er like hos fcdata og futmind. Navnene Long Ball Pass+ (nivå 1, tak 1), Rapid, Jockey og Aerial Fortress (nivå 2–4, tak 3) står bare hos futmind; fcdata viser «1 PlayStyle+↗1» og «1 PlayStyle↗3». futmind: bare utespillere. Frist for å starte 8.12 kl. 18:00 UTC, fullføres innen 15.12 (futmind; fcdata 19:00 uten tidssone). 8 kamper. Repeterbar ikke oppgitt. Tallene er summen etter alle nivåer.",
-      "req": {
-        "max_ovr": 83,
-        "max_pace": 82,
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "CB"
-        ],
-        "not_positions": [
-          "GK"
-        ]
-      },
-      "up": {
-        "ovr": [
-          14,
-          86
-        ],
-        "wf": [
-          2,
-          4
-        ],
-        "psp": [
-          [
-            "Long Ball Pass",
-            1
-          ]
-        ],
-        "ps": [
-          [
-            "Rapid",
-            3
-          ],
-          [
-            "Jockey",
-            3
-          ],
-          [
-            "Aerial Fortress",
-            3
-          ]
-        ],
-        "stats": {
-          "short_passing": [
-            20,
-            80
-          ],
-          "composure": [
-            20,
-            86
-          ],
-          "sliding_tackle": [
-            20,
-            86
-          ],
-          "sprint_speed": [
-            22,
-            80
-          ],
-          "long_passing": [
-            20,
-            85
-          ],
-          "interceptions": [
-            20,
-            86
-          ],
-          "jumping": [
-            18,
-            85
-          ],
-          "vision": [
-            20,
-            80
-          ],
-          "curve": [
-            22,
-            76
-          ],
-          "heading_accuracy": [
-            18,
-            85
-          ],
-          "stamina": [
-            18,
-            80
-          ],
-          "crossing": [
-            22,
-            76
-          ],
-          "reactions": [
-            18,
-            85
-          ],
-          "def_awareness": [
-            22,
-            85
-          ],
-          "strength": [
-            22,
-            85
-          ],
-          "acceleration": [
-            22,
-            79
-          ],
-          "fk_accuracy": [
-            22,
-            70
-          ],
-          "ball_control": [
-            18,
-            82
-          ],
-          "standing_tackle": [
-            20,
-            85
-          ],
-          "aggression": [
-            20,
-            84
-          ]
-        }
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2917-semiconductor/",
-        "https://futmind.com/articles/23513/ea-sports-fc-27-semiconductor-evolution-guide-best-players-and-upgrades"
       ]
     },
     {
@@ -5836,6 +5637,175 @@
         "https://www.futnext.com/evolutions/midfield-maestro/2952",
         "https://futmind.com/articles/24913/midfield-maestro-best-players-and-87-ovr-upgrades"
       ]
+    },
+    {
+      "key": "flank_festivities",
+      "name": "Flank Festivities",
+      "cost": "gratis",
+      "until": "2026-12-25T18:00Z",
+      "note": "Ny gratis evo for RM/RW, fire nivåer (1+2+1+2 kamper i alle moduser). Krav (maks 82 OVR, RM eller RW, ikke CB/LB/RB, maks Pace 88, maks 7 PlayStyles, 0 PS+) og alle attributter med økning og tak er like hos fcdata og futnext; fcdata utelukker også GK. OVR +15 (maks 85) i sum hos begge. Svakfot +1 (maks 4) og skill moves +2 (maks 4) hos begge. Nivå 2 og 3 gir én PlayStyle hver (tak 4), nivå 4 er et valg som gir én PlayStyle (tak 4) og én PlayStyle+ (tak 1): antall og tak hos begge, navnene (Rapid, Technical; valg A Whipped Pass + Quick Step+, valg B Incisive Pass + Tiki Taka+) bare hos futnext. Frist for å starte 25.12 kl. 18:00 UTC (fcdata «25 Dec 2026, 19:00» uten tidssone, stemmer med futnexts nedtelling), fullføres innen 1.1.2027. Repeterbar ikke oppgitt. futnext viser 650 mynter på eksempelkortet, men listene hos begge sier gratis. Tallene er summen.",
+      "req": {
+        "max_ovr": 82,
+        "max_pace": 88,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "RM",
+          "RW"
+        ],
+        "not_positions": [
+          "CB",
+          "LB",
+          "RB",
+          "GK"
+        ]
+      },
+      "up": {
+        "ovr": [
+          15,
+          85
+        ],
+        "wf": [
+          1,
+          4
+        ],
+        "sm": [
+          2,
+          4
+        ],
+        "ps": [
+          [
+            "Rapid",
+            4
+          ],
+          [
+            "Technical",
+            4
+          ]
+        ],
+        "stats": {
+          "acceleration": [
+            18,
+            88
+          ],
+          "finishing": [
+            15,
+            81
+          ],
+          "vision": [
+            12,
+            82
+          ],
+          "reactions": [
+            15,
+            84
+          ],
+          "sprint_speed": [
+            18,
+            88
+          ],
+          "shot_power": [
+            15,
+            82
+          ],
+          "agility": [
+            18,
+            87
+          ],
+          "composure": [
+            15,
+            82
+          ],
+          "positioning": [
+            15,
+            83
+          ],
+          "long_shots": [
+            15,
+            82
+          ],
+          "balance": [
+            15,
+            86
+          ],
+          "stamina": [
+            10,
+            80
+          ]
+        },
+        "paths": [
+          {
+            "label": "Valg A: innlegg (Whipped Pass, Quick Step+)",
+            "stats": {
+              "crossing": [
+                20,
+                86
+              ],
+              "ball_control": [
+                15,
+                84
+              ],
+              "dribbling": [
+                15,
+                85
+              ],
+              "stamina": [
+                15,
+                88
+              ]
+            },
+            "ps": [
+              [
+                "Whipped Pass",
+                4
+              ]
+            ],
+            "psp": [
+              [
+                "Quick Step",
+                1
+              ]
+            ]
+          },
+          {
+            "label": "Valg B: pasning (Incisive Pass, Tiki Taka+)",
+            "stats": {
+              "short_passing": [
+                18,
+                86
+              ],
+              "curve": [
+                18,
+                86
+              ],
+              "ball_control": [
+                18,
+                87
+              ],
+              "dribbling": [
+                18,
+                87
+              ]
+            },
+            "ps": [
+              [
+                "Incisive Pass",
+                4
+              ]
+            ],
+            "psp": [
+              [
+                "Tiki Taka",
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2958-flank-festivities/",
+        "https://www.futnext.com/evolutions/flank-festivities/2958"
+      ]
     }
   ],
   "_hoppet_over": [
@@ -5951,8 +5921,8 @@
     },
     {
       "navn": "The Robot [SP 15]",
-      "grunn": "Krav (maks 82 OVR, ST, ikke LW/RW, maks Pace 80, 7 PS, 0 PS+) er like hos FUT.GG, FUTWIZ og futnext (id 2920). Tallene for nivåene er fortsatt ikke sikre: futnext-detaljsiden viser bare sluttall med en åpenbart feil økning («+40» på alt) og PlayStyles uten sikkert tak, FUT.GG hadde dem bare på polsk med felt som ikke kunne tolkes, og fcdata-, FUT.GG- (engelsk) og FUTWIZ-sidene kunne ikke hentes. Sjekkes neste kjøring.",
-      "dato": "2026-12-14"
+      "grunn": "Krav (maks 82 OVR, ST, ikke LW/RW, maks Pace 80, 7 PS, 0 PS+) er like hos FUT.GG, FUTWIZ og futnext (id 2920). Tallene for nivåene er fortsatt ikke sikre: futnext-detaljsiden viser bare sluttall med en åpenbart feil økning («+40» på alt) og PlayStyles uten sikkert tak, og fcdata-, FUT.GG- og FUTWIZ-detaljsidene kunne ikke hentes (sist prøvd 15.12). Sjekkes neste kjøring.",
+      "dato": "2026-12-15"
     },
     {
       "navn": "Gamechanger+ [SP 28] / Rapid+ [SP+ 28]",
