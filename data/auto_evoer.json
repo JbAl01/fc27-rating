@@ -1,6 +1,6 @@
 {
   "_info": "Evoer lagt inn av den daglige sjekken (Claude). Hver evo er sjekket mot minst to kilder, se sources. Din egen data/mine_evoer.json overstyrer evoer med samme key. Sjekk med: py -m fcrating evo-sjekk",
-  "_sjekket": "2026-12-15T19:20:00Z",
+  "_sjekket": "2026-12-16T19:30:00Z",
   "evos": [
     {
       "key": "quick_step_ps",
@@ -146,143 +146,6 @@
         "https://www.futevolution.com/news/fc-27-composed-stopper-evolution-guide"
       ],
       "until": "2026-12-10T18:00Z"
-    },
-    {
-      "key": "corridor_control",
-      "name": "Corridor Control",
-      "cost": "sesongpass, premium (nivå 5)",
-      "until_ukjent": true,
-      "note": "Belønning i Premium Season Pass (FUT.GG: nivå 5; Destructoid: første evo i Season 2 Premium Pass). Fristen er ukjent: FUT.GG og Destructoid oppgir ingen dato, futnext viser bare nedtelling (48 dager). Krav og tall er like hos FUT.GG og Destructoid. Navnet Jockey står bare hos Destructoid; taket 3 står hos begge. Skill moves, roller og repeterbar er ikke oppgitt. Tallene er summen etter alle fem nivåer.",
-      "req": {
-        "max_ovr": 80,
-        "max_pace": 85,
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "LB",
-          "RB"
-        ],
-        "not_positions": [
-          "CB",
-          "CDM"
-        ]
-      },
-      "up": {
-        "ovr": [
-          10,
-          83
-        ],
-        "wf": [
-          1,
-          4
-        ],
-        "ps": [
-          [
-            "Jockey",
-            3
-          ]
-        ],
-        "stats": {
-          "shot_power": [
-            10,
-            78
-          ],
-          "curve": [
-            10,
-            81
-          ],
-          "dribbling": [
-            15,
-            80
-          ],
-          "sliding_tackle": [
-            10,
-            79
-          ],
-          "vision": [
-            10,
-            79
-          ],
-          "agility": [
-            10,
-            79
-          ],
-          "composure": [
-            10,
-            80
-          ],
-          "jumping": [
-            20,
-            82
-          ],
-          "acceleration": [
-            20,
-            84
-          ],
-          "crossing": [
-            10,
-            81
-          ],
-          "balance": [
-            10,
-            80
-          ],
-          "interceptions": [
-            15,
-            83
-          ],
-          "stamina": [
-            20,
-            85
-          ],
-          "sprint_speed": [
-            20,
-            84
-          ],
-          "short_passing": [
-            15,
-            80
-          ],
-          "reactions": [
-            10,
-            81
-          ],
-          "def_awareness": [
-            15,
-            82
-          ],
-          "strength": [
-            20,
-            80
-          ],
-          "positioning": [
-            10,
-            78
-          ],
-          "long_passing": [
-            10,
-            79
-          ],
-          "ball_control": [
-            15,
-            80
-          ],
-          "standing_tackle": [
-            10,
-            79
-          ],
-          "aggression": [
-            20,
-            81
-          ]
-        }
-      },
-      "sources": [
-        "https://www.fut.gg/evolutions/2615-corridor-control-sp-5/",
-        "https://destructoid.com/best-players-for-fc-27-corridor-control-evolution",
-        "https://www.futnext.com/evolutions/corridor-control/2810"
-      ],
-      "premium": true
     },
     {
       "key": "wicked_winger",
@@ -441,204 +304,6 @@
       ]
     },
     {
-      "key": "midfield_roundabout",
-      "name": "Midfield Roundabout",
-      "cost": "sesongpass, premium (nivå 26)",
-      "premium": true,
-      "until_ukjent": true,
-      "note": "Krav og tall for alle nivåer og valg er like hos FUT.GG og FUTWIZ (sjekket 1.11). Fristen er ukjent: ingen kilde oppgir dato (FUTWIZ: «1 month»; sesongen slutter 3.12 kl. 07:59 UTC, og de andre Season 2-evoene har 10.12). PlayStyles er utelatt: FUTWIZ viser Press Proven på nivå 2 og Relentless, Incisive Pass eller Intercept i valgene på nivå 5, merket «PlayStyles+» med tallet 3, mens FUT.GG viser en umerket 3. Om det er vanlige PlayStyles eller PlayStyle+ er derfor uklart. Repeterbar er ikke oppgitt.",
-      "req": {
-        "max_ovr": 82,
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "CM"
-        ]
-      },
-      "up": {
-        "ovr": [
-          14,
-          85
-        ],
-        "wf": [
-          1,
-          4
-        ],
-        "sm": [
-          1,
-          3
-        ],
-        "stats": {
-          "shot_power": [
-            15,
-            85
-          ],
-          "short_passing": [
-            20,
-            88
-          ],
-          "reactions": [
-            20,
-            86
-          ],
-          "interceptions": [
-            12,
-            80
-          ],
-          "strength": [
-            15,
-            79
-          ],
-          "vision": [
-            15,
-            81
-          ],
-          "long_passing": [
-            18,
-            84
-          ],
-          "ball_control": [
-            20,
-            88
-          ],
-          "heading_accuracy": [
-            10,
-            78
-          ],
-          "acceleration": [
-            15,
-            82
-          ],
-          "crossing": [
-            15,
-            81
-          ],
-          "agility": [
-            18,
-            85
-          ],
-          "dribbling": [
-            18,
-            85
-          ],
-          "jumping": [
-            12,
-            82
-          ],
-          "sprint_speed": [
-            15,
-            82
-          ],
-          "fk_accuracy": [
-            15,
-            78
-          ],
-          "balance": [
-            18,
-            85
-          ],
-          "composure": [
-            20,
-            86
-          ],
-          "stamina": [
-            18,
-            86
-          ]
-        },
-        "paths": [
-          {
-            "label": "Valg A: Box to Box++",
-            "stats": {
-              "positioning": [
-                12,
-                83
-              ],
-              "long_shots": [
-                12,
-                83
-              ],
-              "standing_tackle": [
-                10,
-                82
-              ],
-              "aggression": [
-                10,
-                84
-              ]
-            },
-            "roles": [
-              [
-                "CM",
-                "Box-to-Box",
-                2
-              ]
-            ]
-          },
-          {
-            "label": "Valg B: Playmaker++",
-            "stats": {
-              "positioning": [
-                12,
-                81
-              ],
-              "long_shots": [
-                10,
-                82
-              ],
-              "curve": [
-                12,
-                84
-              ],
-              "standing_tackle": [
-                10,
-                80
-              ]
-            },
-            "roles": [
-              [
-                "CM",
-                "Playmaker",
-                2
-              ]
-            ]
-          },
-          {
-            "label": "Valg C: Holding++",
-            "stats": {
-              "def_awareness": [
-                15,
-                80
-              ],
-              "standing_tackle": [
-                15,
-                82
-              ],
-              "sliding_tackle": [
-                10,
-                80
-              ],
-              "aggression": [
-                10,
-                82
-              ]
-            },
-            "roles": [
-              [
-                "CM",
-                "Holding",
-                2
-              ]
-            ]
-          }
-        ]
-      },
-      "sources": [
-        "https://www.fut.gg/evolutions/2605-midfield-roundabout-sp-26/",
-        "https://www.futwiz.com/evolutions/midfield-roundabout/124"
-      ]
-    },
-    {
       "key": "dual_identity",
       "name": "Dual Identity",
       "cost": "sesongpass, premium (nivå 14)",
@@ -788,131 +453,6 @@
       ]
     },
     {
-      "key": "pamplona_grit",
-      "name": "Pamplona Grit",
-      "cost": "sesongpass, standard (nivå 16)",
-      "until_ukjent": true,
-      "note": "Belønning i Standard Season Pass nivå 16. Krav og tall for alle nivåer og begge valg er like hos FUT.GG og FUTWIZ (sjekket 1.11). Fristen er ukjent: ingen kilde oppgir dato (FUTWIZ: «1 month»; sesongen slutter 3.12 kl. 07:59 UTC, og de andre Season 2-evoene har 10.12). PlayStyles er utelatt: FUTWIZ viser to ikoner (Long Ball Pass på nivå 1, Intercept på nivå 2) merket «PlayStyles+» med tallet 3, men siden navngir dem ikke, og FUT.GG viser bare en umerket 3. Repeterbar er ikke oppgitt.",
-      "req": {
-        "max_ovr": 82,
-        "max_pace": 83,
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "CB"
-        ],
-        "not_positions": [
-          "LB",
-          "RB"
-        ]
-      },
-      "up": {
-        "ovr": [
-          8,
-          84
-        ],
-        "stats": {
-          "short_passing": [
-            10,
-            81
-          ],
-          "interceptions": [
-            10,
-            84
-          ],
-          "def_awareness": [
-            10,
-            85
-          ],
-          "sliding_tackle": [
-            10,
-            85
-          ],
-          "vision": [
-            10,
-            79
-          ],
-          "long_passing": [
-            10,
-            78
-          ],
-          "heading_accuracy": [
-            10,
-            85
-          ],
-          "standing_tackle": [
-            10,
-            85
-          ]
-        },
-        "paths": [
-          {
-            "label": "Valg A",
-            "stats": {
-              "acceleration": [
-                7,
-                78
-              ],
-              "sprint_speed": [
-                7,
-                78
-              ],
-              "jumping": [
-                10,
-                81
-              ],
-              "stamina": [
-                10,
-                81
-              ],
-              "strength": [
-                10,
-                82
-              ],
-              "aggression": [
-                10,
-                83
-              ]
-            }
-          },
-          {
-            "label": "Valg B",
-            "stats": {
-              "acceleration": [
-                7,
-                77
-              ],
-              "sprint_speed": [
-                7,
-                77
-              ],
-              "jumping": [
-                10,
-                82
-              ],
-              "stamina": [
-                10,
-                82
-              ],
-              "strength": [
-                10,
-                83
-              ],
-              "aggression": [
-                10,
-                84
-              ]
-            }
-          }
-        ]
-      },
-      "sources": [
-        "https://www.fut.gg/evolutions/2608-pamplona-grit-sp-16/",
-        "https://www.futwiz.com/evolutions/pamplona-grit/127",
-        "https://www.futbin.com/27/evolutions/105/pamplona-grit"
-      ]
-    },
-    {
       "key": "anticipate_free",
       "name": "Anticipate",
       "cost": "gratis",
@@ -1020,145 +560,6 @@
         "https://www.destructoid.com/best-players-for-fc-27-line-of-sight-evolution/",
         "https://www.futevolution.com/evolutions/template/2609-line-of-sight-sp-7",
         "https://www.futnext.com/evolutions/line-of-sight/2825"
-      ]
-    },
-    {
-      "key": "channel_surfer",
-      "name": "Channel Surfer",
-      "cost": "sesongpass, standard (nivå 11)",
-      "until_ukjent": true,
-      "note": "Belønning i Standard Season Pass nivå 11 (Destructoid: gratisversjonen). Krav og tall for alle tre nivåer og begge valg på nivå 3 er like hos Destructoid og FUTWIZ (evo-siden). Fristen er ukjent: ingen kilde oppgir dato; futnext viser nedtelling 44d21h (samme som Line of Sight), futevolution «1 month». Maks PlayStyle+ er ikke oppgitt som krav. Repeterbar, roller, svakfot og skill moves er ikke oppgitt. Grunnoppgraderingen er nivå 1–2; valgene er nivå 3.",
-      "req": {
-        "max_ovr": 80,
-        "max_pace": 86,
-        "max_ps": 7,
-        "positions": [
-          "LM",
-          "LW"
-        ],
-        "not_positions": [
-          "ST",
-          "LB"
-        ]
-      },
-      "up": {
-        "ovr": [
-          7,
-          83
-        ],
-        "ps": [
-          [
-            "Press Proven",
-            3
-          ],
-          [
-            "Rapid",
-            3
-          ]
-        ],
-        "stats": {
-          "short_passing": [
-            7,
-            82
-          ],
-          "agility": [
-            10,
-            83
-          ],
-          "reactions": [
-            10,
-            83
-          ],
-          "dribbling": [
-            10,
-            84
-          ],
-          "crossing": [
-            7,
-            82
-          ],
-          "long_passing": [
-            7,
-            81
-          ],
-          "balance": [
-            10,
-            83
-          ],
-          "ball_control": [
-            10,
-            84
-          ],
-          "composure": [
-            10,
-            82
-          ]
-        },
-        "paths": [
-          {
-            "label": "Valg A: avslutning (tak 83–84)",
-            "stats": {
-              "acceleration": [
-                10,
-                84
-              ],
-              "sprint_speed": [
-                10,
-                84
-              ],
-              "positioning": [
-                10,
-                83
-              ],
-              "finishing": [
-                10,
-                83
-              ],
-              "shot_power": [
-                10,
-                82
-              ],
-              "long_shots": [
-                10,
-                81
-              ]
-            }
-          },
-          {
-            "label": "Valg B: fart (tak 85)",
-            "stats": {
-              "acceleration": [
-                10,
-                85
-              ],
-              "sprint_speed": [
-                10,
-                85
-              ],
-              "positioning": [
-                10,
-                82
-              ],
-              "finishing": [
-                10,
-                82
-              ],
-              "shot_power": [
-                10,
-                81
-              ],
-              "long_shots": [
-                10,
-                80
-              ]
-            }
-          }
-        ]
-      },
-      "sources": [
-        "https://www.destructoid.com/best-players-for-fc-27-channel-surfer-evolution/",
-        "https://www.futwiz.com/evolutions/channel-surfer/129",
-        "https://www.futnext.com/evolutions/channel-surfer/2822"
       ]
     },
     {
@@ -1508,252 +909,6 @@
       ],
       "premium": true,
       "note": "Erstatter oppføringen i config (frist 17.10): evoen er lagt ut på nytt med ny ID (fcdata 2814, FUT.GG 2624) og frist 30.9.2027 kl. 00:00 (fcdata, uten tidssone, brukt som britisk tid; futevolution: «11 months»; FUT.GG har ingen dato). Krav og tall er like hos fcdata og FUT.GG og som i config. fcdata og FUT.GG sier gratis, men futmind sier at den følger med Twilight Screamer EVO Pack og dukker opp under Rewards etter kjøp, så den er satt som premium og kan skrus av der. Hvor pakken selges nå, og prisen, er ikke funnet. PlayStyle-navnene (Tiki Taka, Press Proven) står i FUTWIZ-guiden og config; tak 3 hos fcdata."
-    },
-    {
-      "key": "intercept_free",
-      "name": "Intercept",
-      "cost": "gratis",
-      "until_ukjent": true,
-      "note": "Fristen er ukjent: futevolution viser bare «Expires 1 week» (7.11), FUT.GG har ingen dato. Bare én kilde hadde detaljside (FUT.GG, 7.11): «Add Intercept to any qualified player», maks 80 OVR, maks 2 PlayStyles, ingen posisjonskrav, ingen kamper (låses opp via objektivet Ultimate Gauntlet 3). Taket 3 er det umerkede tallet ved nivået hos FUT.GG, som for Anticipate. FUT.GG viser ikke maks PS+. futevolution har evoen i listen (gratis, repeterbar 1) uten krav. FUTBIN-siden kunne ikke hentes, fcdata har den ikke. Neste kjøring bør sjekke mot en andre kilde. Ikke det samme som PlayStyle+-evoen Intercept+.",
-      "req": {
-        "max_ovr": 80,
-        "max_ps": 2
-      },
-      "up": {
-        "ps": [
-          [
-            "Intercept",
-            3
-          ]
-        ]
-      },
-      "sources": [
-        "https://www.fut.gg/evolutions/2651-intercept/",
-        "https://www.futevolution.com/evolutions"
-      ]
-    },
-    {
-      "key": "flank_masterclass",
-      "name": "Flank Masterclass [SP+ 22]",
-      "cost": "sesongpass, premium (nivå 22)",
-      "until_ukjent": true,
-      "note": "Belønning i Premium Season Pass nivå 22. Fem nivåer (1 kamp hver, online). Krav og tall for alle nivåer er like hos FUT.GG (2607) og Destructoid (15.11); FUTWIZ bekreftet kravene 5.11. Fristen er ukjent: ingen kilde oppgir dato (FUT.GG viser «Submit by» uten verdi); sesongpass 2 slutter 3.12 kl. 07:59 UTC ifølge FUT.GG. Ekskluderte posisjoner CB og CM. PlayStyles med tak 4: Quick Step (nivå 2) og på nivå 5 ett valg av Finesse Shot, Technical eller Pinged Pass. Navnene står bare hos Destructoid, som kaller dem vanlige PlayStyles; FUT.GG viser bare tallet 4, og FUTWIZ merket dem som PlayStyle+ (usikkert, men evoen krever 0 PS+). Repeterbar, roller, svakfot og skill moves er ikke oppgitt. Tallene for nivå 1–4 er summen.",
-      "req": {
-        "max_ovr": 82,
-        "max_pace": 90,
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "RM",
-          "RW"
-        ],
-        "not_positions": [
-          "CB",
-          "CM"
-        ]
-      },
-      "up": {
-        "ovr": [
-          10,
-          85
-        ],
-        "stats": {
-          "positioning": [
-            5,
-            80
-          ],
-          "volleys": [
-            10,
-            85
-          ],
-          "long_passing": [
-            5,
-            80
-          ],
-          "reactions": [
-            5,
-            80
-          ],
-          "jumping": [
-            6,
-            80
-          ],
-          "finishing": [
-            5,
-            80
-          ],
-          "vision": [
-            5,
-            80
-          ],
-          "curve": [
-            10,
-            80
-          ],
-          "ball_control": [
-            5,
-            82
-          ],
-          "stamina": [
-            10,
-            84
-          ],
-          "acceleration": [
-            10,
-            86
-          ],
-          "shot_power": [
-            5,
-            80
-          ],
-          "crossing": [
-            5,
-            81
-          ],
-          "agility": [
-            5,
-            82
-          ],
-          "dribbling": [
-            5,
-            80
-          ],
-          "strength": [
-            8,
-            75
-          ],
-          "sprint_speed": [
-            10,
-            87
-          ],
-          "long_shots": [
-            5,
-            78
-          ],
-          "short_passing": [
-            5,
-            80
-          ],
-          "balance": [
-            5,
-            80
-          ],
-          "composure": [
-            8,
-            85
-          ],
-          "aggression": [
-            8,
-            75
-          ]
-        },
-        "ps": [
-          [
-            "Quick Step",
-            4
-          ]
-        ],
-        "paths": [
-          {
-            "label": "Valg A: avslutning (Finesse Shot)",
-            "stats": {
-              "positioning": [
-                5,
-                85
-              ],
-              "finishing": [
-                10,
-                85
-              ],
-              "shot_power": [
-                10,
-                85
-              ],
-              "long_shots": [
-                5,
-                83
-              ],
-              "penalties": [
-                10,
-                84
-              ]
-            },
-            "ps": [
-              [
-                "Finesse Shot",
-                4
-              ]
-            ]
-          },
-          {
-            "label": "Valg B: driblinger (Technical)",
-            "stats": {
-              "agility": [
-                10,
-                87
-              ],
-              "balance": [
-                5,
-                85
-              ],
-              "reactions": [
-                5,
-                85
-              ],
-              "ball_control": [
-                5,
-                86
-              ],
-              "dribbling": [
-                10,
-                85
-              ]
-            },
-            "ps": [
-              [
-                "Technical",
-                4
-              ]
-            ]
-          },
-          {
-            "label": "Valg C: pasninger (Pinged Pass)",
-            "stats": {
-              "vision": [
-                5,
-                86
-              ],
-              "crossing": [
-                10,
-                87
-              ],
-              "fk_accuracy": [
-                5,
-                85
-              ],
-              "short_passing": [
-                10,
-                85
-              ],
-              "long_passing": [
-                10,
-                85
-              ]
-            },
-            "ps": [
-              [
-                "Pinged Pass",
-                4
-              ]
-            ]
-          }
-        ]
-      },
-      "sources": [
-        "https://www.fut.gg/evolutions/2607-flank-masterclass-sp-22/",
-        "https://www.destructoid.com/best-players-for-fc-27-flank-masterclass-evolution/",
-        "https://www.fut.gg/season-pass/"
-      ]
     },
     {
       "key": "pocket_watcher",
@@ -2320,154 +1475,6 @@
         "https://www.futnext.com/evolutions/struck-by-lightning/2942",
         "https://fcdata.io/fc27/evolutions/2898-struck-by-lightning/",
         "https://futmind.com/articles/23254/ea-sports-fc-27-ultimate-team-struck-by-lightning-evolution-guide"
-      ]
-    },
-    {
-      "key": "shock_and_awe",
-      "name": "Shock & Awe",
-      "cost": "gratis",
-      "until": "2026-12-09T18:00Z",
-      "note": "Thunderstruck-evo for spisser, fem nivåer. Krav (maks 82 OVR, ST, ikke LW/RW, maks Dribbling 85, maks 7 PlayStyles, ingen PlayStyle+) og alle tall med tak er like hos fcdata, FUT.GG og futmind. fcdata utelukker også GK. PlayStyle+ Enforcer (tak 1, nivå 1) og PlayStyles Rapid (nivå 2), Power Shot (nivå 3) og Press Proven (nivå 4), alle med tak 3, er bare navngitt hos futmind; fcdata og FUT.GG viser bare takene (1 og 3). Frist 9.12 kl. 18:00 UTC (futmind; fcdata «9 Dec 2026, 19:00» uten tidssone). 8 kamper. Repeterbar ikke oppgitt.",
-      "req": {
-        "max_ovr": 82,
-        "max_ps": 7,
-        "max_psp": 0,
-        "max_face": {
-          "dribbling": 85
-        },
-        "positions": [
-          "ST"
-        ],
-        "not_positions": [
-          "LW",
-          "RW",
-          "GK"
-        ]
-      },
-      "up": {
-        "ovr": [
-          25,
-          86
-        ],
-        "psp": [
-          [
-            "Enforcer",
-            1
-          ]
-        ],
-        "ps": [
-          [
-            "Rapid",
-            3
-          ],
-          [
-            "Power Shot",
-            3
-          ],
-          [
-            "Press Proven",
-            3
-          ]
-        ],
-        "stats": {
-          "long_shots": [
-            30,
-            84
-          ],
-          "short_passing": [
-            30,
-            80
-          ],
-          "reactions": [
-            20,
-            87
-          ],
-          "stamina": [
-            30,
-            87
-          ],
-          "sprint_speed": [
-            25,
-            86
-          ],
-          "volleys": [
-            30,
-            85
-          ],
-          "long_passing": [
-            30,
-            80
-          ],
-          "ball_control": [
-            20,
-            84
-          ],
-          "strength": [
-            30,
-            87
-          ],
-          "positioning": [
-            30,
-            84
-          ],
-          "penalties": [
-            30,
-            78
-          ],
-          "curve": [
-            30,
-            86
-          ],
-          "dribbling": [
-            20,
-            84
-          ],
-          "aggression": [
-            30,
-            87
-          ],
-          "finishing": [
-            30,
-            85
-          ],
-          "vision": [
-            15,
-            75
-          ],
-          "agility": [
-            20,
-            82
-          ],
-          "composure": [
-            20,
-            85
-          ],
-          "acceleration": [
-            25,
-            83
-          ],
-          "shot_power": [
-            30,
-            84
-          ],
-          "fk_accuracy": [
-            15,
-            80
-          ],
-          "balance": [
-            20,
-            82
-          ],
-          "jumping": [
-            30,
-            86
-          ]
-        }
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2916-shock-and-awe/",
-        "https://www.fut.gg/evolutions/2707-shock-awe/",
-        "https://futmind.com/articles/23696/ea-sports-fc-27-ultimate-team-shock-awe-evolution-guide-best-players-and-upgrades"
       ]
     },
     {
@@ -5806,6 +4813,240 @@
         "https://fcdata.io/fc27/evolutions/2958-flank-festivities/",
         "https://www.futnext.com/evolutions/flank-festivities/2958"
       ]
+    },
+    {
+      "key": "clean_sheet_lab",
+      "name": "Clean Sheet Lab",
+      "cost": "gratis (treningsleir)",
+      "until": "2027-01-14T18:00Z",
+      "note": "Gratis treningsleir-evo for keepere, to nivåer uten kamper (bare send til treningsleir). Krav (maks 74 OVR, GK, maks 7 PlayStyles, 0 PS+) og alle tall med tak er like hos fcdata og futnext (id 2955). OVR +40 til 82. fcdata viser to PlayStyles per nivå med tak 4 (fire totalt); navnene Cross Claimer, Footwork (nivå 1), Far Throw og Deflector (nivå 2) står bare hos futnext. fcdatas eksempelkort viser GK Kicking 76 etter nivå 2, men oppgraderingslisten hos begge sier tak 75. Frist for å starte 14.1.2027 kl. 18:00 UTC (fcdata «Submit by 14 Jan 2027, 19:00» uten tidssone, fullføres innen 21.1; futnexts nedtelling stemmer). Repeterbar er ikke oppgitt. Tallene er summen.",
+      "req": {
+        "max_ovr": 74,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "GK"
+        ]
+      },
+      "up": {
+        "ovr": [
+          40,
+          82
+        ],
+        "ps": [
+          [
+            "Cross Claimer",
+            4
+          ],
+          [
+            "Footwork",
+            4
+          ],
+          [
+            "Far Throw",
+            4
+          ],
+          [
+            "Deflector",
+            4
+          ]
+        ],
+        "stats": {
+          "gk_positioning": [
+            35,
+            81
+          ],
+          "sprint_speed": [
+            20,
+            55
+          ],
+          "gk_diving": [
+            35,
+            83
+          ],
+          "gk_handling": [
+            35,
+            77
+          ],
+          "acceleration": [
+            20,
+            55
+          ],
+          "reactions": [
+            40,
+            82
+          ],
+          "gk_kicking": [
+            25,
+            75
+          ],
+          "gk_reflexes": [
+            35,
+            84
+          ]
+        }
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2955-clean-sheet-lab/",
+        "https://www.futnext.com/evolutions/clean-sheet-lab/2955"
+      ]
+    },
+    {
+      "key": "the_robot",
+      "name": "The Robot [SP 15]",
+      "cost": "sesongpass 3, gratis (nivå 15)",
+      "until_ukjent": true,
+      "note": "Belønning i gratis Season Pass 3, nivå 15. Fem nivåer, 1 kamp hver. Krav (maks 82 OVR, ST, ikke LW/RW, maks Pace 80, maks 7 PlayStyles, 0 PS+) og alle tall med tak er like hos futnext (2920), FUTWIZ (206) og fodder.gg. Økningen «+40» på alt er slik alle tre viser det (taket styrer). PlayStyle+ Low Driven Shot med tak 1 (nivå 1) står som PS+ hos FUTWIZ og fodder.gg; PlayStyles First Touch, Precision Header og Technical (nivå 2–4) med tak 4 hos FUTWIZ og futnext. Skill moves +2 (maks 3, nivå 1), svakfot +2 (maks 4, nivå 5). Fristen er ukjent: futnext viser bare nedtelling «35d23h» (16.12, samme som Grafter m.fl.), fodder «in 35 days», FUTBIN «1 month». Tallene er summen.",
+      "req": {
+        "max_ovr": 82,
+        "max_pace": 80,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "ST"
+        ],
+        "not_positions": [
+          "LW",
+          "RW"
+        ]
+      },
+      "up": {
+        "ovr": [
+          40,
+          86
+        ],
+        "sm": [
+          2,
+          3
+        ],
+        "wf": [
+          2,
+          4
+        ],
+        "psp": [
+          [
+            "Low Driven Shot",
+            1
+          ]
+        ],
+        "ps": [
+          [
+            "First Touch",
+            4
+          ],
+          [
+            "Precision Header",
+            4
+          ],
+          [
+            "Technical",
+            4
+          ]
+        ],
+        "stats": {
+          "long_shots": [
+            40,
+            85
+          ],
+          "fk_accuracy": [
+            40,
+            60
+          ],
+          "balance": [
+            40,
+            80
+          ],
+          "jumping": [
+            40,
+            79
+          ],
+          "sprint_speed": [
+            40,
+            83
+          ],
+          "volleys": [
+            40,
+            90
+          ],
+          "short_passing": [
+            40,
+            84
+          ],
+          "reactions": [
+            40,
+            88
+          ],
+          "heading_accuracy": [
+            40,
+            95
+          ],
+          "positioning": [
+            40,
+            90
+          ],
+          "penalties": [
+            40,
+            89
+          ],
+          "long_passing": [
+            40,
+            75
+          ],
+          "ball_control": [
+            40,
+            87
+          ],
+          "strength": [
+            40,
+            83
+          ],
+          "finishing": [
+            40,
+            90
+          ],
+          "vision": [
+            40,
+            79
+          ],
+          "curve": [
+            40,
+            66
+          ],
+          "dribbling": [
+            40,
+            83
+          ],
+          "aggression": [
+            40,
+            76
+          ],
+          "acceleration": [
+            40,
+            81
+          ],
+          "shot_power": [
+            40,
+            86
+          ],
+          "crossing": [
+            40,
+            67
+          ],
+          "agility": [
+            40,
+            86
+          ],
+          "composure": [
+            40,
+            93
+          ]
+        }
+      },
+      "sources": [
+        "https://www.futnext.com/evolutions/the-robot/2920",
+        "https://www.futwiz.com/evolutions/the-robot/206",
+        "https://fodder.gg/evolutions/the-robot-2920"
+      ]
     }
   ],
   "_hoppet_over": [
@@ -5918,11 +5159,6 @@
       "navn": "Tiki Taka+",
       "grunn": "PlayStyle+-evo med ett nivå (PS+ Tiki Taka, tak 1; maks 83 OVR, 0 PS+ hos futnext og FUTBIN). futnext viser et rarity-ikon uten å si hvilket, så rarity-kravet er uklart. Hoppet over som de andre PlayStyle+-evoene.",
       "dato": "2026-12-10"
-    },
-    {
-      "navn": "The Robot [SP 15]",
-      "grunn": "Krav (maks 82 OVR, ST, ikke LW/RW, maks Pace 80, 7 PS, 0 PS+) er like hos FUT.GG, FUTWIZ og futnext (id 2920). Tallene for nivåene er fortsatt ikke sikre: futnext-detaljsiden viser bare sluttall med en åpenbart feil økning («+40» på alt) og PlayStyles uten sikkert tak, og fcdata-, FUT.GG- og FUTWIZ-detaljsidene kunne ikke hentes (sist prøvd 15.12). Sjekkes neste kjøring.",
-      "dato": "2026-12-15"
     },
     {
       "navn": "Gamechanger+ [SP 28] / Rapid+ [SP+ 28]",
