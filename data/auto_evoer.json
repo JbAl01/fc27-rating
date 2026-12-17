@@ -1,6 +1,6 @@
 {
   "_info": "Evoer lagt inn av den daglige sjekken (Claude). Hver evo er sjekket mot minst to kilder, se sources. Din egen data/mine_evoer.json overstyrer evoer med samme key. Sjekk med: py -m fcrating evo-sjekk",
-  "_sjekket": "2026-12-16T19:30:00Z",
+  "_sjekket": "2026-12-17T19:30:00Z",
   "evos": [
     {
       "key": "quick_step_ps",
@@ -24,128 +24,6 @@
         "https://www.futbin.com/27/evolutions/52/quick-step",
         "https://www.futnext.com/evolutions/quick-step/2747"
       ]
-    },
-    {
-      "key": "composed_stopper",
-      "name": "Composed Stopper",
-      "cost": "125 Champions-tokens (Token Store)",
-      "note": "Koster 125 Champions-tokens i Token Store (fcdata, FUT.GG); rettet fra «gratis» 1.11. Fristen 10.12 kl. 18:00 står hos fcdata (start og fullføring), og futevolution sier også 10.12. Ingen kilde sier når tokenbutikken stenger. Krav og tall er like hos FUT.GG (per nivå) og futevolution (summer). Navnene på PlayStylene (Block og Bruiser) står bare hos futevolution; FUT.GG og fcdata viser to PlayStyles (nivå 2 og 3) med tak 4. Hvilken som kommer på hvilket nivå er ikke oppgitt. fcdata utelukker også GK. Repeterbar, roller, svakfot og skill moves er ikke nevnt. Tallene er summen etter alle fire nivåer.",
-      "req": {
-        "max_ovr": 83,
-        "max_pace": 82,
-        "max_ps": 7,
-        "positions": [
-          "CB"
-        ],
-        "not_positions": [
-          "CDM",
-          "GK"
-        ]
-      },
-      "up": {
-        "ovr": [
-          10,
-          85
-        ],
-        "ps": [
-          [
-            "Block",
-            4
-          ],
-          [
-            "Bruiser",
-            4
-          ]
-        ],
-        "stats": {
-          "sprint_speed": [
-            8,
-            78
-          ],
-          "agility": [
-            5,
-            75
-          ],
-          "dribbling": [
-            5,
-            75
-          ],
-          "def_awareness": [
-            12,
-            85
-          ],
-          "stamina": [
-            12,
-            80
-          ],
-          "vision": [
-            10,
-            80
-          ],
-          "balance": [
-            10,
-            80
-          ],
-          "composure": [
-            12,
-            83
-          ],
-          "standing_tackle": [
-            10,
-            85
-          ],
-          "strength": [
-            10,
-            86
-          ],
-          "short_passing": [
-            10,
-            82
-          ],
-          "reactions": [
-            12,
-            83
-          ],
-          "interceptions": [
-            10,
-            84
-          ],
-          "sliding_tackle": [
-            10,
-            84
-          ],
-          "aggression": [
-            10,
-            82
-          ],
-          "acceleration": [
-            8,
-            78
-          ],
-          "long_passing": [
-            10,
-            78
-          ],
-          "ball_control": [
-            5,
-            75
-          ],
-          "heading_accuracy": [
-            10,
-            82
-          ],
-          "jumping": [
-            12,
-            86
-          ]
-        }
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2806-composed-stopper/",
-        "https://www.fut.gg/evolutions/2606-composed-stopper/",
-        "https://www.futevolution.com/news/fc-27-composed-stopper-evolution-guide"
-      ],
-      "until": "2026-12-10T18:00Z"
     },
     {
       "key": "wicked_winger",
@@ -304,123 +182,6 @@
       ]
     },
     {
-      "key": "dual_identity",
-      "name": "Dual Identity",
-      "cost": "sesongpass, premium (nivå 14)",
-      "premium": true,
-      "until": "2026-12-10T18:00Z",
-      "note": "Belønning i Premium Season Pass nivå 14. Krav og økninger per nivå er like hos FUTBIN og futevolution. Takene (maks-tallene) står bare hos FUTBIN. Fristen 10.12 kl. 18:00 står hos futevolution («Submit by Dec 10, 06:00 PM»); FUTBIN sier bare «1 month». Svakfot +1 (maks 4) og PlayStyle Intercept med tak 3 på nivå 4 står bare hos FUTBIN. FUTBIN-teksten nevner «to taktiske veier», men begge kildene viser bare én vei med fire nivåer. Ikke repeterbar (futevolution). Tallene er summen etter alle fire nivåer.",
-      "req": {
-        "max_ovr": 82,
-        "max_pace": 84,
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "CAM",
-          "CM",
-          "CDM"
-        ],
-        "not_positions": [
-          "CB",
-          "ST"
-        ]
-      },
-      "up": {
-        "ovr": [
-          10,
-          85
-        ],
-        "wf": [
-          1,
-          4
-        ],
-        "ps": [
-          [
-            "Intercept",
-            3
-          ]
-        ],
-        "stats": {
-          "agility": [
-            6,
-            82
-          ],
-          "ball_control": [
-            6,
-            82
-          ],
-          "short_passing": [
-            20,
-            85
-          ],
-          "vision": [
-            20,
-            85
-          ],
-          "acceleration": [
-            6,
-            80
-          ],
-          "balance": [
-            6,
-            82
-          ],
-          "crossing": [
-            20,
-            86
-          ],
-          "dribbling": [
-            6,
-            83
-          ],
-          "long_passing": [
-            20,
-            85
-          ],
-          "curve": [
-            20,
-            85
-          ],
-          "reactions": [
-            6,
-            81
-          ],
-          "fk_accuracy": [
-            20,
-            84
-          ],
-          "sprint_speed": [
-            6,
-            81
-          ],
-          "composure": [
-            6,
-            82
-          ],
-          "interceptions": [
-            10,
-            83
-          ],
-          "def_awareness": [
-            10,
-            82
-          ],
-          "sliding_tackle": [
-            10,
-            82
-          ],
-          "standing_tackle": [
-            10,
-            83
-          ]
-        }
-      },
-      "sources": [
-        "https://www.futbin.com/27/evolutions/113/dual-identity",
-        "https://www.futevolution.com/evolutions/template/2616-dual-identity-sp-14"
-      ]
-    },
-    {
       "key": "glue_or_genius",
       "name": "Glue or Genius",
       "cost": "sesongpass, standard (nivå 28)",
@@ -502,98 +263,6 @@
         "https://www.fut.gg/evolutions/2630-pinged-pass/",
         "https://www.futnext.com/evolutions"
       ]
-    },
-    {
-      "key": "line_of_sight",
-      "name": "Line of Sight",
-      "cost": "sesongpass, standard (nivå 7)",
-      "until": "2026-12-10T18:00Z",
-      "note": "Keeper-evo i Standard Season Pass, nivå 7 (FUT.GG, futevolution; Destructoid: Season 2 Pass, premium trengs ikke). Krav og tall er like hos FUT.GG og Destructoid. Fristen «Submit by Dec 10, 06:00 PM» står bare hos futevolution (FUT.GG og Destructoid har ingen dato); futevolution sine nivåtall er ufullstendige og ble ikke brukt. Navnet Footwork står bare hos Destructoid («Footwork|3»); FUT.GG viser bare det umerkede tallet 3 på nivå 2. Positioning er keeper-posisjonering. Repeterbar, roller, svakfot og skill moves er ikke oppgitt. Tallene er summen etter begge nivåer.",
-      "req": {
-        "max_ovr": 80,
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "GK"
-        ]
-      },
-      "up": {
-        "ovr": [
-          40,
-          83
-        ],
-        "ps": [
-          [
-            "Footwork",
-            3
-          ]
-        ],
-        "stats": {
-          "reactions": [
-            35,
-            79
-          ],
-          "gk_kicking": [
-            40,
-            81
-          ],
-          "gk_reflexes": [
-            40,
-            82
-          ],
-          "gk_positioning": [
-            40,
-            81
-          ],
-          "gk_diving": [
-            40,
-            83
-          ],
-          "gk_handling": [
-            40,
-            84
-          ]
-        }
-      },
-      "sources": [
-        "https://www.fut.gg/evolutions/2609-line-of-sight-sp-7/",
-        "https://www.destructoid.com/best-players-for-fc-27-line-of-sight-evolution/",
-        "https://www.futevolution.com/evolutions/template/2609-line-of-sight-sp-7",
-        "https://www.futnext.com/evolutions/line-of-sight/2825"
-      ]
-    },
-    {
-      "key": "clinical_or_technical",
-      "name": "Clinical or Technical?",
-      "cost": "sesongpass, premium (nivå 28)",
-      "until": "2026-12-10T18:00Z",
-      "note": "Belønning i Premium Season Pass nivå 28 (SP+ 28). Kravene (maks 85 OVR, ingen PlayStyle+) er like hos fcdata, FUTWIZ og FUT.GG. Ett nivå med valg mellom to PlayStyle+, ingen andre tall. Navnene: Finesse Shot+ (futevolution, FUTWIZ-guiden, ikonnavn på FUTWIZ-evosiden) og Technical+ (FUTWIZ-guiden og ikonnavn på FUTWIZ-evosiden); fcdata viser bare «1 PlayStyle+». Fristen 10.12 kl. 18:00 står hos fcdata.",
-      "req": {
-        "max_ovr": 85,
-        "max_psp": 0
-      },
-      "up": {
-        "paths": [
-          {
-            "label": "Valg A: Finesse Shot+",
-            "psp": [
-              "Finesse Shot"
-            ]
-          },
-          {
-            "label": "Valg B: Technical+",
-            "psp": [
-              "Technical"
-            ]
-          }
-        ]
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2805-clinical-or-technical-sp-28/",
-        "https://www.futwiz.com/evolutions/clinical-or-technical/133",
-        "https://www.futwiz.com/guides/fc-27-season-2-evolutions"
-      ],
-      "premium": true
     },
     {
       "key": "luiz_legacy",
@@ -1475,152 +1144,6 @@
         "https://www.futnext.com/evolutions/struck-by-lightning/2942",
         "https://fcdata.io/fc27/evolutions/2898-struck-by-lightning/",
         "https://futmind.com/articles/23254/ea-sports-fc-27-ultimate-team-struck-by-lightning-evolution-guide"
-      ]
-    },
-    {
-      "key": "lightning_in_a_bottle",
-      "name": "Lightning in a Bottle",
-      "cost": "gratis",
-      "until": "2026-12-10T18:00Z",
-      "note": "Thunderstruck-evo for CAM/CM, fem nivåer. Krav (maks 83 OVR, CAM/CM, ikke CDM/LM/RM, maks Pace 85, maks 7 PlayStyles, ingen PlayStyle+) og alle tall med tak er like hos fcdata, FUT.GG og futmind. fcdata utelukker også GK. PlayStyles Long Ball Pass (nivå 2), Finesse Shot (nivå 3) og Tiki Taka (nivå 4) er bare navngitt hos futmind; fcdata og FUT.GG viser bare taket 3. Frist 10.12 kl. 18:00 UTC, fullføres innen 17.12 (futmind; fcdata «10 Dec 2026, 19:00» uten tidssone). 7 kamper. Repeterbar ikke oppgitt. Tallene er summen etter alle nivåer.",
-      "req": {
-        "max_ovr": 83,
-        "max_pace": 85,
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "CAM",
-          "CM"
-        ],
-        "not_positions": [
-          "CDM",
-          "LM",
-          "RM",
-          "GK"
-        ]
-      },
-      "up": {
-        "ovr": [
-          25,
-          86
-        ],
-        "wf": [
-          2,
-          3
-        ],
-        "sm": [
-          2,
-          4
-        ],
-        "ps": [
-          [
-            "Long Ball Pass",
-            3
-          ],
-          [
-            "Finesse Shot",
-            3
-          ],
-          [
-            "Tiki Taka",
-            3
-          ]
-        ],
-        "stats": {
-          "sprint_speed": [
-            25,
-            84
-          ],
-          "vision": [
-            30,
-            87
-          ],
-          "curve": [
-            30,
-            87
-          ],
-          "dribbling": [
-            30,
-            88
-          ],
-          "aggression": [
-            20,
-            77
-          ],
-          "positioning": [
-            20,
-            81
-          ],
-          "crossing": [
-            30,
-            84
-          ],
-          "agility": [
-            30,
-            86
-          ],
-          "composure": [
-            30,
-            83
-          ],
-          "finishing": [
-            20,
-            80
-          ],
-          "fk_accuracy": [
-            30,
-            87
-          ],
-          "balance": [
-            30,
-            87
-          ],
-          "jumping": [
-            20,
-            77
-          ],
-          "shot_power": [
-            20,
-            81
-          ],
-          "short_passing": [
-            30,
-            86
-          ],
-          "reactions": [
-            30,
-            84
-          ],
-          "stamina": [
-            20,
-            82
-          ],
-          "acceleration": [
-            30,
-            84
-          ],
-          "long_shots": [
-            20,
-            81
-          ],
-          "long_passing": [
-            30,
-            86
-          ],
-          "ball_control": [
-            30,
-            86
-          ],
-          "strength": [
-            20,
-            77
-          ]
-        }
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2918-lightning-in-a-bottle/",
-        "https://www.fut.gg/evolutions/2710-lightning-in-a-bottle/",
-        "https://futmind.com/articles/23785/lightning-in-a-bottle-evolution-guide-best-players-requirements-and-upgrades-in-ea-sports-fc-27-ulti"
       ]
     },
     {
@@ -5046,6 +4569,109 @@
         "https://www.futnext.com/evolutions/the-robot/2920",
         "https://www.futwiz.com/evolutions/the-robot/206",
         "https://fodder.gg/evolutions/the-robot-2920"
+      ]
+    },
+    {
+      "key": "overlap_express",
+      "name": "Overlap Express",
+      "cost": "gratis",
+      "until": "2026-12-27T18:00Z",
+      "note": "Ny gratis evo for LB/RB, tre nivåer (2+1+1 kamper i Squad Battles, min. Semi-Pro). Krav (maks 83 OVR, LB eller RB, ikke CB, maks Pace 90, maks 7 PlayStyles, 0 PS+) og alle attributter med økning og tak er like hos fcdata og futnext; fcdata utelukker også GK. OVR +7 (maks 84) og skill moves +2 (maks 4) hos begge. Tre PlayStyles (én per nivå, tak 4): antall og tak hos fcdata, navnene (Incisive Pass, Rapid, Jockey) bare hos futnext. Frist for å starte 27.12 kl. 18:00 UTC (fcdata «27 Dec 2026, 19:00» uten tidssone, stemmer med futnexts nedtelling 9d23h), fullføres innen 3.1.2027. Svakfot og repeterbar er ikke oppgitt. Tallene er summen.",
+      "req": {
+        "max_ovr": 83,
+        "max_pace": 90,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "LB",
+          "RB"
+        ],
+        "not_positions": [
+          "CB",
+          "GK"
+        ]
+      },
+      "up": {
+        "ovr": [
+          7,
+          84
+        ],
+        "sm": [
+          2,
+          4
+        ],
+        "ps": [
+          [
+            "Incisive Pass",
+            4
+          ],
+          [
+            "Rapid",
+            4
+          ],
+          [
+            "Jockey",
+            4
+          ]
+        ],
+        "stats": {
+          "vision": [
+            20,
+            81
+          ],
+          "short_passing": [
+            20,
+            84
+          ],
+          "interceptions": [
+            20,
+            84
+          ],
+          "standing_tackle": [
+            20,
+            83
+          ],
+          "acceleration": [
+            20,
+            88
+          ],
+          "crossing": [
+            20,
+            84
+          ],
+          "long_passing": [
+            20,
+            82
+          ],
+          "heading_accuracy": [
+            20,
+            83
+          ],
+          "sliding_tackle": [
+            20,
+            82
+          ],
+          "sprint_speed": [
+            20,
+            88
+          ],
+          "fk_accuracy": [
+            20,
+            82
+          ],
+          "curve": [
+            20,
+            80
+          ],
+          "def_awareness": [
+            20,
+            82
+          ]
+        }
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2959-overlap-express/",
+        "https://www.futnext.com/evolutions/overlap-express/2959"
       ]
     }
   ],
