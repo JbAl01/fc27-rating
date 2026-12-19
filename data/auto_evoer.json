@@ -1,6 +1,6 @@
 {
   "_info": "Evoer lagt inn av den daglige sjekken (Claude). Hver evo er sjekket mot minst to kilder, se sources. Din egen data/mine_evoer.json overstyrer evoer med samme key. Sjekk med: py -m fcrating evo-sjekk",
-  "_sjekket": "2026-12-18T19:30:00Z",
+  "_sjekket": "2026-12-19T19:30:00Z",
   "evos": [
     {
       "key": "quick_step_ps",
@@ -4263,6 +4263,522 @@
         "https://fcdata.io/fc27/evolutions/2959-overlap-express/",
         "https://www.futnext.com/evolutions/overlap-express/2959"
       ]
+    },
+    {
+      "key": "blizzard_architect",
+      "name": "Blizzard Architect",
+      "cost": "40 000 mynter / 150 FC Points",
+      "until": "2026-12-28T18:00Z",
+      "note": "Ny evo for CM/CAM, fem nivåer (1 kamp per nivå i alle moduser). Krav (maks 84 OVR, CM eller CAM, maks Pace 88, maks 7 PlayStyles, 0 PS+) og alle attributter med økning og tak er like hos fcdata og futnext. OVR +35 (maks 87), svakfot +2 (maks 4) og skill moves +2 (maks 4) hos begge. Nivå 1 gir én PlayStyle+ (tak 1) og nivå 2–5 én PlayStyle hver (tak 4): antall og tak hos fcdata, navnene (Incisive Pass+ på nivå 1; Technical, Pinged Pass, Low Driven Shot, Finesse Shot) bare hos futnext, som ikke merker hvilken som er PS+; nivå 1 er tolket som PS+ ut fra fcdata. Frist for å starte 28.12 kl. 18:00 UTC (fcdata «28 Dec 2026, 19:00» uten tidssone, stemmer med futnexts nedtelling), fullføres innen 4.1.2027. Repeterbar er ikke oppgitt. Tallene er summen.",
+      "req": {
+        "max_ovr": 84,
+        "max_pace": 88,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "CM",
+          "CAM"
+        ]
+      },
+      "up": {
+        "ovr": [
+          35,
+          87
+        ],
+        "wf": [
+          2,
+          4
+        ],
+        "sm": [
+          2,
+          4
+        ],
+        "psp": [
+          [
+            "Incisive Pass",
+            1
+          ]
+        ],
+        "ps": [
+          [
+            "Technical",
+            4
+          ],
+          [
+            "Pinged Pass",
+            4
+          ],
+          [
+            "Low Driven Shot",
+            4
+          ],
+          [
+            "Finesse Shot",
+            4
+          ]
+        ],
+        "stats": {
+          "shot_power": [
+            32,
+            83
+          ],
+          "crossing": [
+            35,
+            85
+          ],
+          "agility": [
+            38,
+            86
+          ],
+          "composure": [
+            35,
+            86
+          ],
+          "acceleration": [
+            30,
+            87
+          ],
+          "long_shots": [
+            34,
+            86
+          ],
+          "fk_accuracy": [
+            35,
+            85
+          ],
+          "balance": [
+            38,
+            86
+          ],
+          "stamina": [
+            38,
+            87
+          ],
+          "sprint_speed": [
+            30,
+            87
+          ],
+          "volleys": [
+            32,
+            85
+          ],
+          "short_passing": [
+            40,
+            90
+          ],
+          "reactions": [
+            35,
+            85
+          ],
+          "aggression": [
+            30,
+            82
+          ],
+          "positioning": [
+            35,
+            87
+          ],
+          "penalties": [
+            32,
+            85
+          ],
+          "long_passing": [
+            38,
+            87
+          ],
+          "ball_control": [
+            40,
+            86
+          ],
+          "finishing": [
+            35,
+            85
+          ],
+          "vision": [
+            40,
+            90
+          ],
+          "curve": [
+            40,
+            88
+          ],
+          "dribbling": [
+            35,
+            86
+          ]
+        }
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2964-blizzard-architect/",
+        "https://www.futnext.com/evolutions/blizzard-architect/2964"
+      ]
+    },
+    {
+      "key": "frozen_fury",
+      "name": "Frozen Fury",
+      "cost": "gratis",
+      "until": "2026-12-29T18:00Z",
+      "note": "Ny gratis evo for ST, fem nivåer (1+1+1+2+2 kamper i Squad Battles min. Semi-Pro, eller Rush/Rivals/Champions/Live Events). Krav (maks 83 OVR, ST, ikke LM/RM, Acceleration maks 87, Sprint Speed maks 87, maks 7 PlayStyles, 0 PS+) og alle attributter med økning og tak er like hos fcdata og futnext; fcdata utelukker også GK. OVR +12 (maks 86), svakfot +2 (maks 4) og skill moves +2 (maks 4) hos begge. Nivå 1 gir én PlayStyle+ (tak 1), nivå 2 og 3 én PlayStyle hver (tak 4): antall og tak hos fcdata. Navnene bare hos futnext: Finesse Shot på nivå 1 (tolket som PS+), og Quick Step og Press Proven uten at siden sier hvilket nivå som gir hvilken. Frist for å starte 29.12 kl. 18:00 UTC (fcdata «29 Dec 2026, 19:00» uten tidssone, stemmer med futnexts nedtelling), fullføres innen 5.1.2027. Repeterbar er ikke oppgitt. Tallene er summen.",
+      "req": {
+        "max_ovr": 83,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "ST"
+        ],
+        "not_positions": [
+          "LM",
+          "RM",
+          "GK"
+        ],
+        "max_stats": {
+          "acceleration": 87,
+          "sprint_speed": 87
+        }
+      },
+      "up": {
+        "ovr": [
+          12,
+          86
+        ],
+        "wf": [
+          2,
+          4
+        ],
+        "sm": [
+          2,
+          4
+        ],
+        "psp": [
+          [
+            "Finesse Shot",
+            1
+          ]
+        ],
+        "ps": [
+          [
+            "Quick Step",
+            4
+          ],
+          [
+            "Press Proven",
+            4
+          ]
+        ],
+        "stats": {
+          "volleys": [
+            12,
+            85
+          ],
+          "agility": [
+            15,
+            84
+          ],
+          "composure": [
+            15,
+            85
+          ],
+          "aggression": [
+            10,
+            75
+          ],
+          "positioning": [
+            15,
+            86
+          ],
+          "penalties": [
+            15,
+            87
+          ],
+          "balance": [
+            12,
+            84
+          ],
+          "heading_accuracy": [
+            15,
+            85
+          ],
+          "finishing": [
+            15,
+            87
+          ],
+          "vision": [
+            12,
+            80
+          ],
+          "reactions": [
+            12,
+            82
+          ],
+          "jumping": [
+            15,
+            86
+          ],
+          "acceleration": [
+            12,
+            86
+          ],
+          "shot_power": [
+            12,
+            87
+          ],
+          "short_passing": [
+            12,
+            80
+          ],
+          "ball_control": [
+            15,
+            86
+          ],
+          "stamina": [
+            15,
+            85
+          ],
+          "sprint_speed": [
+            12,
+            87
+          ],
+          "long_shots": [
+            12,
+            84
+          ],
+          "curve": [
+            15,
+            85
+          ],
+          "dribbling": [
+            12,
+            83
+          ],
+          "strength": [
+            12,
+            80
+          ]
+        }
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2968-frozen-fury/",
+        "https://www.futnext.com/evolutions/frozen-fury/2968"
+      ]
+    },
+    {
+      "key": "frozen_backline_1",
+      "name": "Frozen Backline I",
+      "cost": "gratis",
+      "until": "2027-01-04T18:00Z",
+      "unchecked": "krever minst 50 i Defending (hovedtall), som Evo Lab ikke kan sjekke",
+      "note": "Ny gratis evo for LB/RB/CB, fem nivåer (1 kamp per nivå i Squad Battles min. Semi-Pro, eller Rush/Rivals/Champions/Live Events). Krav (maks 84 OVR, LB, RB eller CB, ikke CDM/CM, maks Pace 86, minst 50 Defending, maks 7 PlayStyles, 0 PS+) og alle attributter med økning og tak, også de tre valgene på nivå 5, er like hos fcdata og futnext; fcdata utelukker også GK. OVR +40 (maks 85) hos futnext, fcdata viser OVR til 85; svakfot +2 (maks 3) hos begge. Hvert valg på nivå 5 gir én PlayStyle (tak 4) ifølge fcdata; navnene (A Tiki Taka, B Block, C Relentless) bare hos futnext. futnext viser også Tiki Taka ved nivå 1, men fcdata har ingen PlayStyle der, så den er utelatt. Minst 50 Defending kan ikke sjekkes av Evo Lab. Frist for å starte 4.1.2027 kl. 18:00 UTC (fcdata «4 Jan 2027, 19:00» uten tidssone, stemmer med futnexts nedtelling), fullføres innen 11.1.2027. Navnet tyder på at det kommer en Frozen Backline II. Repeterbar er ikke oppgitt. Tallene er summen.",
+      "req": {
+        "max_ovr": 84,
+        "max_pace": 86,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "LB",
+          "RB",
+          "CB"
+        ],
+        "not_positions": [
+          "CDM",
+          "CM",
+          "GK"
+        ]
+      },
+      "up": {
+        "ovr": [
+          40,
+          85
+        ],
+        "wf": [
+          2,
+          3
+        ],
+        "stats": {
+          "crossing": [
+            50,
+            85
+          ],
+          "curve": [
+            50,
+            80
+          ],
+          "ball_control": [
+            30,
+            78
+          ],
+          "heading_accuracy": [
+            35,
+            83
+          ],
+          "jumping": [
+            35,
+            83
+          ],
+          "acceleration": [
+            50,
+            80
+          ],
+          "fk_accuracy": [
+            50,
+            82
+          ],
+          "agility": [
+            30,
+            78
+          ],
+          "dribbling": [
+            30,
+            80
+          ],
+          "def_awareness": [
+            35,
+            82
+          ],
+          "stamina": [
+            40,
+            84
+          ],
+          "sprint_speed": [
+            50,
+            80
+          ],
+          "short_passing": [
+            50,
+            82
+          ],
+          "balance": [
+            30,
+            80
+          ],
+          "composure": [
+            30,
+            78
+          ],
+          "standing_tackle": [
+            35,
+            84
+          ],
+          "strength": [
+            35,
+            84
+          ],
+          "vision": [
+            50,
+            85
+          ],
+          "long_passing": [
+            50,
+            84
+          ],
+          "reactions": [
+            35,
+            78
+          ],
+          "interceptions": [
+            35,
+            85
+          ],
+          "sliding_tackle": [
+            35,
+            78
+          ],
+          "aggression": [
+            40,
+            82
+          ]
+        },
+        "paths": [
+          {
+            "label": "Valg A: pasning og teknikk (Tiki Taka)",
+            "ps": [
+              [
+                "Tiki Taka",
+                4
+              ]
+            ],
+            "stats": {
+              "short_passing": [
+                10,
+                85
+              ],
+              "curve": [
+                10,
+                85
+              ],
+              "agility": [
+                10,
+                83
+              ],
+              "reactions": [
+                10,
+                83
+              ],
+              "ball_control": [
+                10,
+                84
+              ]
+            }
+          },
+          {
+            "label": "Valg B: forsvar (Block)",
+            "ps": [
+              [
+                "Block",
+                4
+              ]
+            ],
+            "stats": {
+              "def_awareness": [
+                5,
+                85
+              ],
+              "standing_tackle": [
+                5,
+                85
+              ],
+              "sliding_tackle": [
+                5,
+                82
+              ],
+              "stamina": [
+                5,
+                86
+              ],
+              "strength": [
+                5,
+                85
+              ]
+            }
+          },
+          {
+            "label": "Valg C: fart (Relentless)",
+            "ps": [
+              [
+                "Relentless",
+                4
+              ]
+            ],
+            "stats": {
+              "acceleration": [
+                5,
+                85
+              ],
+              "sprint_speed": [
+                5,
+                85
+              ],
+              "stamina": [
+                7,
+                84
+              ]
+            }
+          }
+        ]
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2967-frozen-backline-i/",
+        "https://www.futnext.com/evolutions/frozen-backline-i/2967"
+      ]
     }
   ],
   "_hoppet_over": [
@@ -4387,9 +4903,14 @@
       "dato": "2026-12-12"
     },
     {
-      "navn": "Blizzard Architect / Frozen Backline I",
-      "grunn": "Bare futnext har dem (Blizzard Architect: 40 000 mynter/150 points, CM/CAM, maks 84 OVR, frist ca. 28.12; Frozen Backline I: gratis, LB/RB/CB, maks 84 OVR, frist ca. 4.1.2027). Verken fcdata, FUTBIN, futevolution, FUTWIZ eller FUT.GG viser dem ennå, og futnext er ikke en kilde som kan brukes alene. Trolig nye/kommende evoer; sjekkes igjen neste kjøring.",
-      "dato": "2026-12-18"
+      "navn": "Magnetic Boot",
+      "grunn": "Bare futnext har den (gratis, maks 83 OVR, maks 4 PlayStyles, ett nivå), og siden viser bare PlayStyle-ikoner (Technical, Rapid, Trickster, First Touch, Press Proven) og et umerket «5», ingen tall eller hva valget gir. fcdata viser den ikke.",
+      "dato": "2026-12-19"
+    },
+    {
+      "navn": "Snowfall / Green Fire / Green Lightning / Prism Lights / Winter Wildcards Premium Badge",
+      "grunn": "Bare kortdesign/merke, ingen krav og ingen tall (fcdata, futnext).",
+      "dato": "2026-12-19"
     }
   ]
 }
