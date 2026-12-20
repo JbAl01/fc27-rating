@@ -1,6 +1,6 @@
 {
   "_info": "Evoer lagt inn av den daglige sjekken (Claude). Hver evo er sjekket mot minst to kilder, se sources. Din egen data/mine_evoer.json overstyrer evoer med samme key. Sjekk med: py -m fcrating evo-sjekk",
-  "_sjekket": "2026-12-19T19:30:00Z",
+  "_sjekket": "2026-12-20T19:30:00Z",
   "evos": [
     {
       "key": "quick_step_ps",
@@ -4779,6 +4779,133 @@
         "https://fcdata.io/fc27/evolutions/2967-frozen-backline-i/",
         "https://www.futnext.com/evolutions/frozen-backline-i/2967"
       ]
+    },
+    {
+      "key": "frozen_backline_2",
+      "name": "Frozen Backline II",
+      "cost": "gratis",
+      "until": "2027-01-04T18:00Z",
+      "note": "Steg 2 av 3 i den gratis Winter Wildcards-evoen for forsvarere (kom 20.12). Krav (OVR nøyaktig 85, maks 7 PlayStyles, 0 PlayStyle+) er like hos fcdata og FUT.GGs liste. fcdata viser den som steg 2 etter Frozen Backline I med et rarity-krav (137), så den er lagt inn som krav om Frozen Backline I først (timesaver.gg: del 2 tar kortet fra 85 til 86). Tallene for alle nivåer er bare fra fcdatas evoside (eneste kilde med tall da den ble lagt inn): nivå 1 og 2 + nivå 3 med tre valg. Hvert valg gir også én PlayStyle (tak 4), men ingen kilde navngir dem ennå, så PlayStyles er utelatt. Skill moves +2 (maks 3) på nivå 2 er fra fcdata. Frist for å starte 4.1.2027 kl. 18:00 UTC (fcdata), fullføres innen 11.1.2027. Repeterbar er ikke oppgitt. Neste kjøring bør sjekke tallene mot en andre kilde. Tallene er summen.",
+      "req": {
+        "min_ovr": 85,
+        "max_ovr": 85,
+        "max_ps": 7,
+        "max_psp": 0,
+        "requires_evo": "frozen_backline_1"
+      },
+      "up": {
+        "ovr": [
+          1,
+          86
+        ],
+        "sm": [
+          2,
+          3
+        ],
+        "stats": {
+          "reactions": [
+            2,
+            82
+          ],
+          "composure": [
+            4,
+            83
+          ],
+          "standing_tackle": [
+            1,
+            85
+          ],
+          "stamina": [
+            1,
+            85
+          ],
+          "agility": [
+            2,
+            80
+          ],
+          "ball_control": [
+            2,
+            80
+          ],
+          "def_awareness": [
+            2,
+            84
+          ],
+          "sliding_tackle": [
+            2,
+            82
+          ]
+        },
+        "paths": [
+          {
+            "label": "Valg A: pasning og fysikk",
+            "stats": {
+              "short_passing": [
+                3,
+                86
+              ],
+              "long_passing": [
+                3,
+                87
+              ],
+              "strength": [
+                3,
+                87
+              ],
+              "aggression": [
+                3,
+                87
+              ]
+            }
+          },
+          {
+            "label": "Valg B: forsvar og hodespill",
+            "stats": {
+              "interceptions": [
+                2,
+                87
+              ],
+              "heading_accuracy": [
+                3,
+                86
+              ],
+              "def_awareness": [
+                2,
+                87
+              ],
+              "jumping": [
+                3,
+                86
+              ]
+            }
+          },
+          {
+            "label": "Valg C: fart",
+            "stats": {
+              "acceleration": [
+                2,
+                86
+              ],
+              "sprint_speed": [
+                2,
+                86
+              ],
+              "sliding_tackle": [
+                4,
+                86
+              ],
+              "stamina": [
+                2,
+                87
+              ]
+            }
+          }
+        ]
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2969-frozen-backline-ii/",
+        "https://www.fut.gg/evolutions/"
+      ]
     }
   ],
   "_hoppet_over": [
@@ -4911,6 +5038,11 @@
       "navn": "Snowfall / Green Fire / Green Lightning / Prism Lights / Winter Wildcards Premium Badge",
       "grunn": "Bare kortdesign/merke, ingen krav og ingen tall (fcdata, futnext).",
       "dato": "2026-12-19"
+    },
+    {
+      "navn": "Winter Retreat",
+      "grunn": "Ny gratis evo for LW/RW (maks 82 OVR, maks 4 posisjoner, maks 7 PS, 0 PS+; krav like hos fcdata og FUT.GGs liste, frist 30.12 ifølge fcdata). Bare fcdata har tall, og siden er rotete (økninger som «+65 Defensive Awareness», «1 new position» to ganger, uklar PS+). Venter på en andre kilde med tall.",
+      "dato": "2026-12-20"
     }
   ]
 }
