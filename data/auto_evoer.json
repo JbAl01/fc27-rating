@@ -1,6 +1,6 @@
 {
   "_info": "Evoer lagt inn av den daglige sjekken (Claude). Hver evo er sjekket mot minst to kilder, se sources. Din egen data/mine_evoer.json overstyrer evoer med samme key. Sjekk med: py -m fcrating evo-sjekk",
-  "_sjekket": "2026-12-21T18:30:00Z",
+  "_sjekket": "2026-12-22T18:15:00Z",
   "evos": [
     {
       "key": "quick_step_ps",
@@ -1366,127 +1366,6 @@
       "sources": [
         "https://fcdata.io/fc27/evolutions/2931-la-pausa/",
         "https://nokafut.com/en/fc27/evolution/2931-la-pausa"
-      ]
-    },
-    {
-      "key": "studge_shuffle",
-      "name": "Studge Shuffle",
-      "cost": "30 000 mynter / 150 FC Points",
-      "until": "2026-12-15T18:00Z",
-      "note": "ST-evo, fire nivåer, én kamp per nivå. Krav (maks 82 OVR, ST, maks Pace 90, maks 7 PlayStyles, 0 PlayStyle+) og alle attributter med tak, OVR +7 til 85 og svakfot +2 til 4 er like hos fcdata og futmind (artikkel og evoside). Kostnad 30 000 mynter / 150 points hos fcdata og futmind-evosiden (futmind-artikkelen nevner ingen kostnad). PlayStyle+ Gamechanger (nivå 1, tak 1 hos fcdata), PlayStyles Quick Step (nivå 2) og Press Proven (nivå 3), tak 4 (fcdata og futmind). Frist for å starte 15.12 kl. 18:00 UTC, fullføres innen 22.12 (futmind; fcdata «15 Dec 2026, 19:00» uten tidssone). Repeterbar er ikke oppgitt. Tallene er summen etter alle nivåer.",
-      "req": {
-        "max_ovr": 82,
-        "max_pace": 90,
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "ST"
-        ]
-      },
-      "up": {
-        "ovr": [
-          7,
-          85
-        ],
-        "wf": [
-          2,
-          4
-        ],
-        "psp": [
-          [
-            "Gamechanger",
-            1
-          ]
-        ],
-        "ps": [
-          [
-            "Quick Step",
-            4
-          ],
-          [
-            "Press Proven",
-            4
-          ]
-        ],
-        "stats": {
-          "shot_power": [
-            20,
-            85
-          ],
-          "crossing": [
-            7,
-            80
-          ],
-          "agility": [
-            15,
-            84
-          ],
-          "dribbling": [
-            15,
-            83
-          ],
-          "sprint_speed": [
-            15,
-            86
-          ],
-          "long_shots": [
-            20,
-            84
-          ],
-          "fk_accuracy": [
-            7,
-            81
-          ],
-          "balance": [
-            15,
-            84
-          ],
-          "composure": [
-            10,
-            82
-          ],
-          "positioning": [
-            20,
-            84
-          ],
-          "volleys": [
-            20,
-            85
-          ],
-          "short_passing": [
-            7,
-            81
-          ],
-          "reactions": [
-            15,
-            83
-          ],
-          "acceleration": [
-            15,
-            86
-          ],
-          "finishing": [
-            20,
-            84
-          ],
-          "penalties": [
-            20,
-            86
-          ],
-          "long_passing": [
-            7,
-            80
-          ],
-          "ball_control": [
-            15,
-            83
-          ]
-        }
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2939-studge-shuffle/",
-        "https://futmind.com/articles/24177/ea-sports-fc-27-ultimate-team-studge-shuffle-evolution-guide",
-        "https://futmind.com/evolutions/2939/studge-shuffle"
       ]
     },
     {
