@@ -1,6 +1,6 @@
 {
   "_info": "Evoer lagt inn av den daglige sjekken (Claude). Hver evo er sjekket mot minst to kilder, se sources. Din egen data/mine_evoer.json overstyrer evoer med samme key. Sjekk med: py -m fcrating evo-sjekk",
-  "_sjekket": "2026-12-22T18:15:00Z",
+  "_sjekket": "2026-12-23T18:30:00Z",
   "evos": [
     {
       "key": "quick_step_ps",
@@ -1366,82 +1366,6 @@
       "sources": [
         "https://fcdata.io/fc27/evolutions/2931-la-pausa/",
         "https://nokafut.com/en/fc27/evolution/2931-la-pausa"
-      ]
-    },
-    {
-      "key": "safe_as_houses",
-      "name": "Safe as Houses",
-      "cost": "gratis",
-      "until": "2026-12-16T18:00Z",
-      "note": "Gratis GK-evo, to nivåer, 4 kamper (2 per nivå, Squad Battles min. Semi-Pro eller Rivals/Champions/Live Events). Krav (maks 82 OVR, GK, maks 7 PlayStyles, 0 PlayStyle+) og alle attributter med tak og OVR +8 til 84 er like hos fcdata, futmind og timesaver.gg. PlayStyle+ 1v1 Close Down (nivå 1) og PlayStyles Deflector og Pinged Pass (nivå 2, tak 4) står hos futmind og timesaver; fcdata viser bare antall. Frist for å starte 16.12 kl. 18:00 UTC, fullføres innen 23.12 (futmind, timesaver; fcdata «16 Dec 2026, 19:00» uten tidssone). Ikke repeterbar (timesaver). Tallene er summen etter alle nivåer.",
-      "req": {
-        "max_ovr": 82,
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "GK"
-        ]
-      },
-      "up": {
-        "ovr": [
-          8,
-          84
-        ],
-        "psp": [
-          [
-            "1v1 Close Down",
-            1
-          ]
-        ],
-        "ps": [
-          [
-            "Deflector",
-            4
-          ],
-          [
-            "Pinged Pass",
-            4
-          ]
-        ],
-        "stats": {
-          "acceleration": [
-            15,
-            45
-          ],
-          "reactions": [
-            15,
-            80
-          ],
-          "gk_kicking": [
-            8,
-            78
-          ],
-          "gk_reflexes": [
-            10,
-            83
-          ],
-          "sprint_speed": [
-            15,
-            45
-          ],
-          "gk_diving": [
-            8,
-            81
-          ],
-          "gk_handling": [
-            10,
-            84
-          ],
-          "gk_positioning": [
-            15,
-            86
-          ]
-        }
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2940-safe-as-houses/",
-        "https://futmind.com/articles/24279/safe-as-houses-evolution-guide-best-players-requirements-and-upgrades-in-ea-sports-fc-27-ultimate-te",
-        "https://timesaver.gg/blog/fc-27-safe-as-houses-evolution-best-goalkeepers-free-84-gk"
       ]
     },
     {
@@ -4931,6 +4855,75 @@
         "https://www.futbin.com/27/evolutions/292/magnetic-boot",
         "https://www.futwiz.com/evolutions/magnetic-boot/235",
         "https://www.futgenie.gg/evolutions/2960"
+      ]
+    },
+    {
+      "key": "avalanche",
+      "name": "Avalanche",
+      "cost": "gratis",
+      "until": "2027-01-02T18:00Z",
+      "note": "Ny gratis GK-evo (kom 23.12), to nivåer, 4 kamper (2 per nivå, Squad Battles min. Semi-Pro eller Rush/Rivals/Champions/Live Events). Krav (maks 82 OVR, GK, maks 7 PlayStyles, 0 PlayStyle+) og alle økninger med tak er like hos fcdata og futnext: OVR +20 (maks 86), svakfot +2 (maks 3), Acceleration +40 (70), Sprint Speed +40 (70), Reactions +30 (82), GK Kicking +12 (80), GK Reflexes +20 (88), GK Diving +12 (82), GK Handling +15 (83), Positioning +15 (85). Positioning (tolket som GK Positioning) står med +15 på begge nivåene hos begge kildene, så summen kan være +30; taket 85 er det samme. Nivå 1 gir PlayStyle+ 1v1 Close Down (tak 1; antall hos fcdata, navnet hos futnext). Nivå 2 gir én PlayStyle med tak 4 (fcdata); futnext viser Deflector og Long Ball Pass uten å si om det er et valg, så den er utelatt. Frist for å starte 2.1.2027 kl. 18:00 UTC (fcdata «2 Jan 2027, 19:00» uten tidssone, stemmer med futnexts nedtelling), fullføres innen 9.1.2027. Repeterbar er ikke oppgitt. FUT.GG, FUTBIN og FUTWIZ hadde den ikke ennå. Tallene er summen.",
+      "req": {
+        "max_ovr": 82,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "GK"
+        ]
+      },
+      "up": {
+        "ovr": [
+          20,
+          86
+        ],
+        "wf": [
+          2,
+          3
+        ],
+        "psp": [
+          [
+            "1v1 Close Down",
+            1
+          ]
+        ],
+        "stats": {
+          "acceleration": [
+            40,
+            70
+          ],
+          "sprint_speed": [
+            40,
+            70
+          ],
+          "reactions": [
+            30,
+            82
+          ],
+          "gk_kicking": [
+            12,
+            80
+          ],
+          "gk_reflexes": [
+            20,
+            88
+          ],
+          "gk_diving": [
+            12,
+            82
+          ],
+          "gk_handling": [
+            15,
+            83
+          ],
+          "gk_positioning": [
+            15,
+            85
+          ]
+        }
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2973-avalanche/",
+        "https://www.futnext.com/evolutions/avalanche/2973"
       ]
     }
   ],
