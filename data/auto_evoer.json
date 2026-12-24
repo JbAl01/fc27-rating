@@ -1,6 +1,6 @@
 {
   "_info": "Evoer lagt inn av den daglige sjekken (Claude). Hver evo er sjekket mot minst to kilder, se sources. Din egen data/mine_evoer.json overstyrer evoer med samme key. Sjekk med: py -m fcrating evo-sjekk",
-  "_sjekket": "2026-12-23T18:30:00Z",
+  "_sjekket": "2026-12-24T19:30:00Z",
   "evos": [
     {
       "key": "quick_step_ps",
@@ -4925,6 +4925,285 @@
         "https://fcdata.io/fc27/evolutions/2973-avalanche/",
         "https://www.futnext.com/evolutions/avalanche/2973"
       ]
+    },
+    {
+      "key": "frostbite_anchor",
+      "name": "Frostbite Anchor",
+      "cost": "gratis",
+      "until": "2027-01-03T18:00Z",
+      "note": "Ny gratis evo for CDM/CM (kom 24.12), fire nivåer (2+1+1+1 kamper i Squad Battles min. Semi-Pro, eller Rush/Rivals/Champions/Live Events). Krav (maks 82 OVR, CDM eller CM, maks Pace 84, minst 60 i Defending, maks 7 PlayStyles, 0 PS+) og alle økninger med tak er like hos fcdata og futmind: OVR +20 (maks 85), svakfot +1 (maks 4). Nivå 1 gir én PlayStyle+ (tak 1), nivå 2–4 én PlayStyle hver (tak 4): antall og tak hos fcdata, navnene (Pinged Pass+, Intercept, Anticipate, Bruiser) bare hos futmind. Frist for å starte 3.1.2027 kl. 18:00 UTC (futmind; fcdata «3 Jan 2027, 19:00» uten tidssone), fullføres innen 10.1.2027. Repeterbar er ikke oppgitt. FUT.GG og FUTBIN viser den som åpen. Tallene er summen.",
+      "unchecked": "krever minst 60 i Defending (hovedtall), som Evo Lab ikke kan sjekke",
+      "req": {
+        "max_ovr": 82,
+        "max_pace": 84,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "CDM",
+          "CM"
+        ]
+      },
+      "up": {
+        "ovr": [
+          20,
+          85
+        ],
+        "wf": [
+          1,
+          4
+        ],
+        "psp": [
+          [
+            "Pinged Pass",
+            1
+          ]
+        ],
+        "ps": [
+          [
+            "Intercept",
+            4
+          ],
+          [
+            "Anticipate",
+            4
+          ],
+          [
+            "Bruiser",
+            4
+          ]
+        ],
+        "stats": {
+          "vision": [
+            10,
+            80
+          ],
+          "ball_control": [
+            15,
+            82
+          ],
+          "def_awareness": [
+            25,
+            84
+          ],
+          "stamina": [
+            20,
+            86
+          ],
+          "acceleration": [
+            20,
+            80
+          ],
+          "short_passing": [
+            20,
+            85
+          ],
+          "composure": [
+            20,
+            84
+          ],
+          "standing_tackle": [
+            25,
+            85
+          ],
+          "strength": [
+            20,
+            86
+          ],
+          "sprint_speed": [
+            20,
+            80
+          ],
+          "long_passing": [
+            20,
+            84
+          ],
+          "interceptions": [
+            25,
+            85
+          ],
+          "sliding_tackle": [
+            10,
+            76
+          ],
+          "aggression": [
+            20,
+            85
+          ],
+          "long_shots": [
+            10,
+            75
+          ],
+          "reactions": [
+            20,
+            84
+          ],
+          "heading_accuracy": [
+            15,
+            78
+          ],
+          "jumping": [
+            15,
+            80
+          ]
+        }
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2974-frostbite-anchor/",
+        "https://futmind.com/articles/25863/frostbite-anchor-best-midfielders-to-evolve-85-ovr"
+      ]
+    },
+    {
+      "key": "cold_start",
+      "name": "Cold Start",
+      "cost": "gratis",
+      "until": "2027-01-14T18:00Z",
+      "note": "Ny gratis evo for RM/RW (kom 24.12), fem nivåer, hvert nivå er Training Camp (ingen kamper). Krav (maks 76 OVR, RM eller RW, ikke CB/CDM, maks Pace 88, maks 7 PlayStyles) og alle økninger med tak er like hos fcdata og futmind; fcdata utelukker også GK. PS+-krav er ikke oppgitt. OVR +35 (maks 83), svakfot +2 (maks 3), skill moves +2 (maks 3), Defending (hovedtall) +25 (maks 60). Nivå 2 og 3 gir én PlayStyle hver (tak 5 hos fcdata); navnene Rapid (nivå 2) og Technical (nivå 3) bare hos futmind. Frist for å starte 14.1.2027 kl. 18:00 UTC (futmind; fcdata «14 Jan 2027, 19:00» uten tidssone), fullføres innen 21.1.2027. Repeterbar er ikke oppgitt. FUT.GG og FUTBIN viser den som åpen. Tallene er summen.",
+      "req": {
+        "max_ovr": 76,
+        "max_pace": 88,
+        "max_ps": 7,
+        "positions": [
+          "RM",
+          "RW"
+        ],
+        "not_positions": [
+          "CB",
+          "CDM",
+          "GK"
+        ]
+      },
+      "up": {
+        "ovr": [
+          35,
+          83
+        ],
+        "wf": [
+          2,
+          3
+        ],
+        "sm": [
+          2,
+          3
+        ],
+        "face": {
+          "defending": [
+            25,
+            60
+          ]
+        },
+        "ps": [
+          [
+            "Rapid",
+            5
+          ],
+          [
+            "Technical",
+            5
+          ]
+        ],
+        "stats": {
+          "positioning": [
+            35,
+            83
+          ],
+          "penalties": [
+            35,
+            80
+          ],
+          "long_passing": [
+            35,
+            80
+          ],
+          "ball_control": [
+            40,
+            84
+          ],
+          "stamina": [
+            40,
+            84
+          ],
+          "finishing": [
+            35,
+            83
+          ],
+          "vision": [
+            40,
+            82
+          ],
+          "curve": [
+            35,
+            83
+          ],
+          "dribbling": [
+            40,
+            84
+          ],
+          "strength": [
+            30,
+            75
+          ],
+          "shot_power": [
+            30,
+            80
+          ],
+          "crossing": [
+            40,
+            84
+          ],
+          "agility": [
+            40,
+            87
+          ],
+          "composure": [
+            35,
+            82
+          ],
+          "aggression": [
+            30,
+            70
+          ],
+          "acceleration": [
+            40,
+            87
+          ],
+          "long_shots": [
+            35,
+            80
+          ],
+          "fk_accuracy": [
+            35,
+            75
+          ],
+          "balance": [
+            35,
+            82
+          ],
+          "sprint_speed": [
+            40,
+            87
+          ],
+          "volleys": [
+            35,
+            80
+          ],
+          "short_passing": [
+            35,
+            82
+          ],
+          "reactions": [
+            35,
+            82
+          ],
+          "jumping": [
+            30,
+            75
+          ]
+        }
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2976-cold-start/",
+        "https://futmind.com/articles/25864/cold-start-best-players-free-83-ovr-rm-rw-evo"
+      ]
     }
   ],
   "_hoppet_over": [
@@ -5052,6 +5331,11 @@
       "navn": "Snowfall / Green Fire / Green Lightning / Prism Lights / Winter Wildcards Premium Badge",
       "grunn": "Bare kortdesign/merke, ingen krav og ingen tall (fcdata, futnext).",
       "dato": "2026-12-19"
+    },
+    {
+      "navn": "Winter Wildcards Regular Badge / Winter Wildcards Premium Badge",
+      "grunn": "Bare merke/kortdesign, ingen tall (fcdata: «+1170 Cosmetic», gratis; FUTBIN).",
+      "dato": "2026-12-24"
     }
   ]
 }
