@@ -1,6 +1,6 @@
 {
   "_info": "Evoer lagt inn av den daglige sjekken (Claude). Hver evo er sjekket mot minst to kilder, se sources. Din egen data/mine_evoer.json overstyrer evoer med samme key. Sjekk med: py -m fcrating evo-sjekk",
-  "_sjekket": "2026-12-24T19:30:00Z",
+  "_sjekket": "2026-12-25T19:30:00Z",
   "evos": [
     {
       "key": "quick_step_ps",
@@ -5204,6 +5204,313 @@
         "https://fcdata.io/fc27/evolutions/2976-cold-start/",
         "https://futmind.com/articles/25864/cold-start-best-players-free-83-ovr-rm-rw-evo"
       ]
+    },
+    {
+      "key": "winter_wind",
+      "name": "Winter Wind",
+      "cost": "40 000 mynter eller 200 FC Points",
+      "until": "2027-01-04T18:00Z",
+      "note": "Ny Winter Wildcards-evo for RM/RW (kom 25.12), fire nivåer, 5 kamper i valgfri modus. Krav (maks 83 OVR, RM eller RW, ikke RB/CB, maks 4 posisjoner, maks Pace 88, maks 7 PlayStyles, 0 PlayStyle+) og alle attributter med økning og tak er like hos fcdata, futnext og futmind; fcdata og futmind utelukker også GK. Kostnaden 40 000 mynter / 200 points er fra fcdata og futnext; futmind sier gratis. Nivå 1 gir PlayStyle+ Finesse Shot (tak 1 hos futnext), nivå 2 PlayStyle Power Shot og nivå 3 Low Driven Shot (begge tak 5 hos futnext; futmind bekrefter navnene og at de ikke er PlayStyle+). Nivå 1 legger også til posisjonen ST (alle tre kildene), som Evo Lab ikke har felt for. Skill moves +1 (maks 4) på nivå 1, svakfot +1 (maks 4) på nivå 4. Frist for å starte 4.1.2027 kl. 18:00 UTC (futmind; fcdata «4 Jan 2027, 19:00» uten tidssone), fullføres innen 11.1.2027. Repeterbar er ikke oppgitt. Tallene er summen.",
+      "req": {
+        "max_ovr": 83,
+        "max_pace": 88,
+        "max_ps": 7,
+        "max_psp": 0,
+        "max_positions": 4,
+        "positions": [
+          "RM",
+          "RW"
+        ],
+        "not_positions": [
+          "RB",
+          "CB",
+          "GK"
+        ]
+      },
+      "up": {
+        "ovr": [
+          40,
+          87
+        ],
+        "sm": [
+          1,
+          4
+        ],
+        "wf": [
+          1,
+          4
+        ],
+        "stats": {
+          "crossing": [
+            30,
+            84
+          ],
+          "balance": [
+            30,
+            86
+          ],
+          "composure": [
+            35,
+            87
+          ],
+          "sprint_speed": [
+            35,
+            89
+          ],
+          "shot_power": [
+            35,
+            89
+          ],
+          "short_passing": [
+            30,
+            83
+          ],
+          "reactions": [
+            35,
+            86
+          ],
+          "stamina": [
+            30,
+            82
+          ],
+          "positioning": [
+            35,
+            89
+          ],
+          "long_shots": [
+            35,
+            86
+          ],
+          "curve": [
+            30,
+            84
+          ],
+          "ball_control": [
+            35,
+            87
+          ],
+          "strength": [
+            30,
+            80
+          ],
+          "acceleration": [
+            35,
+            89
+          ],
+          "finishing": [
+            40,
+            89
+          ],
+          "volleys": [
+            30,
+            82
+          ],
+          "agility": [
+            30,
+            88
+          ],
+          "dribbling": [
+            35,
+            88
+          ]
+        },
+        "psp": [
+          [
+            "Finesse Shot",
+            1
+          ]
+        ],
+        "ps": [
+          [
+            "Power Shot",
+            5
+          ],
+          [
+            "Low Driven Shot",
+            5
+          ]
+        ]
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2980-winter-wind/",
+        "https://www.futnext.com/evolutions/winter-wind/2980",
+        "https://futmind.com/articles/26061/winter-wind-best-players-to-evolve-for-free-87-ovr"
+      ]
+    },
+    {
+      "key": "sub_zero_strike",
+      "name": "Sub-Zero Strike",
+      "cost": "gratis",
+      "until": "2027-01-04T18:00Z",
+      "note": "Gratis PlayStyle+-evo (kom 25.12), ett nivå, 1 kamp i Squad Battles min. Semi-Pro (eller Rush/Rivals/Champions/Live Events). Krav (maks 86 OVR, 0 PlayStyle+, ingen posisjonskrav) er like hos fcdata, futnext og futmind; ingen av dem nevner rarity. Gir PlayStyle+ Low Driven Shot og ingen tall: navnet hos futnext og futmind, fcdata viser «1 PlayStyle+». Frist for å starte 4.1.2027 kl. 18:00 UTC (futmind; fcdata «4 Jan 2027, 19:00» uten tidssone), fullføres innen 11.1.2027. Repeterbar er ikke oppgitt.",
+      "req": {
+        "max_ovr": 86,
+        "max_psp": 0
+      },
+      "up": {
+        "psp": [
+          "Low Driven Shot"
+        ]
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2979-sub-zero-strike/",
+        "https://www.futnext.com/evolutions/sub-zero-strike/2979",
+        "https://futmind.com/articles/26062/sub-zero-strike-best-players-for-this-free-playstyle-evo"
+      ]
+    },
+    {
+      "key": "frozen_backline_3",
+      "name": "Frozen Backline III",
+      "cost": "gratis",
+      "until": "2027-01-04T18:00Z",
+      "note": "Steg 3 av 3 i den gratis Winter Wildcards-evoen for forsvarere (kom 25.12), tre nivåer, 5 kamper (Squad Battles min. Semi-Pro eller Rush/Rivals/Champions/Live Events). Krav (OVR nøyaktig 86, maks 7 PlayStyles, maks 1 PlayStyle+) og alle tall med tak, også de tre valgene på nivå 3, er like hos fcdata, futnext og futmind. Rarity-kravet er Winter Wildcards Evolution (futnext; fcdata viser samme rarity som steg 2), altså kortet fra Frozen Backline II, så evoen er lagt inn med krav om den først. futmind skriver «Festival of Football: Phenoms» som rarity, som trolig er feil. Hvert valg på nivå 3 gir én PlayStyle+ med tak 1 (fcdata og futmind: «⤒1»; futnext: «1 slot»): A Pinged Pass+, B Anticipate+, C Quick Step+ (navn hos futnext og futmind). futnext viser også Pinged Pass+ ved nivå 1, men fcdata og futmind har ingen PlayStyle+ der, så den er utelatt. Kort som allerede har én PlayStyle+ får ikke en ny. Skill moves +1 (maks 4) på nivå 1, svakfot +1 (maks 4) på nivå 2. Frist for å starte 4.1.2027 kl. 18:00 UTC (futmind, fcdatas stegliste), fullføres innen 11.1.2027. Tallene er summen.",
+      "req": {
+        "min_ovr": 86,
+        "max_ovr": 86,
+        "max_ps": 7,
+        "max_psp": 1,
+        "requires_evo": "frozen_backline_2"
+      },
+      "up": {
+        "ovr": [
+          2,
+          88
+        ],
+        "sm": [
+          1,
+          4
+        ],
+        "wf": [
+          1,
+          4
+        ],
+        "stats": {
+          "composure": [
+            3,
+            86
+          ],
+          "def_awareness": [
+            6,
+            90
+          ],
+          "stamina": [
+            3,
+            88
+          ],
+          "aggression": [
+            5,
+            88
+          ],
+          "reactions": [
+            3,
+            85
+          ],
+          "interceptions": [
+            5,
+            90
+          ],
+          "sliding_tackle": [
+            4,
+            86
+          ],
+          "strength": [
+            6,
+            90
+          ]
+        },
+        "paths": [
+          {
+            "label": "Valg A: fart (Pinged Pass+)",
+            "stats": {
+              "acceleration": [
+                7,
+                87
+              ],
+              "sprint_speed": [
+                5,
+                85
+              ],
+              "agility": [
+                4,
+                85
+              ],
+              "def_awareness": [
+                2,
+                92
+              ]
+            },
+            "psp": [
+              [
+                "Pinged Pass",
+                1
+              ]
+            ]
+          },
+          {
+            "label": "Valg B: forsvar og styrke (Anticipate+)",
+            "stats": {
+              "acceleration": [
+                3,
+                83
+              ],
+              "interceptions": [
+                3,
+                93
+              ],
+              "heading_accuracy": [
+                3,
+                90
+              ],
+              "def_awareness": [
+                3,
+                92
+              ],
+              "strength": [
+                4,
+                95
+              ]
+            },
+            "psp": [
+              [
+                "Anticipate",
+                1
+              ]
+            ]
+          },
+          {
+            "label": "Valg C: fart og utholdenhet (Quick Step+)",
+            "stats": {
+              "acceleration": [
+                3,
+                88
+              ],
+              "sprint_speed": [
+                3,
+                88
+              ],
+              "agility": [
+                3,
+                84
+              ],
+              "stamina": [
+                3,
+                91
+              ]
+            },
+            "psp": [
+              [
+                "Quick Step",
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2977-frozen-backline-iii/",
+        "https://www.futnext.com/evolutions/frozen-backline-iii/2977",
+        "https://futmind.com/articles/26059/frozen-backline-iii-free-88-ovr-evo-until-jan-4"
+      ]
     }
   ],
   "_hoppet_over": [
@@ -5336,6 +5643,11 @@
       "navn": "Winter Wildcards Regular Badge / Winter Wildcards Premium Badge",
       "grunn": "Bare merke/kortdesign, ingen tall (fcdata: «+1170 Cosmetic», gratis; FUTBIN).",
       "dato": "2026-12-24"
+    },
+    {
+      "navn": "FC Pro Competitor Badge",
+      "grunn": "Bare merke, ingen tall (futnext, gratis).",
+      "dato": "2026-12-25"
     }
   ]
 }
