@@ -1,6 +1,6 @@
 {
   "_info": "Evoer lagt inn av den daglige sjekken (Claude). Hver evo er sjekket mot minst to kilder, se sources. Din egen data/mine_evoer.json overstyrer evoer med samme key. Sjekk med: py -m fcrating evo-sjekk",
-  "_sjekket": "2026-12-25T19:30:00Z",
+  "_sjekket": "2026-12-26T19:15:00Z",
   "evos": [
     {
       "key": "quick_step_ps",
@@ -1490,144 +1490,6 @@
         "https://fcdata.io/fc27/evolutions/2941-proper-glow-up/",
         "https://www.fut.gg/evolutions/2740-proper-glow-up/",
         "https://futmind.com/articles/24329/proper-glow-up-best-players-free-82-ovr-evolution"
-      ]
-    },
-    {
-      "key": "the_little_prince",
-      "name": "The Little Prince",
-      "cost": "gratis",
-      "until": "2026-12-19T18:00Z",
-      "note": "Gratis evo for CM/CAM, fem nivåer, én kamp per nivå. Krav (maks 83 OVR, CM eller CAM, maks Pace 88, maks Standing Tackle 80, maks 7 PlayStyles, 0 PlayStyle+) og alle tall med tak (OVR +8 til 86, skill moves +2 til 4) er like hos fcdata og futmind. PlayStyle-navnene Technical (nivå 2), Press Proven (nivå 3), Incisive Pass (nivå 4) og Tiki Taka (nivå 5) står bare hos futmind; taket 4 står bare hos fcdata («1 PlayStyle ↗4» på hvert nivå). Frist for å starte 19.12 kl. 18:00 UTC, fullføres innen 26.12 (futmind; fcdata «19 Dec 2026, 19:00» uten tidssone). FUT.GGs liste viser et umerket «2» ved evoen (som ved Kop Captain), men ingen kilde sier at den er repeterbar, så repeat er utelatt. Tallene er summen etter alle nivåer.",
-      "req": {
-        "max_ovr": 83,
-        "max_pace": 88,
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "CM",
-          "CAM"
-        ],
-        "max_stats": {
-          "standing_tackle": 80
-        }
-      },
-      "up": {
-        "ovr": [
-          8,
-          86
-        ],
-        "sm": [
-          2,
-          4
-        ],
-        "ps": [
-          [
-            "Technical",
-            4
-          ],
-          [
-            "Press Proven",
-            4
-          ],
-          [
-            "Incisive Pass",
-            4
-          ],
-          [
-            "Tiki Taka",
-            4
-          ]
-        ],
-        "stats": {
-          "acceleration": [
-            12,
-            83
-          ],
-          "long_shots": [
-            12,
-            85
-          ],
-          "fk_accuracy": [
-            10,
-            82
-          ],
-          "balance": [
-            12,
-            88
-          ],
-          "stamina": [
-            15,
-            87
-          ],
-          "sprint_speed": [
-            12,
-            84
-          ],
-          "volleys": [
-            10,
-            85
-          ],
-          "short_passing": [
-            12,
-            89
-          ],
-          "reactions": [
-            12,
-            84
-          ],
-          "positioning": [
-            10,
-            85
-          ],
-          "penalties": [
-            10,
-            85
-          ],
-          "long_passing": [
-            15,
-            88
-          ],
-          "ball_control": [
-            15,
-            87
-          ],
-          "finishing": [
-            12,
-            82
-          ],
-          "vision": [
-            15,
-            89
-          ],
-          "curve": [
-            12,
-            87
-          ],
-          "dribbling": [
-            15,
-            86
-          ],
-          "shot_power": [
-            10,
-            81
-          ],
-          "crossing": [
-            12,
-            82
-          ],
-          "agility": [
-            15,
-            87
-          ],
-          "composure": [
-            10,
-            87
-          ]
-        }
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2948-the-little-prince/",
-        "https://futmind.com/articles/24435/the-little-prince-best-players-for-this-free-86-ovr-evo"
       ]
     },
     {
@@ -5648,6 +5510,16 @@
       "navn": "FC Pro Competitor Badge",
       "grunn": "Bare merke, ingen tall (futnext, gratis).",
       "dato": "2026-12-25"
+    },
+    {
+      "navn": "Inside the Storm",
+      "grunn": "Ny gratis evo for LB/RB (maks 84 OVR, maks Pace 84, maks 7 PS, maks 1 PS+, fem nivåer) som bare futnext har (detaljside 2975, trolig sluppet 26.12 kl. 18:00). futnexts tall ser rare ut (OVR +30 til 87 på nivå 1) og mangler tak på PlayStyles. Ikke hos fcdata, FUT.GG, FUTBIN, FUTWIZ, futevolution, futmind eller Destructoid ennå. Sjekkes neste kjøring.",
+      "dato": "2026-12-26"
+    },
+    {
+      "navn": "Golden Stars / Match Spark",
+      "grunn": "Bare kortdesign, ingen tall (futnext: 20 000 mynter / 150 points).",
+      "dato": "2026-12-26"
     }
   ]
 }
