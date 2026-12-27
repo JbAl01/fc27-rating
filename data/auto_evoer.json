@@ -1,6 +1,6 @@
 {
   "_info": "Evoer lagt inn av den daglige sjekken (Claude). Hver evo er sjekket mot minst to kilder, se sources. Din egen data/mine_evoer.json overstyrer evoer med samme key. Sjekk med: py -m fcrating evo-sjekk",
-  "_sjekket": "2026-12-26T19:15:00Z",
+  "_sjekket": "2026-12-27T19:30:00Z",
   "evos": [
     {
       "key": "quick_step_ps",
@@ -5373,6 +5373,145 @@
         "https://www.futnext.com/evolutions/frozen-backline-iii/2977",
         "https://futmind.com/articles/26059/frozen-backline-iii-free-88-ovr-evo-until-jan-4"
       ]
+    },
+    {
+      "key": "inside_the_storm",
+      "name": "Inside the Storm",
+      "cost": "gratis",
+      "until": "2027-01-05T18:00Z",
+      "note": "Ny gratis Winter Wildcards-evo for LB/RB (kom 26.12), fem nivåer, 6 kamper (Squad Battles min. Semi-Pro eller Rush/Rivals/Champions/Live Events; 2 på nivå 1, 1 på hvert av de andre). Krav (maks 84 OVR, LB eller RB, ikke CM/CB, maks 4 posisjoner, maks Pace 84, maks 7 PlayStyles, maks 1 PlayStyle+) og alle attributter med økning og tak er like hos fcdata, futnext, FUTWIZ og Destructoid; fcdata utelukker også GK. De store økningene (f.eks. OVR +30 til 87) er slik alle kildene viser dem: taket styrer. Nivå 2, 3 og 4 gir hver én PlayStyle med tak 5 (fcdata, FUTWIZ); navnene Tiki Taka, Press Proven og Intercept er fra FUTBIN (med tak 5) og futnext, men hvilket nivå som gir hvilken er ikke sikkert. Skill moves +2 (maks 3) på nivå 1, svakfot +1 (maks 4) på nivå 5. Frist for å starte 5.1.2027 kl. 18:00 UTC (fcdata «5 Jan 2027, 19:00» uten tidssone, som tidligere har vist seg å være norsk tid; futevolution «available until January 5»), fullføres innen 12.1.2027. FUTBIN sier repeterbar, futevolution sier ikke, så repeat er utelatt. futnext oppgir også «350 coins», de andre sier gratis. Tallene er summen.",
+      "req": {
+        "max_ovr": 84,
+        "max_pace": 84,
+        "max_ps": 7,
+        "max_psp": 1,
+        "max_positions": 4,
+        "positions": [
+          "LB",
+          "RB"
+        ],
+        "not_positions": [
+          "CM",
+          "CB",
+          "GK"
+        ]
+      },
+      "up": {
+        "ovr": [
+          30,
+          87
+        ],
+        "sm": [
+          2,
+          3
+        ],
+        "wf": [
+          1,
+          4
+        ],
+        "stats": {
+          "sprint_speed": [
+            20,
+            86
+          ],
+          "balance": [
+            20,
+            85
+          ],
+          "interceptions": [
+            25,
+            86
+          ],
+          "jumping": [
+            30,
+            84
+          ],
+          "vision": [
+            30,
+            86
+          ],
+          "reactions": [
+            30,
+            87
+          ],
+          "heading_accuracy": [
+            25,
+            80
+          ],
+          "stamina": [
+            30,
+            90
+          ],
+          "short_passing": [
+            30,
+            88
+          ],
+          "ball_control": [
+            30,
+            88
+          ],
+          "def_awareness": [
+            25,
+            87
+          ],
+          "strength": [
+            35,
+            88
+          ],
+          "long_passing": [
+            30,
+            87
+          ],
+          "dribbling": [
+            30,
+            88
+          ],
+          "standing_tackle": [
+            25,
+            85
+          ],
+          "aggression": [
+            35,
+            84
+          ],
+          "acceleration": [
+            20,
+            86
+          ],
+          "agility": [
+            20,
+            85
+          ],
+          "composure": [
+            30,
+            87
+          ],
+          "sliding_tackle": [
+            20,
+            84
+          ]
+        },
+        "ps": [
+          [
+            "Tiki Taka",
+            5
+          ],
+          [
+            "Press Proven",
+            5
+          ],
+          [
+            "Intercept",
+            5
+          ]
+        ]
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2975-inside-the-storm/",
+        "https://www.futnext.com/evolutions/inside-the-storm/2975",
+        "https://www.futwiz.com/guides/fc-27-inside-the-storm-evolution",
+        "https://www.destructoid.com/best-players-for-fc-27-inside-the-storm-evolution/"
+      ]
     }
   ],
   "_hoppet_over": [
@@ -5512,14 +5651,14 @@
       "dato": "2026-12-25"
     },
     {
-      "navn": "Inside the Storm",
-      "grunn": "Ny gratis evo for LB/RB (maks 84 OVR, maks Pace 84, maks 7 PS, maks 1 PS+, fem nivåer) som bare futnext har (detaljside 2975, trolig sluppet 26.12 kl. 18:00). futnexts tall ser rare ut (OVR +30 til 87 på nivå 1) og mangler tak på PlayStyles. Ikke hos fcdata, FUT.GG, FUTBIN, FUTWIZ, futevolution, futmind eller Destructoid ennå. Sjekkes neste kjøring.",
-      "dato": "2026-12-26"
-    },
-    {
       "navn": "Golden Stars / Match Spark",
       "grunn": "Bare kortdesign, ingen tall (futnext: 20 000 mynter / 150 points).",
       "dato": "2026-12-26"
+    },
+    {
+      "navn": "Intercept+",
+      "grunn": "PlayStyle+-evo (PS+ Intercept, tak 1; maks 86 OVR, 0 PS+ hos fcdata), krever rarity Star Performer (FUTBIN), som Evo Lab ikke kan sjekke. Hoppet over som de andre PlayStyle+-evoene.",
+      "dato": "2026-12-27"
     }
   ]
 }
