@@ -1,6 +1,6 @@
 {
   "_info": "Evoer lagt inn av den daglige sjekken (Claude). Hver evo er sjekket mot minst to kilder, se sources. Din egen data/mine_evoer.json overstyrer evoer med samme key. Sjekk med: py -m fcrating evo-sjekk",
-  "_sjekket": "2026-12-27T19:30:00Z",
+  "_sjekket": "2026-12-28T19:30:00Z",
   "evos": [
     {
       "key": "quick_step_ps",
@@ -2130,137 +2130,6 @@
         "https://fcdata.io/fc27/evolutions/2947-full-overload/",
         "https://www.destructoid.com/best-players-for-fc-27-full-overload-evolution/",
         "https://timesaver.gg/blog/fc-27-thunderstruck-evos-static-charge-free-85-chain-best-players"
-      ]
-    },
-    {
-      "key": "tight_space_terror",
-      "name": "Tight-Space Terror",
-      "cost": "gratis",
-      "until": "2026-12-21T18:00Z",
-      "note": "Ny gratis evo for LM/LW, fire nivåer (2+1+1+1 kamper i Squad Battles Semi-Pro+ eller Rush/Rivals/Champions/Live Events). Krav (maks 82 OVR, LM/LW, ikke CB/LB/RB, maks Pace 88, maks 7 PlayStyles, 0 PS+) og alle tall med tak er like hos fcdata og futmind. fcdata utelukker også GK. PlayStyle+ Technical (nivå 1, tak 1); PlayStyles Rapid, Finesse Shot og Quick Step (nivå 2–4, tak 4): navnene bare hos futmind, takene hos begge. Svakfot +1 (maks 4), skill moves +2 (maks 4). Frist for å starte 21.12 kl. 18:00 UTC, fullføres innen 28.12 (futmind; fcdata «21 Dec 2026, 19:00» uten tidssone). Repeterbar ikke oppgitt. Tallene er summen.",
-      "req": {
-        "max_ovr": 82,
-        "max_pace": 88,
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "LM",
-          "LW"
-        ],
-        "not_positions": [
-          "CB",
-          "LB",
-          "RB",
-          "GK"
-        ]
-      },
-      "up": {
-        "ovr": [
-          10,
-          85
-        ],
-        "wf": [
-          1,
-          4
-        ],
-        "sm": [
-          2,
-          4
-        ],
-        "psp": [
-          [
-            "Technical",
-            1
-          ]
-        ],
-        "ps": [
-          [
-            "Rapid",
-            4
-          ],
-          [
-            "Finesse Shot",
-            4
-          ],
-          [
-            "Quick Step",
-            4
-          ]
-        ],
-        "stats": {
-          "finishing": [
-            18,
-            82
-          ],
-          "crossing": [
-            15,
-            82
-          ],
-          "balance": [
-            15,
-            86
-          ],
-          "composure": [
-            15,
-            82
-          ],
-          "acceleration": [
-            18,
-            88
-          ],
-          "shot_power": [
-            15,
-            82
-          ],
-          "short_passing": [
-            10,
-            82
-          ],
-          "reactions": [
-            15,
-            84
-          ],
-          "stamina": [
-            10,
-            80
-          ],
-          "sprint_speed": [
-            18,
-            88
-          ],
-          "long_shots": [
-            18,
-            83
-          ],
-          "curve": [
-            18,
-            85
-          ],
-          "ball_control": [
-            18,
-            85
-          ],
-          "positioning": [
-            15,
-            83
-          ],
-          "vision": [
-            10,
-            80
-          ],
-          "agility": [
-            18,
-            87
-          ],
-          "dribbling": [
-            18,
-            86
-          ]
-        }
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2953-tight-space-terror/",
-        "https://futmind.com/articles/24587/tight-space-terror-best-players-free-85-ovr-evolution"
       ]
     },
     {
@@ -5511,6 +5380,97 @@
         "https://www.futnext.com/evolutions/inside-the-storm/2975",
         "https://www.futwiz.com/guides/fc-27-inside-the-storm-evolution",
         "https://www.destructoid.com/best-players-for-fc-27-inside-the-storm-evolution/"
+      ]
+    },
+    {
+      "key": "frost_layer",
+      "name": "Frost Layer",
+      "cost": "gratis",
+      "until": "2027-01-07T18:00Z",
+      "note": "Ny gratis evo for CB (kom 28.12), tre nivåer, 3 kamper (1 per nivå, Squad Battles min. Semi-Pro eller Rush/Rivals/Champions/Live Events). Bare én kilde (fcdata.io) hadde evoen da den ble lagt inn 28.12; FUT.GG, futnext, FUTBIN og futfc hadde den ikke ennå. Lagt inn etter eierens regel om én kilde med tall for alle nivåer; neste kjøring må sjekke mot en andre kilde. Krav hos fcdata: maks 83 OVR, CB, maks 7 PlayStyles, 0 PlayStyle+; ingen krav om Pace, rarity eller utelukkede posisjoner vises. fcdata viser ingen PlayStyles, svakfot eller skill moves på noe nivå. OVR +3 (maks 84) står bare på nivå 1. Frist for å starte 7.1.2027 kl. 18:00 UTC (fcdata «7 Jan 2027, 19:00» uten tidssone, som tidligere har vist seg å være norsk tid; listen sier «unlock in 9 days»), fullføres innen 14.1.2027. Repeterbar ikke oppgitt. Tallene er summen.",
+      "req": {
+        "max_ovr": 83,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "CB"
+        ]
+      },
+      "up": {
+        "ovr": [
+          3,
+          84
+        ],
+        "stats": {
+          "short_passing": [
+            2,
+            86
+          ],
+          "ball_control": [
+            2,
+            86
+          ],
+          "heading_accuracy": [
+            2,
+            87
+          ],
+          "sliding_tackle": [
+            2,
+            87
+          ],
+          "strength": [
+            3,
+            88
+          ],
+          "acceleration": [
+            2,
+            85
+          ],
+          "long_passing": [
+            2,
+            86
+          ],
+          "composure": [
+            2,
+            88
+          ],
+          "def_awareness": [
+            3,
+            87
+          ],
+          "jumping": [
+            2,
+            88
+          ],
+          "aggression": [
+            2,
+            88
+          ],
+          "sprint_speed": [
+            2,
+            85
+          ],
+          "reactions": [
+            2,
+            88
+          ],
+          "interceptions": [
+            3,
+            87
+          ],
+          "standing_tackle": [
+            3,
+            87
+          ],
+          "stamina": [
+            2,
+            88
+          ]
+        }
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2986-frost-layer/",
+        "https://fcdata.io/evolutions/"
       ]
     }
   ],
