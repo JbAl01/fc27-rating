@@ -1,6 +1,6 @@
 {
   "_info": "Evoer lagt inn av den daglige sjekken (Claude). Hver evo er sjekket mot minst to kilder, se sources. Din egen data/mine_evoer.json overstyrer evoer med samme key. Sjekk med: py -m fcrating evo-sjekk",
-  "_sjekket": "2026-12-28T19:30:00Z",
+  "_sjekket": "2026-12-29T19:30:00Z",
   "evos": [
     {
       "key": "quick_step_ps",
@@ -5387,7 +5387,7 @@
       "name": "Frost Layer",
       "cost": "gratis",
       "until": "2027-01-07T18:00Z",
-      "note": "Ny gratis evo for CB (kom 28.12), tre nivåer, 3 kamper (1 per nivå, Squad Battles min. Semi-Pro eller Rush/Rivals/Champions/Live Events). Bare én kilde (fcdata.io) hadde evoen da den ble lagt inn 28.12; FUT.GG, futnext, FUTBIN og futfc hadde den ikke ennå. Lagt inn etter eierens regel om én kilde med tall for alle nivåer; neste kjøring må sjekke mot en andre kilde. Krav hos fcdata: maks 83 OVR, CB, maks 7 PlayStyles, 0 PlayStyle+; ingen krav om Pace, rarity eller utelukkede posisjoner vises. fcdata viser ingen PlayStyles, svakfot eller skill moves på noe nivå. OVR +3 (maks 84) står bare på nivå 1. Frist for å starte 7.1.2027 kl. 18:00 UTC (fcdata «7 Jan 2027, 19:00» uten tidssone, som tidligere har vist seg å være norsk tid; listen sier «unlock in 9 days»), fullføres innen 14.1.2027. Repeterbar ikke oppgitt. Tallene er summen.",
+      "note": "Gratis evo for CB (kom 28.12), tre nivåer, 3 kamper (1 per nivå, Squad Battles min. Semi-Pro eller Rush/Rivals/Champions/Live Events). Krav (maks 83 OVR, CB, maks 7 PlayStyles, 0 PlayStyle+) og alle attributter med økning og tak er like hos fcdata og futnext (bekreftet 29.12); ingen krav om Pace, rarity eller utelukkede posisjoner vises hos noen av dem. Ingen av kildene viser PlayStyles, svakfot eller skill moves på noe nivå. OVR +3 (maks 84). Frist for å starte 7.1.2027 kl. 18:00 UTC (fcdata «7 Jan 2027, 19:00» uten tidssone, som tidligere har vist seg å være norsk tid; futnext viser samme nedtelling), fullføres innen 14.1.2027. Repeterbar ikke oppgitt. Tallene er summen.",
       "req": {
         "max_ovr": 83,
         "max_ps": 7,
@@ -5470,7 +5470,153 @@
       },
       "sources": [
         "https://fcdata.io/fc27/evolutions/2986-frost-layer/",
-        "https://fcdata.io/evolutions/"
+        "https://www.futnext.com/evolutions/frost-layer/2986"
+      ]
+    },
+    {
+      "key": "glacier_cannon",
+      "name": "Glacier Cannon",
+      "cost": "gratis",
+      "until": "2027-01-08T18:00Z",
+      "note": "Ny gratis evo for CDM/CM, fem nivåer, 5 kamper (1 per nivå, Squad Battles min. Semi-Pro eller Rush/Rivals/Champions/Live Events). Krav (maks 83 OVR, CDM eller CM, ikke ST/CAM/CB, maks 7 PlayStyles, 0 PlayStyle+) og alle 24 attributter med økning og tak er like hos fcdata og futnext; fcdata utelukker også GK. De store økningene (f.eks. Volleys +55 til 82) er slik begge kildene viser dem: taket styrer. OVR-taket 84 står hos begge; økningen +30 er fra futnext (fcdata viser bare 83→84 for eksempelkortet). Nivå 1 gir PlayStyle+ med tak 1 (fcdata), navnet Power Shot er fra futnext. Nivå 2 og 3 gir hver én PlayStyle med tak 5 (fcdata); navnene Anticipate (nivå 2) og Press Proven (nivå 3) er fra futnext. Ingen svakfot, skill moves eller roller oppgis. Frist for å starte 8.1.2027 kl. 18:00 UTC (fcdata «8 Jan 2027, 19:00» uten tidssone, som tidligere har vist seg å være norsk tid; futnext «unlock 9d23h»), fullføres innen 15.1.2027. Repeterbar ikke oppgitt. Tallene er summen.",
+      "req": {
+        "max_ovr": 83,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "CDM",
+          "CM"
+        ],
+        "not_positions": [
+          "ST",
+          "CAM",
+          "CB",
+          "GK"
+        ]
+      },
+      "up": {
+        "ovr": [
+          30,
+          84
+        ],
+        "stats": {
+          "volleys": [
+            55,
+            82
+          ],
+          "curve": [
+            40,
+            88
+          ],
+          "heading_accuracy": [
+            40,
+            76
+          ],
+          "stamina": [
+            40,
+            82
+          ],
+          "positioning": [
+            55,
+            84
+          ],
+          "vision": [
+            40,
+            80
+          ],
+          "agility": [
+            40,
+            80
+          ],
+          "def_awareness": [
+            40,
+            84
+          ],
+          "strength": [
+            40,
+            82
+          ],
+          "finishing": [
+            55,
+            82
+          ],
+          "crossing": [
+            40,
+            80
+          ],
+          "balance": [
+            40,
+            82
+          ],
+          "standing_tackle": [
+            40,
+            84
+          ],
+          "aggression": [
+            40,
+            80
+          ],
+          "acceleration": [
+            40,
+            80
+          ],
+          "shot_power": [
+            55,
+            90
+          ],
+          "short_passing": [
+            40,
+            80
+          ],
+          "composure": [
+            40,
+            84
+          ],
+          "sliding_tackle": [
+            40,
+            75
+          ],
+          "sprint_speed": [
+            40,
+            80
+          ],
+          "long_shots": [
+            55,
+            88
+          ],
+          "long_passing": [
+            40,
+            80
+          ],
+          "interceptions": [
+            40,
+            83
+          ],
+          "jumping": [
+            40,
+            80
+          ]
+        },
+        "ps": [
+          [
+            "Anticipate",
+            5
+          ],
+          [
+            "Press Proven",
+            5
+          ]
+        ],
+        "psp": [
+          [
+            "Power Shot",
+            1
+          ]
+        ]
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2978-glacier-cannon/",
+        "https://www.futnext.com/evolutions/glacier-cannon/2978"
       ]
     }
   ],
@@ -5619,6 +5765,11 @@
       "navn": "Intercept+",
       "grunn": "PlayStyle+-evo (PS+ Intercept, tak 1; maks 86 OVR, 0 PS+ hos fcdata), krever rarity Star Performer (FUTBIN), som Evo Lab ikke kan sjekke. Hoppet over som de andre PlayStyle+-evoene.",
       "dato": "2026-12-27"
+    },
+    {
+      "navn": "Green Fireworks",
+      "grunn": "Bare navnet i futevolutions liste (gratis), ingen detaljside eller tall funnet. Navnet tyder på kortdesign som Green Fire.",
+      "dato": "2026-12-29"
     }
   ]
 }
