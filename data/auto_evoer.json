@@ -1,6 +1,6 @@
 {
   "_info": "Evoer lagt inn av den daglige sjekken (Claude). Hver evo er sjekket mot minst to kilder, se sources. Din egen data/mine_evoer.json overstyrer evoer med samme key. Sjekk med: py -m fcrating evo-sjekk",
-  "_sjekket": "2026-12-30T19:15:00Z",
+  "_sjekket": "2026-12-31T18:40:00Z",
   "evos": [
     {
       "key": "quick_step_ps",
@@ -5460,6 +5460,106 @@
       "sources": [
         "https://fcdata.io/fc27/evolutions/2978-glacier-cannon/",
         "https://www.futnext.com/evolutions/glacier-cannon/2978"
+      ]
+    },
+    {
+      "key": "ice_cold_finisher",
+      "name": "Ice Cold Finisher",
+      "cost": "gratis",
+      "until": "2027-01-10T18:00Z",
+      "note": "Ny gratis evo for ST, tre nivåer (1+1+2 kamper i Squad Battles min. Semi-Pro eller Rush/Rivals/Champions/Live Events). Krav (maks 83 OVR, ST, maks Pace 88, maks 7 PlayStyles, 0 PlayStyle+) og alle 12 attributter med økning og tak er like hos fcdata og futnext. OVR +9 (maks 84) og svakfot +1 (maks 4, nivå 3) hos begge. Nivå 1 gir PlayStyle+ med tak 1 (fcdata «1 PlayStyle+ ↗1»; futnext viser Gamechanger med tallet 1). Nivå 2 gir to PlayStyles med tak 5 og nivå 3 én med tak 5 (fcdata); navnene Finesse Shot og Low Driven Shot (nivå 2) og Chip Shot (nivå 3) er fra futnext. Ingen skill moves eller roller oppgis. Frist for å starte 10.1.2027 kl. 18:00 UTC (fcdata «10 Jan 2027, 19:00» uten tidssone, som tidligere har vist seg å være norsk tid; futnext «unlock 9d23h» 31.12 kl. 18:10 UTC), fullføres innen 17.1.2027. Repeterbar ikke oppgitt. Tallene er summen.",
+      "req": {
+        "max_ovr": 83,
+        "max_pace": 88,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "ST"
+        ]
+      },
+      "up": {
+        "ovr": [
+          9,
+          84
+        ],
+        "stats": {
+          "sprint_speed": [
+            6,
+            85
+          ],
+          "shot_power": [
+            10,
+            84
+          ],
+          "reactions": [
+            8,
+            87
+          ],
+          "composure": [
+            8,
+            87
+          ],
+          "positioning": [
+            10,
+            85
+          ],
+          "long_shots": [
+            10,
+            85
+          ],
+          "ball_control": [
+            8,
+            84
+          ],
+          "strength": [
+            8,
+            86
+          ],
+          "acceleration": [
+            6,
+            85
+          ],
+          "finishing": [
+            10,
+            85
+          ],
+          "volleys": [
+            10,
+            84
+          ],
+          "dribbling": [
+            8,
+            84
+          ]
+        },
+        "ps": [
+          [
+            "Finesse Shot",
+            5
+          ],
+          [
+            "Low Driven Shot",
+            5
+          ],
+          [
+            "Chip Shot",
+            5
+          ]
+        ],
+        "psp": [
+          [
+            "Gamechanger",
+            1
+          ]
+        ],
+        "wf": [
+          1,
+          4
+        ]
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2987-ice-cold-finisher/",
+        "https://www.futnext.com/evolutions/ice-cold-finisher/2987"
       ]
     }
   ],
