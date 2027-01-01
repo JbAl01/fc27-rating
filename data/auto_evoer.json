@@ -1,6 +1,6 @@
 {
   "_info": "Evoer lagt inn av den daglige sjekken (Claude). Hver evo er sjekket mot minst to kilder, se sources. Din egen data/mine_evoer.json overstyrer evoer med samme key. Sjekk med: py -m fcrating evo-sjekk",
-  "_sjekket": "2026-12-31T18:40:00Z",
+  "_sjekket": "2027-01-01T18:30:00Z",
   "evos": [
     {
       "key": "quick_step_ps",
@@ -3035,175 +3035,6 @@
       ]
     },
     {
-      "key": "flank_festivities",
-      "name": "Flank Festivities",
-      "cost": "gratis",
-      "until": "2026-12-25T18:00Z",
-      "note": "Ny gratis evo for RM/RW, fire nivåer (1+2+1+2 kamper i alle moduser). Krav (maks 82 OVR, RM eller RW, ikke CB/LB/RB, maks Pace 88, maks 7 PlayStyles, 0 PS+) og alle attributter med økning og tak er like hos fcdata og futnext; fcdata utelukker også GK. OVR +15 (maks 85) i sum hos begge. Svakfot +1 (maks 4) og skill moves +2 (maks 4) hos begge. Nivå 2 og 3 gir én PlayStyle hver (tak 4), nivå 4 er et valg som gir én PlayStyle (tak 4) og én PlayStyle+ (tak 1): antall og tak hos begge, navnene (Rapid, Technical; valg A Whipped Pass + Quick Step+, valg B Incisive Pass + Tiki Taka+) bare hos futnext. Frist for å starte 25.12 kl. 18:00 UTC (fcdata «25 Dec 2026, 19:00» uten tidssone, stemmer med futnexts nedtelling), fullføres innen 1.1.2027. Repeterbar ikke oppgitt. futnext viser 650 mynter på eksempelkortet, men listene hos begge sier gratis. Tallene er summen.",
-      "req": {
-        "max_ovr": 82,
-        "max_pace": 88,
-        "max_ps": 7,
-        "max_psp": 0,
-        "positions": [
-          "RM",
-          "RW"
-        ],
-        "not_positions": [
-          "CB",
-          "LB",
-          "RB",
-          "GK"
-        ]
-      },
-      "up": {
-        "ovr": [
-          15,
-          85
-        ],
-        "wf": [
-          1,
-          4
-        ],
-        "sm": [
-          2,
-          4
-        ],
-        "ps": [
-          [
-            "Rapid",
-            4
-          ],
-          [
-            "Technical",
-            4
-          ]
-        ],
-        "stats": {
-          "acceleration": [
-            18,
-            88
-          ],
-          "finishing": [
-            15,
-            81
-          ],
-          "vision": [
-            12,
-            82
-          ],
-          "reactions": [
-            15,
-            84
-          ],
-          "sprint_speed": [
-            18,
-            88
-          ],
-          "shot_power": [
-            15,
-            82
-          ],
-          "agility": [
-            18,
-            87
-          ],
-          "composure": [
-            15,
-            82
-          ],
-          "positioning": [
-            15,
-            83
-          ],
-          "long_shots": [
-            15,
-            82
-          ],
-          "balance": [
-            15,
-            86
-          ],
-          "stamina": [
-            10,
-            80
-          ]
-        },
-        "paths": [
-          {
-            "label": "Valg A: innlegg (Whipped Pass, Quick Step+)",
-            "stats": {
-              "crossing": [
-                20,
-                86
-              ],
-              "ball_control": [
-                15,
-                84
-              ],
-              "dribbling": [
-                15,
-                85
-              ],
-              "stamina": [
-                15,
-                88
-              ]
-            },
-            "ps": [
-              [
-                "Whipped Pass",
-                4
-              ]
-            ],
-            "psp": [
-              [
-                "Quick Step",
-                1
-              ]
-            ]
-          },
-          {
-            "label": "Valg B: pasning (Incisive Pass, Tiki Taka+)",
-            "stats": {
-              "short_passing": [
-                18,
-                86
-              ],
-              "curve": [
-                18,
-                86
-              ],
-              "ball_control": [
-                18,
-                87
-              ],
-              "dribbling": [
-                18,
-                87
-              ]
-            },
-            "ps": [
-              [
-                "Incisive Pass",
-                4
-              ]
-            ],
-            "psp": [
-              [
-                "Tiki Taka",
-                1
-              ]
-            ]
-          }
-        ]
-      },
-      "sources": [
-        "https://fcdata.io/fc27/evolutions/2958-flank-festivities/",
-        "https://www.futnext.com/evolutions/flank-festivities/2958"
-      ]
-    },
-    {
       "key": "clean_sheet_lab",
       "name": "Clean Sheet Lab",
       "cost": "gratis (treningsleir)",
@@ -5560,6 +5391,200 @@
       "sources": [
         "https://fcdata.io/fc27/evolutions/2987-ice-cold-finisher/",
         "https://www.futnext.com/evolutions/ice-cold-finisher/2987"
+      ]
+    },
+    {
+      "key": "hot_streak",
+      "name": "Hot Streak",
+      "cost": "gratis",
+      "until": "2027-01-11T18:00Z",
+      "note": "Ny gratis evo for CAM, fem nivåer, 6 kamper (2+1+1+1+1 i Squad Battles min. Semi-Pro eller Rush/Rivals/Champions/Live Events). Krav (maks 84 OVR, CAM, ikke CDM, maks Pace 90, maks 7 PlayStyles, 0 PlayStyle+) og alle attributter med økning og tak er like hos fcdata og futnext; fcdata utelukker også GK. OVR +20 (maks 87), skill moves +2 (maks 4) og svakfot +2 (maks 4) hos begge. To PlayStyles med tak 5 (fcdata: nivå 2 og 3); navnene Rapid og First Touch er fra futnext (som viser Rapid på nivå 1 og 2). Nivå 5 er et valg med én PlayStyle+ (tak 1) hver: navnene Gamechanger+ (skudd) og Incisive Pass+ (pasning) er fra futnext. Frist for å starte 11.1.2027 kl. 18:00 UTC (fcdata «Submit by 11 Jan 2027, 19:00» uten tidssone, norsk tid; futnext «unlock 9d23h» 1.1 kl. 18:15 UTC), fullføres innen 18.1.2027. Repeterbar ikke oppgitt. Tallene er summen.",
+      "req": {
+        "max_ovr": 84,
+        "max_pace": 90,
+        "max_ps": 7,
+        "max_psp": 0,
+        "positions": [
+          "CAM"
+        ],
+        "not_positions": [
+          "CDM",
+          "GK"
+        ]
+      },
+      "up": {
+        "ovr": [
+          20,
+          87
+        ],
+        "sm": [
+          2,
+          4
+        ],
+        "wf": [
+          2,
+          4
+        ],
+        "stats": {
+          "sprint_speed": [
+            25,
+            87
+          ],
+          "long_shots": [
+            20,
+            83
+          ],
+          "crossing": [
+            25,
+            84
+          ],
+          "curve": [
+            25,
+            84
+          ],
+          "ball_control": [
+            20,
+            87
+          ],
+          "positioning": [
+            20,
+            83
+          ],
+          "volleys": [
+            20,
+            82
+          ],
+          "fk_accuracy": [
+            25,
+            84
+          ],
+          "agility": [
+            20,
+            89
+          ],
+          "dribbling": [
+            20,
+            87
+          ],
+          "finishing": [
+            20,
+            83
+          ],
+          "penalties": [
+            20,
+            84
+          ],
+          "short_passing": [
+            25,
+            85
+          ],
+          "balance": [
+            20,
+            88
+          ],
+          "composure": [
+            20,
+            86
+          ],
+          "acceleration": [
+            25,
+            87
+          ],
+          "shot_power": [
+            20,
+            83
+          ],
+          "vision": [
+            25,
+            85
+          ],
+          "long_passing": [
+            25,
+            85
+          ],
+          "reactions": [
+            20,
+            87
+          ]
+        },
+        "ps": [
+          [
+            "Rapid",
+            5
+          ],
+          [
+            "First Touch",
+            5
+          ]
+        ],
+        "paths": [
+          {
+            "label": "Valg A: skudd (Gamechanger+)",
+            "stats": {
+              "positioning": [
+                5,
+                85
+              ],
+              "finishing": [
+                5,
+                85
+              ],
+              "shot_power": [
+                5,
+                85
+              ],
+              "long_shots": [
+                5,
+                85
+              ],
+              "volleys": [
+                5,
+                84
+              ]
+            },
+            "psp": [
+              [
+                "Gamechanger",
+                1
+              ]
+            ]
+          },
+          {
+            "label": "Valg B: pasning (Incisive Pass+)",
+            "stats": {
+              "vision": [
+                5,
+                86
+              ],
+              "crossing": [
+                5,
+                85
+              ],
+              "short_passing": [
+                5,
+                87
+              ],
+              "long_passing": [
+                5,
+                87
+              ],
+              "curve": [
+                5,
+                86
+              ]
+            },
+            "psp": [
+              [
+                "Incisive Pass",
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      "sources": [
+        "https://fcdata.io/fc27/evolutions/2999-hot-streak/",
+        "https://www.futnext.com/evolutions/hot-streak/2999"
       ]
     }
   ],
